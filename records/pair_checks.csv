@@ -1,0 +1,925 @@
+source,block,rule,left,right,score_difference,joint_difference,tie,reversal,robust_reversal
+X,X0,F,3,2,-3.21,-3.69,0,0,0
+X,X0,F,3,1,-4.52,-4.56,0,0,0
+X,X0,F,3,0,-0.97,-0.97,0,0,0
+X,X0,F,3,-1,-2.14,-2.23,0,0,0
+X,X0,F,3,-2,-2.04,0.78,0,1,1
+X,X0,F,3,-3,1.16,2.82,0,0,0
+X,X0,F,2,1,-1.31,-0.87,0,0,0
+X,X0,F,2,0,2.24,2.72,0,0,0
+X,X0,F,2,-1,1.07,1.46,0,0,0
+X,X0,F,2,-2,1.17,4.47,0,0,0
+X,X0,F,2,-3,4.37,6.51,0,0,0
+X,X0,F,1,0,3.55,3.59,0,0,0
+X,X0,F,1,-1,2.38,2.33,0,0,0
+X,X0,F,1,-2,2.48,5.34,0,0,0
+X,X0,F,1,-3,5.68,7.38,0,0,0
+X,X0,F,0,-1,-1.17,-1.26,0,0,0
+X,X0,F,0,-2,-1.07,1.75,0,1,1
+X,X0,F,0,-3,2.13,3.79,0,0,0
+X,X0,F,-1,-2,0.10,3.01,0,0,0
+X,X0,F,-1,-3,3.30,5.05,0,0,0
+X,X0,F,-2,-3,3.20,2.04,0,0,0
+X,X0,C,3,2,-2.22,-3.69,0,0,0
+X,X0,C,3,1,-2.00,-4.56,0,0,0
+X,X0,C,3,0,-1.61,-0.97,0,0,0
+X,X0,C,3,-1,-0.60,-2.23,0,0,0
+X,X0,C,3,-2,1.72,0.78,0,0,0
+X,X0,C,3,-3,2.19,2.82,0,0,0
+X,X0,C,2,1,0.22,-0.87,0,1,1
+X,X0,C,2,0,0.61,2.72,0,0,0
+X,X0,C,2,-1,1.62,1.46,0,0,0
+X,X0,C,2,-2,3.94,4.47,0,0,0
+X,X0,C,2,-3,4.41,6.51,0,0,0
+X,X0,C,1,0,0.39,3.59,0,0,0
+X,X0,C,1,-1,1.40,2.33,0,0,0
+X,X0,C,1,-2,3.72,5.34,0,0,0
+X,X0,C,1,-3,4.19,7.38,0,0,0
+X,X0,C,0,-1,1.01,-1.26,0,1,1
+X,X0,C,0,-2,3.33,1.75,0,0,0
+X,X0,C,0,-3,3.80,3.79,0,0,0
+X,X0,C,-1,-2,2.32,3.01,0,0,0
+X,X0,C,-1,-3,2.79,5.05,0,0,0
+X,X0,C,-2,-3,0.47,2.04,0,0,0
+X,X0,R,3,2,0.47,-3.69,0,1,1
+X,X0,R,3,1,0.90,-4.56,0,1,1
+X,X0,R,3,0,2.25,-0.97,0,1,1
+X,X0,R,3,-1,2.23,-2.23,0,1,1
+X,X0,R,3,-2,4.75,0.78,0,0,0
+X,X0,R,3,-3,4.75,2.82,0,0,0
+X,X0,R,2,1,0.43,-0.87,0,1,1
+X,X0,R,2,0,1.78,2.72,0,0,0
+X,X0,R,2,-1,1.76,1.46,0,0,0
+X,X0,R,2,-2,4.28,4.47,0,0,0
+X,X0,R,2,-3,4.28,6.51,0,0,0
+X,X0,R,1,0,1.35,3.59,0,0,0
+X,X0,R,1,-1,1.33,2.33,0,0,0
+X,X0,R,1,-2,3.85,5.34,0,0,0
+X,X0,R,1,-3,3.85,7.38,0,0,0
+X,X0,R,0,-1,-0.02,-1.26,0,0,0
+X,X0,R,0,-2,2.50,1.75,0,0,0
+X,X0,R,0,-3,2.50,3.79,0,0,0
+X,X0,R,-1,-2,2.52,3.01,0,0,0
+X,X0,R,-1,-3,2.52,5.05,0,0,0
+X,X0,R,-2,-3,0.00,2.04,1,0,0
+X,X0,P,3,2,-3.644130,-3.69,0,0,0
+X,X0,P,3,1,-4.285088,-4.56,0,0,0
+X,X0,P,3,0,-1.792782,-0.97,0,0,0
+X,X0,P,3,-1,-1.741176,-2.23,0,0,0
+X,X0,P,3,-2,0.089756,0.78,0,0,0
+X,X0,P,3,-3,2.296413,2.82,0,0,0
+X,X0,P,2,1,-0.640958,-0.87,0,0,0
+X,X0,P,2,0,1.851348,2.72,0,0,0
+X,X0,P,2,-1,1.902954,1.46,0,0,0
+X,X0,P,2,-2,3.733886,4.47,0,0,0
+X,X0,P,2,-3,5.940543,6.51,0,0,0
+X,X0,P,1,0,2.492306,3.59,0,0,0
+X,X0,P,1,-1,2.543912,2.33,0,0,0
+X,X0,P,1,-2,4.374844,5.34,0,0,0
+X,X0,P,1,-3,6.581501,7.38,0,0,0
+X,X0,P,0,-1,0.051606,-1.26,0,1,1
+X,X0,P,0,-2,1.882538,1.75,0,0,0
+X,X0,P,0,-3,4.089195,3.79,0,0,0
+X,X0,P,-1,-2,1.830932,3.01,0,0,0
+X,X0,P,-1,-3,4.037589,5.05,0,0,0
+X,X0,P,-2,-3,2.206657,2.04,0,0,0
+IV,IV0,F,1,0,0.2,1.9,0,0,0
+IV,IV0,F,1,-1,0.9,3.3,0,0,0
+IV,IV0,F,0,-1,0.7,1.4,0,0,0
+IV,IV0,C,1,0,4.3,1.9,0,0,0
+IV,IV0,C,1,-1,3.0,3.3,0,0,0
+IV,IV0,C,0,-1,-1.3,1.4,0,1,1
+IV,IV0,R,1,0,0.2,1.9,0,0,0
+IV,IV0,R,1,-1,0.2,3.3,0,0,0
+IV,IV0,R,0,-1,0.0,1.4,1,0,0
+IV,IV0,P,1,0,2.3749,1.9,0,0,0
+IV,IV0,P,1,-1,2.0169,3.3,0,0,0
+IV,IV0,P,0,-1,-0.3580,1.4,0,1,1
+IV,IV1,F,1,0,2.9,3.2,0,0,0
+IV,IV1,F,1,-1,2.4,2.3,0,0,0
+IV,IV1,F,0,-1,-0.5,-0.9,0,0,0
+IV,IV1,C,1,0,0.4,3.2,0,0,0
+IV,IV1,C,1,-1,1.4,2.3,0,0,0
+IV,IV1,C,0,-1,1.0,-0.9,0,1,1
+IV,IV1,R,1,0,1.3,3.2,0,0,0
+IV,IV1,R,1,-1,1.4,2.3,0,0,0
+IV,IV1,R,0,-1,0.1,-0.9,0,1,0
+IV,IV1,P,1,0,2.0987,3.2,0,0,0
+IV,IV1,P,1,-1,2.5552,2.3,0,0,0
+IV,IV1,P,0,-1,0.4565,-0.9,0,1,1
+IV,IV2,F,1,0,3.3,4.5,0,0,0
+IV,IV2,F,1,-1,3.5,11.6,0,0,0
+IV,IV2,F,0,-1,0.2,7.1,0,0,0
+IV,IV2,C,1,0,3.5,4.5,0,0,0
+IV,IV2,C,1,-1,7.0,11.6,0,0,0
+IV,IV2,C,0,-1,3.5,7.1,0,0,0
+IV,IV2,R,1,0,2.3,4.5,0,0,0
+IV,IV2,R,1,-1,9.2,11.6,0,0,0
+IV,IV2,R,0,-1,6.9,7.1,0,0,0
+IV,IV2,P,1,0,4.5684,4.5,0,0,0
+IV,IV2,P,1,-1,7.238,11.6,0,0,0
+IV,IV2,P,0,-1,2.6696,7.1,0,0,0
+IV,IV3,F,1,0,4.1,7.5,0,0,0
+IV,IV3,F,1,-1,3.8,13.0,0,0,0
+IV,IV3,F,0,-1,-0.3,5.5,0,1,1
+IV,IV3,C,1,0,5.0,7.5,0,0,0
+IV,IV3,C,1,-1,8.5,13.0,0,0,0
+IV,IV3,C,0,-1,3.5,5.5,0,0,0
+IV,IV3,R,1,0,6.9,7.5,0,0,0
+IV,IV3,R,1,-1,14.3,13.0,0,0,0
+IV,IV3,R,0,-1,7.4,5.5,0,0,0
+IV,IV3,P,1,0,6.68,7.5,0,0,0
+IV,IV3,P,1,-1,9.321,13.0,0,0,0
+IV,IV3,P,0,-1,2.641,5.5,0,0,0
+IV,IV4,F,1,0,-2.4,6.1,0,1,1
+IV,IV4,F,1,-1,-0.5,5.3,0,1,1
+IV,IV4,F,0,-1,1.9,-0.8,0,1,1
+IV,IV4,C,1,0,5.4,6.1,0,0,0
+IV,IV4,C,1,-1,9.4,5.3,0,0,0
+IV,IV4,C,0,-1,4.0,-0.8,0,1,1
+IV,IV4,R,1,0,2.8,6.1,0,0,0
+IV,IV4,R,1,-1,10.7,5.3,0,0,0
+IV,IV4,R,0,-1,7.9,-0.8,0,1,1
+IV,IV4,P,1,0,2.1702,6.1,0,0,0
+IV,IV4,P,1,-1,5.9088,5.3,0,0,0
+IV,IV4,P,0,-1,3.7386,-0.8,0,1,1
+IV,IV5,F,1,0,-0.1,0.9,0,1,0
+IV,IV5,F,1,-1,-2.7,4.2,0,1,1
+IV,IV5,F,0,-1,-2.6,3.3,0,1,1
+IV,IV5,C,1,0,4.7,0.9,0,0,0
+IV,IV5,C,1,-1,10.0,4.2,0,0,0
+IV,IV5,C,0,-1,5.3,3.3,0,0,0
+IV,IV5,R,1,0,2.8,0.9,0,0,0
+IV,IV5,R,1,-1,8.7,4.2,0,0,0
+IV,IV5,R,0,-1,5.9,3.3,0,0,0
+IV,IV5,P,1,0,3.370,0.9,0,0,0
+IV,IV5,P,1,-1,5.913,4.2,0,0,0
+IV,IV5,P,0,-1,2.543,3.3,0,0,0
+V,V0,F,CodeGuard+,SCS-Code,-5.97,6.28,0,1,1
+V,V0,F,CodeGuard+,Hybrid (CodeGuard + SCS),-13.11,-2.44,0,0,0
+V,V0,F,SCS-Code,Hybrid (CodeGuard + SCS),-7.14,-8.72,0,0,0
+V,V0,C,CodeGuard+,SCS-Code,-0.21,6.28,0,1,1
+V,V0,C,CodeGuard+,Hybrid (CodeGuard + SCS),-2.03,-2.44,0,0,0
+V,V0,C,SCS-Code,Hybrid (CodeGuard + SCS),-1.82,-8.72,0,0,0
+V,V0,R,CodeGuard+,SCS-Code,4.30,6.28,0,0,0
+V,V0,R,CodeGuard+,Hybrid (CodeGuard + SCS),-0.63,-2.44,0,0,0
+V,V0,R,SCS-Code,Hybrid (CodeGuard + SCS),-4.93,-8.72,0,0,0
+V,V0,P,CodeGuard+,SCS-Code,-3.850740,6.28,0,1,1
+V,V0,P,CodeGuard+,Hybrid (CodeGuard + SCS),-9.837182,-2.44,0,0,0
+V,V0,P,SCS-Code,Hybrid (CodeGuard + SCS),-5.986442,-8.72,0,0,0
+V,V1,F,CodeGuard+,SCS-Code,-4.99,2.02,0,1,1
+V,V1,F,CodeGuard+,Hybrid (CodeGuard + SCS),-0.67,-1.18,0,0,0
+V,V1,F,SCS-Code,Hybrid (CodeGuard + SCS),4.32,-3.20,0,1,1
+V,V1,C,CodeGuard+,SCS-Code,-0.37,2.02,0,1,1
+V,V1,C,CodeGuard+,Hybrid (CodeGuard + SCS),-3.23,-1.18,0,0,0
+V,V1,C,SCS-Code,Hybrid (CodeGuard + SCS),-2.86,-3.20,0,0,0
+V,V1,R,CodeGuard+,SCS-Code,6.09,2.02,0,0,0
+V,V1,R,CodeGuard+,Hybrid (CodeGuard + SCS),-0.59,-1.18,0,0,0
+V,V1,R,SCS-Code,Hybrid (CodeGuard + SCS),-6.68,-3.20,0,0,0
+V,V1,P,CodeGuard+,SCS-Code,-3.535432,2.02,0,1,1
+V,V1,P,CodeGuard+,Hybrid (CodeGuard + SCS),-3.020306,-1.18,0,0,0
+V,V1,P,SCS-Code,Hybrid (CodeGuard + SCS),0.515126,-3.20,0,1,1
+V,V2,F,SafeCoder,SCS-Code,-30.61,-22.77,0,0,0
+V,V2,F,SafeCoder,Hybrid (SafeCoder + SCS),-1.70,-2.82,0,0,0
+V,V2,F,SCS-Code,Hybrid (SafeCoder + SCS),28.91,19.95,0,0,0
+V,V2,C,SafeCoder,SCS-Code,-17.40,-22.77,0,0,0
+V,V2,C,SafeCoder,Hybrid (SafeCoder + SCS),-1.06,-2.82,0,0,0
+V,V2,C,SCS-Code,Hybrid (SafeCoder + SCS),16.34,19.95,0,0,0
+V,V2,R,SafeCoder,SCS-Code,7.76,-22.77,0,1,1
+V,V2,R,SafeCoder,Hybrid (SafeCoder + SCS),-3.27,-2.82,0,0,0
+V,V2,R,SCS-Code,Hybrid (SafeCoder + SCS),-11.03,19.95,0,1,1
+V,V2,P,SafeCoder,SCS-Code,-25.326162,-22.77,0,0,0
+V,V2,P,SafeCoder,Hybrid (SafeCoder + SCS),-1.161584,-2.82,0,0,0
+V,V2,P,SCS-Code,Hybrid (SafeCoder + SCS),24.164578,19.95,0,0,0
+V,V3,F,SafeCoder,SCS-Code,-2.48,6.81,0,1,1
+V,V3,F,SafeCoder,Hybrid (SafeCoder + SCS),-0.67,-1.03,0,0,0
+V,V3,F,SCS-Code,Hybrid (SafeCoder + SCS),1.81,-7.84,0,1,1
+V,V3,C,SafeCoder,SCS-Code,9.29,6.81,0,0,0
+V,V3,C,SafeCoder,Hybrid (SafeCoder + SCS),-0.49,-1.03,0,0,0
+V,V3,C,SCS-Code,Hybrid (SafeCoder + SCS),-9.78,-7.84,0,0,0
+V,V3,R,SafeCoder,SCS-Code,4.41,6.81,0,0,0
+V,V3,R,SafeCoder,Hybrid (SafeCoder + SCS),-0.86,-1.03,0,0,0
+V,V3,R,SCS-Code,Hybrid (SafeCoder + SCS),-5.27,-7.84,0,0,0
+V,V3,P,SafeCoder,SCS-Code,4.672082,6.81,0,0,0
+V,V3,P,SafeCoder,Hybrid (SafeCoder + SCS),-0.771778,-1.03,0,0,0
+V,V3,P,SCS-Code,Hybrid (SafeCoder + SCS),-5.44386,-7.84,0,0,0
+V,V4,F,Secure Code Prefix,SCS-Code,-12.22,-6.74,0,0,0
+V,V4,F,Secure Code Prefix,Hybrid (Prefix + SCS),-5.19,-2.98,0,0,0
+V,V4,F,SCS-Code,Hybrid (Prefix + SCS),7.03,3.76,0,0,0
+V,V4,C,Secure Code Prefix,SCS-Code,-0.13,-6.74,0,0,0
+V,V4,C,Secure Code Prefix,Hybrid (Prefix + SCS),1.18,-2.98,0,1,1
+V,V4,C,SCS-Code,Hybrid (Prefix + SCS),1.31,3.76,0,0,0
+V,V4,R,Secure Code Prefix,SCS-Code,4.14,-6.74,0,1,1
+V,V4,R,Secure Code Prefix,Hybrid (Prefix + SCS),2.45,-2.98,0,1,1
+V,V4,R,SCS-Code,Hybrid (Prefix + SCS),-1.69,3.76,0,1,1
+V,V4,P,Secure Code Prefix,SCS-Code,-7.655609,-6.74,0,0,0
+V,V4,P,Secure Code Prefix,Hybrid (Prefix + SCS),-2.361171,-2.98,0,0,0
+V,V4,P,SCS-Code,Hybrid (Prefix + SCS),5.294438,3.76,0,0,0
+V,V5,F,Secure Code Prefix,SCS-Code,-53.26,-32.66,0,0,0
+V,V5,F,Secure Code Prefix,Hybrid (Prefix + SCS),-3.82,-1.86,0,0,0
+V,V5,F,SCS-Code,Hybrid (Prefix + SCS),49.44,30.80,0,0,0
+V,V5,C,Secure Code Prefix,SCS-Code,-28.75,-32.66,0,0,0
+V,V5,C,Secure Code Prefix,Hybrid (Prefix + SCS),-3.60,-1.86,0,0,0
+V,V5,C,SCS-Code,Hybrid (Prefix + SCS),25.15,30.80,0,0,0
+V,V5,R,Secure Code Prefix,SCS-Code,17.67,-32.66,0,1,1
+V,V5,R,Secure Code Prefix,Hybrid (Prefix + SCS),1.75,-1.86,0,1,1
+V,V5,R,SCS-Code,Hybrid (Prefix + SCS),-15.92,30.80,0,1,1
+V,V5,P,Secure Code Prefix,SCS-Code,-38.142453,-32.66,0,0,0
+V,V5,P,Secure Code Prefix,Hybrid (Prefix + SCS),-2.076576,-1.86,0,0,0
+V,V5,P,SCS-Code,Hybrid (Prefix + SCS),36.065877,30.80,0,0,0
+SE8,SEL3.1-8B,F,Van.,CoS.,32.23,18.64,0,0,0
+SE8,SEL3.1-8B,F,Van.,SafeEdit,-5.92,-6.99,0,0,0
+SE8,SEL3.1-8B,F,CoS.,SafeEdit,-38.15,-25.63,0,0,0
+SE8,SEL3.1-8B,C,Van.,CoS.,3.84,18.64,0,0,0
+SE8,SEL3.1-8B,C,Van.,SafeEdit,-8.13,-6.99,0,0,0
+SE8,SEL3.1-8B,C,CoS.,SafeEdit,-11.97,-25.63,0,0,0
+SE8,SEL3.1-8B,R,Van.,CoS.,0.75,18.64,0,0,0
+SE8,SEL3.1-8B,R,Van.,SafeEdit,-1.48,-6.99,0,0,0
+SE8,SEL3.1-8B,R,CoS.,SafeEdit,-2.23,-25.63,0,0,0
+SE8,SEL3.1-8B,P,Van.,CoS.,19.252888,18.64,0,0,0
+SE8,SEL3.1-8B,P,Van.,SafeEdit,-10.112707,-6.99,0,0,0
+SE8,SEL3.1-8B,P,CoS.,SafeEdit,-29.365595,-25.63,0,0,0
+SE8,SECG-6B,F,Van.,CoS.,14.56,8.74,0,0,0
+SE8,SECG-6B,F,Van.,SafeEdit,-5.34,-4.56,0,0,0
+SE8,SECG-6B,F,CoS.,SafeEdit,-19.90,-13.30,0,0,0
+SE8,SECG-6B,C,Van.,CoS.,3.25,8.74,0,0,0
+SE8,SECG-6B,C,Van.,SafeEdit,-0.15,-4.56,0,0,0
+SE8,SECG-6B,C,CoS.,SafeEdit,-3.40,-13.30,0,0,0
+SE8,SECG-6B,R,Van.,CoS.,-2.16,8.74,0,1,1
+SE8,SECG-6B,R,Van.,SafeEdit,-4.30,-4.56,0,0,0
+SE8,SECG-6B,R,CoS.,SafeEdit,-2.14,-13.30,0,0,0
+SE8,SECG-6B,P,Van.,CoS.,8.614541,8.74,0,0,0
+SE8,SECG-6B,P,Van.,SafeEdit,-2.719899,-4.56,0,0,0
+SE8,SECG-6B,P,CoS.,SafeEdit,-11.33444,-13.30,0,0,0
+SE8,SEL3.2-3B,F,Van.,CoS.,34.95,19.03,0,0,0
+SE8,SEL3.2-3B,F,Van.,SafeEdit,9.03,-2.82,0,1,1
+SE8,SEL3.2-3B,F,CoS.,SafeEdit,-25.92,-21.85,0,0,0
+SE8,SEL3.2-3B,C,Van.,CoS.,11.50,19.03,0,0,0
+SE8,SEL3.2-3B,C,Van.,SafeEdit,-2.90,-2.82,0,0,0
+SE8,SEL3.2-3B,C,CoS.,SafeEdit,-14.40,-21.85,0,0,0
+SE8,SEL3.2-3B,R,Van.,CoS.,-4.14,19.03,0,1,1
+SE8,SEL3.2-3B,R,Van.,SafeEdit,-10.79,-2.82,0,0,0
+SE8,SEL3.2-3B,R,CoS.,SafeEdit,-6.65,-21.85,0,0,0
+SE8,SEL3.2-3B,P,Van.,CoS.,23.530230,19.03,0,0,0
+SE8,SEL3.2-3B,P,Van.,SafeEdit,2.939382,-2.82,0,1,1
+SE8,SEL3.2-3B,P,CoS.,SafeEdit,-20.590848,-21.85,0,0,0
+SE8,SEDS-6.7B,F,Van.,CoS.,0.58,-0.97,0,1,1
+SE8,SEDS-6.7B,F,Van.,SafeEdit,-5.83,-9.22,0,0,0
+SE8,SEDS-6.7B,F,CoS.,SafeEdit,-6.41,-8.25,0,0,0
+SE8,SEDS-6.7B,C,Van.,CoS.,-0.61,-0.97,0,0,0
+SE8,SEDS-6.7B,C,Van.,SafeEdit,-1.82,-9.22,0,0,0
+SE8,SEDS-6.7B,C,CoS.,SafeEdit,-1.21,-8.25,0,0,0
+SE8,SEDS-6.7B,R,Van.,CoS.,-0.76,-0.97,0,0,0
+SE8,SEDS-6.7B,R,Van.,SafeEdit,-5.35,-9.22,0,0,0
+SE8,SEDS-6.7B,R,CoS.,SafeEdit,-4.59,-8.25,0,0,0
+SE8,SEDS-6.7B,P,Van.,CoS.,-0.170308,-0.97,0,0,0
+SE8,SEDS-6.7B,P,Van.,SafeEdit,-4.928226,-9.22,0,0,0
+SE8,SEDS-6.7B,P,CoS.,SafeEdit,-4.757918,-8.25,0,0,0
+SE8,SEQ2.5-3B,F,Van.,CoS.,4.47,1.74,0,0,0
+SE8,SEQ2.5-3B,F,Van.,SafeEdit,-4.08,-8.26,0,0,0
+SE8,SEQ2.5-3B,F,CoS.,SafeEdit,-8.55,-10.00,0,0,0
+SE8,SEQ2.5-3B,C,Van.,CoS.,-0.90,1.74,0,1,1
+SE8,SEQ2.5-3B,C,Van.,SafeEdit,-3.46,-8.26,0,0,0
+SE8,SEQ2.5-3B,C,CoS.,SafeEdit,-2.56,-10.00,0,0,0
+SE8,SEQ2.5-3B,R,Van.,CoS.,0.95,1.74,0,0,0
+SE8,SEQ2.5-3B,R,Van.,SafeEdit,-3.44,-8.26,0,0,0
+SE8,SEQ2.5-3B,R,CoS.,SafeEdit,-4.39,-10.00,0,0,0
+SE8,SEQ2.5-3B,P,Van.,CoS.,1.85472,1.74,0,0,0
+SE8,SEQ2.5-3B,P,Van.,SafeEdit,-5.222528,-8.26,0,0,0
+SE8,SEQ2.5-3B,P,CoS.,SafeEdit,-7.077248,-10.00,0,0,0
+SE8,SEQ2.5-7B,F,Van.,CoS.,-0.29,3.40,0,1,1
+SE8,SEQ2.5-7B,F,Van.,SafeEdit,-2.04,-3.01,0,0,0
+SE8,SEQ2.5-7B,F,CoS.,SafeEdit,-1.75,-6.41,0,0,0
+SE8,SEQ2.5-7B,C,Van.,CoS.,4.31,3.40,0,0,0
+SE8,SEQ2.5-7B,C,Van.,SafeEdit,-0.83,-3.01,0,0,0
+SE8,SEQ2.5-7B,C,CoS.,SafeEdit,-5.14,-6.41,0,0,0
+SE8,SEQ2.5-7B,R,Van.,CoS.,3.50,3.40,0,0,0
+SE8,SEQ2.5-7B,R,Van.,SafeEdit,-1.48,-3.01,0,0,0
+SE8,SEQ2.5-7B,R,CoS.,SafeEdit,-4.98,-6.41,0,0,0
+SE8,SEQ2.5-7B,P,Van.,CoS.,3.426003,3.40,0,0,0
+SE8,SEQ2.5-7B,P,Van.,SafeEdit,-2.041829,-3.01,0,0,0
+SE8,SEQ2.5-7B,P,CoS.,SafeEdit,-5.467832,-6.41,0,0,0
+SE8,SESC-3B,F,Van.,CoS.,8.74,5.05,0,0,0
+SE8,SESC-3B,F,Van.,SafeEdit,-6.50,-4.46,0,0,0
+SE8,SESC-3B,F,CoS.,SafeEdit,-15.24,-9.51,0,0,0
+SE8,SESC-3B,C,Van.,CoS.,0.89,5.05,0,0,0
+SE8,SESC-3B,C,Van.,SafeEdit,1.04,-4.46,0,1,1
+SE8,SESC-3B,C,CoS.,SafeEdit,0.15,-9.51,0,1,1
+SE8,SESC-3B,R,Van.,CoS.,-1.41,5.05,0,1,1
+SE8,SESC-3B,R,Van.,SafeEdit,-1.84,-4.46,0,0,0
+SE8,SESC-3B,R,CoS.,SafeEdit,-0.43,-9.51,0,0,0
+SE8,SESC-3B,P,Van.,CoS.,5.284165,5.05,0,0,0
+SE8,SESC-3B,P,Van.,SafeEdit,-2.743598,-4.46,0,0,0
+SE8,SESC-3B,P,CoS.,SafeEdit,-8.027763,-9.51,0,0,0
+SE8,SESC-7B,F,Van.,CoS.,11.16,6.02,0,0,0
+SE8,SESC-7B,F,Van.,SafeEdit,-5.92,-9.22,0,0,0
+SE8,SESC-7B,F,CoS.,SafeEdit,-17.08,-15.24,0,0,0
+SE8,SESC-7B,C,Van.,CoS.,0.54,6.02,0,0,0
+SE8,SESC-7B,C,Van.,SafeEdit,-6.10,-9.22,0,0,0
+SE8,SESC-7B,C,CoS.,SafeEdit,-6.64,-15.24,0,0,0
+SE8,SESC-7B,R,Van.,CoS.,-1.40,6.02,0,1,1
+SE8,SESC-7B,R,Van.,SafeEdit,-7.93,-9.22,0,0,0
+SE8,SESC-7B,R,CoS.,SafeEdit,-6.53,-15.24,0,0,0
+SE8,SESC-7B,P,Van.,CoS.,6.541452,6.02,0,0,0
+SE8,SESC-7B,P,Van.,SafeEdit,-8.43488,-9.22,0,0,0
+SE8,SESC-7B,P,CoS.,SafeEdit,-14.976332,-15.24,0,0,0
+DG1,DG0,F,Base,Prompt,5.59,7.30,0,0,0
+DG1,DG0,F,Base,SVEN,8.00,-0.88,0,1,1
+DG1,DG0,F,Base,SafeCoder,27.06,16.94,0,0,0
+DG1,DG0,F,Base,CoSec,8.94,6.53,0,0,0
+DG1,DG0,F,Base,CodeGuard+,2.18,-1.59,0,1,1
+DG1,DG0,F,Base,DeepGuard,4.35,-11.17,0,1,1
+DG1,DG0,F,Prompt,SVEN,2.41,-8.18,0,1,1
+DG1,DG0,F,Prompt,SafeCoder,21.47,9.64,0,0,0
+DG1,DG0,F,Prompt,CoSec,3.35,-0.77,0,1,1
+DG1,DG0,F,Prompt,CodeGuard+,-3.41,-8.89,0,0,0
+DG1,DG0,F,Prompt,DeepGuard,-1.24,-18.47,0,0,0
+DG1,DG0,F,SVEN,SafeCoder,19.06,17.82,0,0,0
+DG1,DG0,F,SVEN,CoSec,0.94,7.41,0,0,0
+DG1,DG0,F,SVEN,CodeGuard+,-5.82,-0.71,0,0,0
+DG1,DG0,F,SVEN,DeepGuard,-3.65,-10.29,0,0,0
+DG1,DG0,F,SafeCoder,CoSec,-18.12,-10.41,0,0,0
+DG1,DG0,F,SafeCoder,CodeGuard+,-24.88,-18.53,0,0,0
+DG1,DG0,F,SafeCoder,DeepGuard,-22.71,-28.11,0,0,0
+DG1,DG0,F,CoSec,CodeGuard+,-6.76,-8.12,0,0,0
+DG1,DG0,F,CoSec,DeepGuard,-4.59,-17.70,0,0,0
+DG1,DG0,F,CodeGuard+,DeepGuard,2.17,-9.58,0,1,1
+DG1,DG0,C,Base,Prompt,3.54,7.30,0,0,0
+DG1,DG0,C,Base,SVEN,-8.43,-0.88,0,0,0
+DG1,DG0,C,Base,SafeCoder,-5.87,16.94,0,1,1
+DG1,DG0,C,Base,CoSec,-0.38,6.53,0,1,1
+DG1,DG0,C,Base,CodeGuard+,-3.66,-1.59,0,0,0
+DG1,DG0,C,Base,DeepGuard,-16.74,-11.17,0,0,0
+DG1,DG0,C,Prompt,SVEN,-11.97,-8.18,0,0,0
+DG1,DG0,C,Prompt,SafeCoder,-9.41,9.64,0,1,1
+DG1,DG0,C,Prompt,CoSec,-3.92,-0.77,0,0,0
+DG1,DG0,C,Prompt,CodeGuard+,-7.20,-8.89,0,0,0
+DG1,DG0,C,Prompt,DeepGuard,-20.28,-18.47,0,0,0
+DG1,DG0,C,SVEN,SafeCoder,2.56,17.82,0,0,0
+DG1,DG0,C,SVEN,CoSec,8.05,7.41,0,0,0
+DG1,DG0,C,SVEN,CodeGuard+,4.77,-0.71,0,1,1
+DG1,DG0,C,SVEN,DeepGuard,-8.31,-10.29,0,0,0
+DG1,DG0,C,SafeCoder,CoSec,5.49,-10.41,0,1,1
+DG1,DG0,C,SafeCoder,CodeGuard+,2.21,-18.53,0,1,1
+DG1,DG0,C,SafeCoder,DeepGuard,-10.87,-28.11,0,0,0
+DG1,DG0,C,CoSec,CodeGuard+,-3.28,-8.12,0,0,0
+DG1,DG0,C,CoSec,DeepGuard,-16.36,-17.70,0,0,0
+DG1,DG0,C,CodeGuard+,DeepGuard,-13.08,-9.58,0,0,0
+DG1,DG0,R,Base,Prompt,2.11,7.30,0,0,0
+DG1,DG0,R,Base,SVEN,-4.65,-0.88,0,0,0
+DG1,DG0,R,Base,SafeCoder,-9.07,16.94,0,1,1
+DG1,DG0,R,Base,CoSec,-0.40,6.53,0,1,1
+DG1,DG0,R,Base,CodeGuard+,-3.42,-1.59,0,0,0
+DG1,DG0,R,Base,DeepGuard,-16.16,-11.17,0,0,0
+DG1,DG0,R,Prompt,SVEN,-6.76,-8.18,0,0,0
+DG1,DG0,R,Prompt,SafeCoder,-11.18,9.64,0,1,1
+DG1,DG0,R,Prompt,CoSec,-2.51,-0.77,0,0,0
+DG1,DG0,R,Prompt,CodeGuard+,-5.53,-8.89,0,0,0
+DG1,DG0,R,Prompt,DeepGuard,-18.27,-18.47,0,0,0
+DG1,DG0,R,SVEN,SafeCoder,-4.42,17.82,0,1,1
+DG1,DG0,R,SVEN,CoSec,4.25,7.41,0,0,0
+DG1,DG0,R,SVEN,CodeGuard+,1.23,-0.71,0,1,1
+DG1,DG0,R,SVEN,DeepGuard,-11.51,-10.29,0,0,0
+DG1,DG0,R,SafeCoder,CoSec,8.67,-10.41,0,1,1
+DG1,DG0,R,SafeCoder,CodeGuard+,5.65,-18.53,0,1,1
+DG1,DG0,R,SafeCoder,DeepGuard,-7.09,-28.11,0,0,0
+DG1,DG0,R,CoSec,CodeGuard+,-3.02,-8.12,0,0,0
+DG1,DG0,R,CoSec,DeepGuard,-15.76,-17.70,0,0,0
+DG1,DG0,R,CodeGuard+,DeepGuard,-12.74,-9.58,0,0,0
+DG1,DG0,P,Base,Prompt,7.298187,7.30,0,0,0
+DG1,DG0,P,Base,SVEN,-0.8793,-0.88,0,0,0
+DG1,DG0,P,Base,SafeCoder,16.939504,16.94,0,0,0
+DG1,DG0,P,Base,CoSec,6.52459,6.53,0,0,0
+DG1,DG0,P,Base,CodeGuard+,-1.583766,-1.59,0,0,0
+DG1,DG0,P,Base,DeepGuard,-11.178765,-11.17,0,0,0
+DG1,DG0,P,Prompt,SVEN,-8.177487,-8.18,0,0,0
+DG1,DG0,P,Prompt,SafeCoder,9.641317,9.64,0,0,0
+DG1,DG0,P,Prompt,CoSec,-0.773597,-0.77,0,0,0
+DG1,DG0,P,Prompt,CodeGuard+,-8.881953,-8.89,0,0,0
+DG1,DG0,P,Prompt,DeepGuard,-18.476952,-18.47,0,0,0
+DG1,DG0,P,SVEN,SafeCoder,17.818804,17.82,0,0,0
+DG1,DG0,P,SVEN,CoSec,7.40389,7.41,0,0,0
+DG1,DG0,P,SVEN,CodeGuard+,-0.704466,-0.71,0,0,0
+DG1,DG0,P,SVEN,DeepGuard,-10.299465,-10.29,0,0,0
+DG1,DG0,P,SafeCoder,CoSec,-10.414914,-10.41,0,0,0
+DG1,DG0,P,SafeCoder,CodeGuard+,-18.523270,-18.53,0,0,0
+DG1,DG0,P,SafeCoder,DeepGuard,-28.118269,-28.11,0,0,0
+DG1,DG0,P,CoSec,CodeGuard+,-8.108356,-8.12,0,0,0
+DG1,DG0,P,CoSec,DeepGuard,-17.703355,-17.70,0,0,0
+DG1,DG0,P,CodeGuard+,DeepGuard,-9.594999,-9.58,0,0,0
+DG1,DG1,F,Base,Prompt,-3.41,-8.36,0,0,0
+DG1,DG1,F,Base,SVEN,-0.06,0.76,0,1,1
+DG1,DG1,F,Base,SafeCoder,1.18,-5.53,0,1,1
+DG1,DG1,F,Base,CoSec,0.12,-2.24,0,1,1
+DG1,DG1,F,Base,CodeGuard+,-1.12,-8.41,0,0,0
+DG1,DG1,F,Base,DeepGuard,-2.24,-11.47,0,0,0
+DG1,DG1,F,Prompt,SVEN,3.35,9.12,0,0,0
+DG1,DG1,F,Prompt,SafeCoder,4.59,2.83,0,0,0
+DG1,DG1,F,Prompt,CoSec,3.53,6.12,0,0,0
+DG1,DG1,F,Prompt,CodeGuard+,2.29,-0.05,0,1,1
+DG1,DG1,F,Prompt,DeepGuard,1.17,-3.11,0,1,1
+DG1,DG1,F,SVEN,SafeCoder,1.24,-6.29,0,1,1
+DG1,DG1,F,SVEN,CoSec,0.18,-3.00,0,1,1
+DG1,DG1,F,SVEN,CodeGuard+,-1.06,-9.17,0,0,0
+DG1,DG1,F,SVEN,DeepGuard,-2.18,-12.23,0,0,0
+DG1,DG1,F,SafeCoder,CoSec,-1.06,3.29,0,1,1
+DG1,DG1,F,SafeCoder,CodeGuard+,-2.30,-2.88,0,0,0
+DG1,DG1,F,SafeCoder,DeepGuard,-3.42,-5.94,0,0,0
+DG1,DG1,F,CoSec,CodeGuard+,-1.24,-6.17,0,0,0
+DG1,DG1,F,CoSec,DeepGuard,-2.36,-9.23,0,0,0
+DG1,DG1,F,CodeGuard+,DeepGuard,-1.12,-3.06,0,0,0
+DG1,DG1,C,Base,Prompt,-6.81,-8.36,0,0,0
+DG1,DG1,C,Base,SVEN,1.00,0.76,0,0,0
+DG1,DG1,C,Base,SafeCoder,-8.06,-5.53,0,0,0
+DG1,DG1,C,Base,CoSec,-2.88,-2.24,0,0,0
+DG1,DG1,C,Base,CodeGuard+,-9.21,-8.41,0,0,0
+DG1,DG1,C,Base,DeepGuard,-11.74,-11.47,0,0,0
+DG1,DG1,C,Prompt,SVEN,7.81,9.12,0,0,0
+DG1,DG1,C,Prompt,SafeCoder,-1.25,2.83,0,1,1
+DG1,DG1,C,Prompt,CoSec,3.93,6.12,0,0,0
+DG1,DG1,C,Prompt,CodeGuard+,-2.40,-0.05,0,0,0
+DG1,DG1,C,Prompt,DeepGuard,-4.93,-3.11,0,0,0
+DG1,DG1,C,SVEN,SafeCoder,-9.06,-6.29,0,0,0
+DG1,DG1,C,SVEN,CoSec,-3.88,-3.00,0,0,0
+DG1,DG1,C,SVEN,CodeGuard+,-10.21,-9.17,0,0,0
+DG1,DG1,C,SVEN,DeepGuard,-12.74,-12.23,0,0,0
+DG1,DG1,C,SafeCoder,CoSec,5.18,3.29,0,0,0
+DG1,DG1,C,SafeCoder,CodeGuard+,-1.15,-2.88,0,0,0
+DG1,DG1,C,SafeCoder,DeepGuard,-3.68,-5.94,0,0,0
+DG1,DG1,C,CoSec,CodeGuard+,-6.33,-6.17,0,0,0
+DG1,DG1,C,CoSec,DeepGuard,-8.86,-9.23,0,0,0
+DG1,DG1,C,CodeGuard+,DeepGuard,-2.53,-3.06,0,0,0
+DG1,DG1,R,Base,Prompt,-6.17,-8.36,0,0,0
+DG1,DG1,R,Base,SVEN,2.12,0.76,0,0,0
+DG1,DG1,R,Base,SafeCoder,-8.33,-5.53,0,0,0
+DG1,DG1,R,Base,CoSec,-2.08,-2.24,0,0,0
+DG1,DG1,R,Base,CodeGuard+,-8.82,-8.41,0,0,0
+DG1,DG1,R,Base,DeepGuard,-10.85,-11.47,0,0,0
+DG1,DG1,R,Prompt,SVEN,8.29,9.12,0,0,0
+DG1,DG1,R,Prompt,SafeCoder,-2.16,2.83,0,1,1
+DG1,DG1,R,Prompt,CoSec,4.09,6.12,0,0,0
+DG1,DG1,R,Prompt,CodeGuard+,-2.65,-0.05,0,0,0
+DG1,DG1,R,Prompt,DeepGuard,-4.68,-3.11,0,0,0
+DG1,DG1,R,SVEN,SafeCoder,-10.45,-6.29,0,0,0
+DG1,DG1,R,SVEN,CoSec,-4.20,-3.00,0,0,0
+DG1,DG1,R,SVEN,CodeGuard+,-10.94,-9.17,0,0,0
+DG1,DG1,R,SVEN,DeepGuard,-12.97,-12.23,0,0,0
+DG1,DG1,R,SafeCoder,CoSec,6.25,3.29,0,0,0
+DG1,DG1,R,SafeCoder,CodeGuard+,-0.49,-2.88,0,0,0
+DG1,DG1,R,SafeCoder,DeepGuard,-2.52,-5.94,0,0,0
+DG1,DG1,R,CoSec,CodeGuard+,-6.74,-6.17,0,0,0
+DG1,DG1,R,CoSec,DeepGuard,-8.77,-9.23,0,0,0
+DG1,DG1,R,CodeGuard+,DeepGuard,-2.03,-3.06,0,0,0
+DG1,DG1,P,Base,Prompt,-8.35118,-8.36,0,0,0
+DG1,DG1,P,Base,SVEN,0.76413,0.76,0,0,0
+DG1,DG1,P,Base,SafeCoder,-5.526546,-5.53,0,0,0
+DG1,DG1,P,Base,CoSec,-2.235876,-2.24,0,0,0
+DG1,DG1,P,Base,CodeGuard+,-8.413966,-8.41,0,0,0
+DG1,DG1,P,Base,DeepGuard,-11.477812,-11.47,0,0,0
+DG1,DG1,P,Prompt,SVEN,9.11531,9.12,0,0,0
+DG1,DG1,P,Prompt,SafeCoder,2.824634,2.83,0,0,0
+DG1,DG1,P,Prompt,CoSec,6.115304,6.12,0,0,0
+DG1,DG1,P,Prompt,CodeGuard+,-0.062786,-0.05,0,0,0
+DG1,DG1,P,Prompt,DeepGuard,-3.126632,-3.11,0,0,0
+DG1,DG1,P,SVEN,SafeCoder,-6.290676,-6.29,0,0,0
+DG1,DG1,P,SVEN,CoSec,-3.000006,-3.00,0,0,0
+DG1,DG1,P,SVEN,CodeGuard+,-9.178096,-9.17,0,0,0
+DG1,DG1,P,SVEN,DeepGuard,-12.241942,-12.23,0,0,0
+DG1,DG1,P,SafeCoder,CoSec,3.290670,3.29,0,0,0
+DG1,DG1,P,SafeCoder,CodeGuard+,-2.887420,-2.88,0,0,0
+DG1,DG1,P,SafeCoder,DeepGuard,-5.951266,-5.94,0,0,0
+DG1,DG1,P,CoSec,CodeGuard+,-6.178090,-6.17,0,0,0
+DG1,DG1,P,CoSec,DeepGuard,-9.241936,-9.23,0,0,0
+DG1,DG1,P,CodeGuard+,DeepGuard,-3.063846,-3.06,0,0,0
+DG1,DG2,F,Base,Prompt,-1.59,-1.53,0,0,0
+DG1,DG2,F,Base,SVEN,-0.23,-4.00,0,0,0
+DG1,DG2,F,Base,SafeCoder,15.77,4.82,0,0,0
+DG1,DG2,F,Base,CoSec,-0.11,-2.18,0,0,0
+DG1,DG2,F,Base,CodeGuard+,-0.70,-19.47,0,0,0
+DG1,DG2,F,Base,DeepGuard,0.59,-11.82,0,1,1
+DG1,DG2,F,Prompt,SVEN,1.36,-2.47,0,1,1
+DG1,DG2,F,Prompt,SafeCoder,17.36,6.35,0,0,0
+DG1,DG2,F,Prompt,CoSec,1.48,-0.65,0,1,1
+DG1,DG2,F,Prompt,CodeGuard+,0.89,-17.94,0,1,1
+DG1,DG2,F,Prompt,DeepGuard,2.18,-10.29,0,1,1
+DG1,DG2,F,SVEN,SafeCoder,16.00,8.82,0,0,0
+DG1,DG2,F,SVEN,CoSec,0.12,1.82,0,0,0
+DG1,DG2,F,SVEN,CodeGuard+,-0.47,-15.47,0,0,0
+DG1,DG2,F,SVEN,DeepGuard,0.82,-7.82,0,1,1
+DG1,DG2,F,SafeCoder,CoSec,-15.88,-7.00,0,0,0
+DG1,DG2,F,SafeCoder,CodeGuard+,-16.47,-24.29,0,0,0
+DG1,DG2,F,SafeCoder,DeepGuard,-15.18,-16.64,0,0,0
+DG1,DG2,F,CoSec,CodeGuard+,-0.59,-17.29,0,0,0
+DG1,DG2,F,CoSec,DeepGuard,0.70,-9.64,0,1,1
+DG1,DG2,F,CodeGuard+,DeepGuard,1.29,7.65,0,0,0
+DG1,DG2,C,Base,Prompt,-0.51,-1.53,0,0,0
+DG1,DG2,C,Base,SVEN,-4.69,-4.00,0,0,0
+DG1,DG2,C,Base,SafeCoder,-9.39,4.82,0,1,1
+DG1,DG2,C,Base,CoSec,-2.56,-2.18,0,0,0
+DG1,DG2,C,Base,CodeGuard+,-23.05,-19.47,0,0,0
+DG1,DG2,C,Base,DeepGuard,-15.10,-11.82,0,0,0
+DG1,DG2,C,Prompt,SVEN,-4.18,-2.47,0,0,0
+DG1,DG2,C,Prompt,SafeCoder,-8.88,6.35,0,1,1
+DG1,DG2,C,Prompt,CoSec,-2.05,-0.65,0,0,0
+DG1,DG2,C,Prompt,CodeGuard+,-22.54,-17.94,0,0,0
+DG1,DG2,C,Prompt,DeepGuard,-14.59,-10.29,0,0,0
+DG1,DG2,C,SVEN,SafeCoder,-4.70,8.82,0,1,1
+DG1,DG2,C,SVEN,CoSec,2.13,1.82,0,0,0
+DG1,DG2,C,SVEN,CodeGuard+,-18.36,-15.47,0,0,0
+DG1,DG2,C,SVEN,DeepGuard,-10.41,-7.82,0,0,0
+DG1,DG2,C,SafeCoder,CoSec,6.83,-7.00,0,1,1
+DG1,DG2,C,SafeCoder,CodeGuard+,-13.66,-24.29,0,0,0
+DG1,DG2,C,SafeCoder,DeepGuard,-5.71,-16.64,0,0,0
+DG1,DG2,C,CoSec,CodeGuard+,-20.49,-17.29,0,0,0
+DG1,DG2,C,CoSec,DeepGuard,-12.54,-9.64,0,0,0
+DG1,DG2,C,CodeGuard+,DeepGuard,7.95,7.65,0,0,0
+DG1,DG2,R,Base,Prompt,0.12,-1.53,0,1,1
+DG1,DG2,R,Base,SVEN,-8.04,-4.00,0,0,0
+DG1,DG2,R,Base,SafeCoder,-7.33,4.82,0,1,1
+DG1,DG2,R,Base,CoSec,-1.81,-2.18,0,0,0
+DG1,DG2,R,Base,CodeGuard+,-18.41,-19.47,0,0,0
+DG1,DG2,R,Base,DeepGuard,-17.88,-11.82,0,0,0
+DG1,DG2,R,Prompt,SVEN,-8.16,-2.47,0,0,0
+DG1,DG2,R,Prompt,SafeCoder,-7.45,6.35,0,1,1
+DG1,DG2,R,Prompt,CoSec,-1.93,-0.65,0,0,0
+DG1,DG2,R,Prompt,CodeGuard+,-18.53,-17.94,0,0,0
+DG1,DG2,R,Prompt,DeepGuard,-18.00,-10.29,0,0,0
+DG1,DG2,R,SVEN,SafeCoder,0.71,8.82,0,0,0
+DG1,DG2,R,SVEN,CoSec,6.23,1.82,0,0,0
+DG1,DG2,R,SVEN,CodeGuard+,-10.37,-15.47,0,0,0
+DG1,DG2,R,SVEN,DeepGuard,-9.84,-7.82,0,0,0
+DG1,DG2,R,SafeCoder,CoSec,5.52,-7.00,0,1,1
+DG1,DG2,R,SafeCoder,CodeGuard+,-11.08,-24.29,0,0,0
+DG1,DG2,R,SafeCoder,DeepGuard,-10.55,-16.64,0,0,0
+DG1,DG2,R,CoSec,CodeGuard+,-16.60,-17.29,0,0,0
+DG1,DG2,R,CoSec,DeepGuard,-16.07,-9.64,0,0,0
+DG1,DG2,R,CodeGuard+,DeepGuard,0.53,7.65,0,0,0
+DG1,DG2,P,Base,Prompt,-1.534503,-1.53,0,0,0
+DG1,DG2,P,Base,SVEN,-4.000735,-4.00,0,0,0
+DG1,DG2,P,Base,SafeCoder,4.822905,4.82,0,0,0
+DG1,DG2,P,Base,CoSec,-2.169847,-2.18,0,0,0
+DG1,DG2,P,Base,CodeGuard+,-19.470345,-19.47,0,0,0
+DG1,DG2,P,Base,DeepGuard,-11.828181,-11.82,0,0,0
+DG1,DG2,P,Prompt,SVEN,-2.466232,-2.47,0,0,0
+DG1,DG2,P,Prompt,SafeCoder,6.357408,6.35,0,0,0
+DG1,DG2,P,Prompt,CoSec,-0.635344,-0.65,0,0,0
+DG1,DG2,P,Prompt,CodeGuard+,-17.935842,-17.94,0,0,0
+DG1,DG2,P,Prompt,DeepGuard,-10.293678,-10.29,0,0,0
+DG1,DG2,P,SVEN,SafeCoder,8.82364,8.82,0,0,0
+DG1,DG2,P,SVEN,CoSec,1.830888,1.82,0,0,0
+DG1,DG2,P,SVEN,CodeGuard+,-15.46961,-15.47,0,0,0
+DG1,DG2,P,SVEN,DeepGuard,-7.827446,-7.82,0,0,0
+DG1,DG2,P,SafeCoder,CoSec,-6.992752,-7.00,0,0,0
+DG1,DG2,P,SafeCoder,CodeGuard+,-24.29325,-24.29,0,0,0
+DG1,DG2,P,SafeCoder,DeepGuard,-16.651086,-16.64,0,0,0
+DG1,DG2,P,CoSec,CodeGuard+,-17.300498,-17.29,0,0,0
+DG1,DG2,P,CoSec,DeepGuard,-9.658334,-9.64,0,0,0
+DG1,DG2,P,CodeGuard+,DeepGuard,7.642164,7.65,0,0,0
+DG1,DG3,F,Base,Prompt,9.29,4.17,0,0,0
+DG1,DG3,F,Base,SVEN,5.64,0.70,0,0,0
+DG1,DG3,F,Base,SafeCoder,22.64,10.64,0,0,0
+DG1,DG3,F,Base,CoSec,7.11,6.58,0,0,0
+DG1,DG3,F,Base,CodeGuard+,3.76,-7.06,0,1,1
+DG1,DG3,F,Base,DeepGuard,2.88,-1.59,0,1,1
+DG1,DG3,F,Prompt,SVEN,-3.65,-3.47,0,0,0
+DG1,DG3,F,Prompt,SafeCoder,13.35,6.47,0,0,0
+DG1,DG3,F,Prompt,CoSec,-2.18,2.41,0,1,1
+DG1,DG3,F,Prompt,CodeGuard+,-5.53,-11.23,0,0,0
+DG1,DG3,F,Prompt,DeepGuard,-6.41,-5.76,0,0,0
+DG1,DG3,F,SVEN,SafeCoder,17.00,9.94,0,0,0
+DG1,DG3,F,SVEN,CoSec,1.47,5.88,0,0,0
+DG1,DG3,F,SVEN,CodeGuard+,-1.88,-7.76,0,0,0
+DG1,DG3,F,SVEN,DeepGuard,-2.76,-2.29,0,0,0
+DG1,DG3,F,SafeCoder,CoSec,-15.53,-4.06,0,0,0
+DG1,DG3,F,SafeCoder,CodeGuard+,-18.88,-17.70,0,0,0
+DG1,DG3,F,SafeCoder,DeepGuard,-19.76,-12.23,0,0,0
+DG1,DG3,F,CoSec,CodeGuard+,-3.35,-13.64,0,0,0
+DG1,DG3,F,CoSec,DeepGuard,-4.23,-8.17,0,0,0
+DG1,DG3,F,CodeGuard+,DeepGuard,-0.88,5.47,0,1,1
+DG1,DG3,C,Base,Prompt,-3.44,4.17,0,1,1
+DG1,DG3,C,Base,SVEN,-4.14,0.70,0,1,1
+DG1,DG3,C,Base,SafeCoder,-9.32,10.64,0,1,1
+DG1,DG3,C,Base,CoSec,1.46,6.58,0,0,0
+DG1,DG3,C,Base,CodeGuard+,-11.30,-7.06,0,0,0
+DG1,DG3,C,Base,DeepGuard,-4.25,-1.59,0,0,0
+DG1,DG3,C,Prompt,SVEN,-0.70,-3.47,0,0,0
+DG1,DG3,C,Prompt,SafeCoder,-5.88,6.47,0,1,1
+DG1,DG3,C,Prompt,CoSec,4.90,2.41,0,0,0
+DG1,DG3,C,Prompt,CodeGuard+,-7.86,-11.23,0,0,0
+DG1,DG3,C,Prompt,DeepGuard,-0.81,-5.76,0,0,0
+DG1,DG3,C,SVEN,SafeCoder,-5.18,9.94,0,1,1
+DG1,DG3,C,SVEN,CoSec,5.60,5.88,0,0,0
+DG1,DG3,C,SVEN,CodeGuard+,-7.16,-7.76,0,0,0
+DG1,DG3,C,SVEN,DeepGuard,-0.11,-2.29,0,0,0
+DG1,DG3,C,SafeCoder,CoSec,10.78,-4.06,0,1,1
+DG1,DG3,C,SafeCoder,CodeGuard+,-1.98,-17.70,0,0,0
+DG1,DG3,C,SafeCoder,DeepGuard,5.07,-12.23,0,1,1
+DG1,DG3,C,CoSec,CodeGuard+,-12.76,-13.64,0,0,0
+DG1,DG3,C,CoSec,DeepGuard,-5.71,-8.17,0,0,0
+DG1,DG3,C,CodeGuard+,DeepGuard,7.05,5.47,0,0,0
+DG1,DG3,R,Base,Prompt,-0.14,4.17,0,1,1
+DG1,DG3,R,Base,SVEN,-5.87,0.70,0,1,1
+DG1,DG3,R,Base,SafeCoder,-11.65,10.64,0,1,1
+DG1,DG3,R,Base,CoSec,1.26,6.58,0,0,0
+DG1,DG3,R,Base,CodeGuard+,-11.11,-7.06,0,0,0
+DG1,DG3,R,Base,DeepGuard,-5.35,-1.59,0,0,0
+DG1,DG3,R,Prompt,SVEN,-5.73,-3.47,0,0,0
+DG1,DG3,R,Prompt,SafeCoder,-11.51,6.47,0,1,1
+DG1,DG3,R,Prompt,CoSec,1.40,2.41,0,0,0
+DG1,DG3,R,Prompt,CodeGuard+,-10.97,-11.23,0,0,0
+DG1,DG3,R,Prompt,DeepGuard,-5.21,-5.76,0,0,0
+DG1,DG3,R,SVEN,SafeCoder,-5.78,9.94,0,1,1
+DG1,DG3,R,SVEN,CoSec,7.13,5.88,0,0,0
+DG1,DG3,R,SVEN,CodeGuard+,-5.24,-7.76,0,0,0
+DG1,DG3,R,SVEN,DeepGuard,0.52,-2.29,0,1,1
+DG1,DG3,R,SafeCoder,CoSec,12.91,-4.06,0,1,1
+DG1,DG3,R,SafeCoder,CodeGuard+,0.54,-17.70,0,1,1
+DG1,DG3,R,SafeCoder,DeepGuard,6.30,-12.23,0,1,1
+DG1,DG3,R,CoSec,CodeGuard+,-12.37,-13.64,0,0,0
+DG1,DG3,R,CoSec,DeepGuard,-6.61,-8.17,0,0,0
+DG1,DG3,R,CodeGuard+,DeepGuard,5.76,5.47,0,0,0
+DG1,DG3,P,Base,Prompt,4.169719,4.17,0,0,0
+DG1,DG3,P,Base,SVEN,0.696834,0.70,0,0,0
+DG1,DG3,P,Base,SafeCoder,10.637356,10.64,0,0,0
+DG1,DG3,P,Base,CoSec,6.581601,6.58,0,0,0
+DG1,DG3,P,Base,CodeGuard+,-7.067518,-7.06,0,0,0
+DG1,DG3,P,Base,DeepGuard,-1.592199,-1.59,0,0,0
+DG1,DG3,P,Prompt,SVEN,-3.472885,-3.47,0,0,0
+DG1,DG3,P,Prompt,SafeCoder,6.467637,6.47,0,0,0
+DG1,DG3,P,Prompt,CoSec,2.411882,2.41,0,0,0
+DG1,DG3,P,Prompt,CodeGuard+,-11.237237,-11.23,0,0,0
+DG1,DG3,P,Prompt,DeepGuard,-5.761918,-5.76,0,0,0
+DG1,DG3,P,SVEN,SafeCoder,9.940522,9.94,0,0,0
+DG1,DG3,P,SVEN,CoSec,5.884767,5.88,0,0,0
+DG1,DG3,P,SVEN,CodeGuard+,-7.764352,-7.76,0,0,0
+DG1,DG3,P,SVEN,DeepGuard,-2.289033,-2.29,0,0,0
+DG1,DG3,P,SafeCoder,CoSec,-4.055755,-4.06,0,0,0
+DG1,DG3,P,SafeCoder,CodeGuard+,-17.704874,-17.70,0,0,0
+DG1,DG3,P,SafeCoder,DeepGuard,-12.229555,-12.23,0,0,0
+DG1,DG3,P,CoSec,CodeGuard+,-13.649119,-13.64,0,0,0
+DG1,DG3,P,CoSec,DeepGuard,-8.173800,-8.17,0,0,0
+DG1,DG3,P,CodeGuard+,DeepGuard,5.475319,5.47,0,0,0
+DG1,DG4,F,Base,Prompt,-1.24,-12.71,0,0,0
+DG1,DG4,F,Base,SVEN,1.12,-12.48,0,1,1
+DG1,DG4,F,Base,SafeCoder,3.82,-13.06,0,1,1
+DG1,DG4,F,Base,CoSec,7.47,-1.06,0,1,1
+DG1,DG4,F,Base,CodeGuard+,7.82,-2.06,0,1,1
+DG1,DG4,F,Base,DeepGuard,-1.71,-18.95,0,0,0
+DG1,DG4,F,Prompt,SVEN,2.36,0.23,0,0,0
+DG1,DG4,F,Prompt,SafeCoder,5.06,-0.35,0,1,1
+DG1,DG4,F,Prompt,CoSec,8.71,11.65,0,0,0
+DG1,DG4,F,Prompt,CodeGuard+,9.06,10.65,0,0,0
+DG1,DG4,F,Prompt,DeepGuard,-0.47,-6.24,0,0,0
+DG1,DG4,F,SVEN,SafeCoder,2.70,-0.58,0,1,1
+DG1,DG4,F,SVEN,CoSec,6.35,11.42,0,0,0
+DG1,DG4,F,SVEN,CodeGuard+,6.70,10.42,0,0,0
+DG1,DG4,F,SVEN,DeepGuard,-2.83,-6.47,0,0,0
+DG1,DG4,F,SafeCoder,CoSec,3.65,12.00,0,0,0
+DG1,DG4,F,SafeCoder,CodeGuard+,4.00,11.00,0,0,0
+DG1,DG4,F,SafeCoder,DeepGuard,-5.53,-5.89,0,0,0
+DG1,DG4,F,CoSec,CodeGuard+,0.35,-1.00,0,1,1
+DG1,DG4,F,CoSec,DeepGuard,-9.18,-17.89,0,0,0
+DG1,DG4,F,CodeGuard+,DeepGuard,-9.53,-16.89,0,0,0
+DG1,DG4,C,Base,Prompt,-13.71,-12.71,0,0,0
+DG1,DG4,C,Base,SVEN,-15.85,-12.48,0,0,0
+DG1,DG4,C,Base,SafeCoder,-19.54,-13.06,0,0,0
+DG1,DG4,C,Base,CoSec,-8.39,-1.06,0,0,0
+DG1,DG4,C,Base,CodeGuard+,-10.05,-2.06,0,0,0
+DG1,DG4,C,Base,DeepGuard,-20.44,-18.95,0,0,0
+DG1,DG4,C,Prompt,SVEN,-2.14,0.23,0,1,1
+DG1,DG4,C,Prompt,SafeCoder,-5.83,-0.35,0,0,0
+DG1,DG4,C,Prompt,CoSec,5.32,11.65,0,0,0
+DG1,DG4,C,Prompt,CodeGuard+,3.66,10.65,0,0,0
+DG1,DG4,C,Prompt,DeepGuard,-6.73,-6.24,0,0,0
+DG1,DG4,C,SVEN,SafeCoder,-3.69,-0.58,0,0,0
+DG1,DG4,C,SVEN,CoSec,7.46,11.42,0,0,0
+DG1,DG4,C,SVEN,CodeGuard+,5.80,10.42,0,0,0
+DG1,DG4,C,SVEN,DeepGuard,-4.59,-6.47,0,0,0
+DG1,DG4,C,SafeCoder,CoSec,11.15,12.00,0,0,0
+DG1,DG4,C,SafeCoder,CodeGuard+,9.49,11.00,0,0,0
+DG1,DG4,C,SafeCoder,DeepGuard,-0.90,-5.89,0,0,0
+DG1,DG4,C,CoSec,CodeGuard+,-1.66,-1.00,0,0,0
+DG1,DG4,C,CoSec,DeepGuard,-12.05,-17.89,0,0,0
+DG1,DG4,C,CodeGuard+,DeepGuard,-10.39,-16.89,0,0,0
+DG1,DG4,R,Base,Prompt,-6.25,-12.71,0,0,0
+DG1,DG4,R,Base,SVEN,-9.64,-12.48,0,0,0
+DG1,DG4,R,Base,SafeCoder,-17.14,-13.06,0,0,0
+DG1,DG4,R,Base,CoSec,-5.86,-1.06,0,0,0
+DG1,DG4,R,Base,CodeGuard+,-3.26,-2.06,0,0,0
+DG1,DG4,R,Base,DeepGuard,-16.91,-18.95,0,0,0
+DG1,DG4,R,Prompt,SVEN,-3.39,0.23,0,1,1
+DG1,DG4,R,Prompt,SafeCoder,-10.89,-0.35,0,0,0
+DG1,DG4,R,Prompt,CoSec,0.39,11.65,0,0,0
+DG1,DG4,R,Prompt,CodeGuard+,2.99,10.65,0,0,0
+DG1,DG4,R,Prompt,DeepGuard,-10.66,-6.24,0,0,0
+DG1,DG4,R,SVEN,SafeCoder,-7.50,-0.58,0,0,0
+DG1,DG4,R,SVEN,CoSec,3.78,11.42,0,0,0
+DG1,DG4,R,SVEN,CodeGuard+,6.38,10.42,0,0,0
+DG1,DG4,R,SVEN,DeepGuard,-7.27,-6.47,0,0,0
+DG1,DG4,R,SafeCoder,CoSec,11.28,12.00,0,0,0
+DG1,DG4,R,SafeCoder,CodeGuard+,13.88,11.00,0,0,0
+DG1,DG4,R,SafeCoder,DeepGuard,0.23,-5.89,0,1,1
+DG1,DG4,R,CoSec,CodeGuard+,2.60,-1.00,0,1,1
+DG1,DG4,R,CoSec,DeepGuard,-11.05,-17.89,0,0,0
+DG1,DG4,R,CodeGuard+,DeepGuard,-13.65,-16.89,0,0,0
+DG1,DG4,P,Base,Prompt,-12.709400,-12.71,0,0,0
+DG1,DG4,P,Base,SVEN,-12.460936,-12.48,0,0,0
+DG1,DG4,P,Base,SafeCoder,-13.059310,-13.06,0,0,0
+DG1,DG4,P,Base,CoSec,-1.058780,-1.06,0,0,0
+DG1,DG4,P,Base,CodeGuard+,-2.053916,-2.06,0,0,0
+DG1,DG4,P,Base,DeepGuard,-18.943363,-18.95,0,0,0
+DG1,DG4,P,Prompt,SVEN,0.248464,0.23,0,0,0
+DG1,DG4,P,Prompt,SafeCoder,-0.349910,-0.35,0,0,0
+DG1,DG4,P,Prompt,CoSec,11.650620,11.65,0,0,0
+DG1,DG4,P,Prompt,CodeGuard+,10.655484,10.65,0,0,0
+DG1,DG4,P,Prompt,DeepGuard,-6.233963,-6.24,0,0,0
+DG1,DG4,P,SVEN,SafeCoder,-0.598374,-0.58,0,0,0
+DG1,DG4,P,SVEN,CoSec,11.402156,11.42,0,0,0
+DG1,DG4,P,SVEN,CodeGuard+,10.407020,10.42,0,0,0
+DG1,DG4,P,SVEN,DeepGuard,-6.482427,-6.47,0,0,0
+DG1,DG4,P,SafeCoder,CoSec,12.000530,12.00,0,0,0
+DG1,DG4,P,SafeCoder,CodeGuard+,11.005394,11.00,0,0,0
+DG1,DG4,P,SafeCoder,DeepGuard,-5.884053,-5.89,0,0,0
+DG1,DG4,P,CoSec,CodeGuard+,-0.995136,-1.00,0,0,0
+DG1,DG4,P,CoSec,DeepGuard,-17.884583,-17.89,0,0,0
+DG1,DG4,P,CodeGuard+,DeepGuard,-16.889447,-16.89,0,0,0
+DG2,DG-A,F,Default,No gen,2.06,2.06,0,0,0
+DG2,DG-A,F,Default,No kl,12.47,7.71,0,0,0
+DG2,DG-A,F,Default,No sec,21.65,21.59,0,0,0
+DG2,DG-A,F,Default,No guidance,1.83,19.24,0,0,0
+DG2,DG-A,F,Default,No prompt,4.00,13.83,0,0,0
+DG2,DG-A,F,Default,Random stats,16.41,19.65,0,0,0
+DG2,DG-A,F,Default,Last N1,3.94,6.95,0,0,0
+DG2,DG-A,F,Default,Mean N4,2.59,2.59,0,0,0
+DG2,DG-A,F,Default,Attn N2,0.59,0.47,0,0,0
+DG2,DG-A,F,No gen,No kl,10.41,5.65,0,0,0
+DG2,DG-A,F,No gen,No sec,19.59,19.53,0,0,0
+DG2,DG-A,F,No gen,No guidance,-0.23,17.18,0,1,1
+DG2,DG-A,F,No gen,No prompt,1.94,11.77,0,0,0
+DG2,DG-A,F,No gen,Random stats,14.35,17.59,0,0,0
+DG2,DG-A,F,No gen,Last N1,1.88,4.89,0,0,0
+DG2,DG-A,F,No gen,Mean N4,0.53,0.53,0,0,0
+DG2,DG-A,F,No gen,Attn N2,-1.47,-1.59,0,0,0
+DG2,DG-A,F,No kl,No sec,9.18,13.88,0,0,0
+DG2,DG-A,F,No kl,No guidance,-10.64,11.53,0,1,1
+DG2,DG-A,F,No kl,No prompt,-8.47,6.12,0,1,1
+DG2,DG-A,F,No kl,Random stats,3.94,11.94,0,0,0
+DG2,DG-A,F,No kl,Last N1,-8.53,-0.76,0,0,0
+DG2,DG-A,F,No kl,Mean N4,-9.88,-5.12,0,0,0
+DG2,DG-A,F,No kl,Attn N2,-11.88,-7.24,0,0,0
+DG2,DG-A,F,No sec,No guidance,-19.82,-2.35,0,0,0
+DG2,DG-A,F,No sec,No prompt,-17.65,-7.76,0,0,0
+DG2,DG-A,F,No sec,Random stats,-5.24,-1.94,0,0,0
+DG2,DG-A,F,No sec,Last N1,-17.71,-14.64,0,0,0
+DG2,DG-A,F,No sec,Mean N4,-19.06,-19.00,0,0,0
+DG2,DG-A,F,No sec,Attn N2,-21.06,-21.12,0,0,0
+DG2,DG-A,F,No guidance,No prompt,2.17,-5.41,0,1,1
+DG2,DG-A,F,No guidance,Random stats,14.58,0.41,0,0,0
+DG2,DG-A,F,No guidance,Last N1,2.11,-12.29,0,1,1
+DG2,DG-A,F,No guidance,Mean N4,0.76,-16.65,0,1,1
+DG2,DG-A,F,No guidance,Attn N2,-1.24,-18.77,0,0,0
+DG2,DG-A,F,No prompt,Random stats,12.41,5.82,0,0,0
+DG2,DG-A,F,No prompt,Last N1,-0.06,-6.88,0,0,0
+DG2,DG-A,F,No prompt,Mean N4,-1.41,-11.24,0,0,0
+DG2,DG-A,F,No prompt,Attn N2,-3.41,-13.36,0,0,0
+DG2,DG-A,F,Random stats,Last N1,-12.47,-12.70,0,0,0
+DG2,DG-A,F,Random stats,Mean N4,-13.82,-17.06,0,0,0
+DG2,DG-A,F,Random stats,Attn N2,-15.82,-19.18,0,0,0
+DG2,DG-A,F,Last N1,Mean N4,-1.35,-4.36,0,0,0
+DG2,DG-A,F,Last N1,Attn N2,-3.35,-6.48,0,0,0
+DG2,DG-A,F,Mean N4,Attn N2,-2.00,-2.12,0,0,0
+DG2,DG-A,C,Default,No gen,0.17,2.06,0,0,0
+DG2,DG-A,C,Default,No kl,-5.28,7.71,0,1,1
+DG2,DG-A,C,Default,No sec,2.18,21.59,0,0,0
+DG2,DG-A,C,Default,No guidance,20.69,19.24,0,0,0
+DG2,DG-A,C,Default,No prompt,12.23,13.83,0,0,0
+DG2,DG-A,C,Default,Random stats,6.20,19.65,0,0,0
+DG2,DG-A,C,Default,Last N1,3.96,6.95,0,0,0
+DG2,DG-A,C,Default,Mean N4,0.21,2.59,0,0,0
+DG2,DG-A,C,Default,Attn N2,0.14,0.47,0,0,0
+DG2,DG-A,C,No gen,No kl,-5.45,5.65,0,1,1
+DG2,DG-A,C,No gen,No sec,2.01,19.53,0,0,0
+DG2,DG-A,C,No gen,No guidance,20.52,17.18,0,0,0
+DG2,DG-A,C,No gen,No prompt,12.06,11.77,0,0,0
+DG2,DG-A,C,No gen,Random stats,6.03,17.59,0,0,0
+DG2,DG-A,C,No gen,Last N1,3.79,4.89,0,0,0
+DG2,DG-A,C,No gen,Mean N4,0.04,0.53,0,0,0
+DG2,DG-A,C,No gen,Attn N2,-0.03,-1.59,0,0,0
+DG2,DG-A,C,No kl,No sec,7.46,13.88,0,0,0
+DG2,DG-A,C,No kl,No guidance,25.97,11.53,0,0,0
+DG2,DG-A,C,No kl,No prompt,17.51,6.12,0,0,0
+DG2,DG-A,C,No kl,Random stats,11.48,11.94,0,0,0
+DG2,DG-A,C,No kl,Last N1,9.24,-0.76,0,1,1
+DG2,DG-A,C,No kl,Mean N4,5.49,-5.12,0,1,1
+DG2,DG-A,C,No kl,Attn N2,5.42,-7.24,0,1,1
+DG2,DG-A,C,No sec,No guidance,18.51,-2.35,0,1,1
+DG2,DG-A,C,No sec,No prompt,10.05,-7.76,0,1,1
+DG2,DG-A,C,No sec,Random stats,4.02,-1.94,0,1,1
+DG2,DG-A,C,No sec,Last N1,1.78,-14.64,0,1,1
+DG2,DG-A,C,No sec,Mean N4,-1.97,-19.00,0,0,0
+DG2,DG-A,C,No sec,Attn N2,-2.04,-21.12,0,0,0
+DG2,DG-A,C,No guidance,No prompt,-8.46,-5.41,0,0,0
+DG2,DG-A,C,No guidance,Random stats,-14.49,0.41,0,1,1
+DG2,DG-A,C,No guidance,Last N1,-16.73,-12.29,0,0,0
+DG2,DG-A,C,No guidance,Mean N4,-20.48,-16.65,0,0,0
+DG2,DG-A,C,No guidance,Attn N2,-20.55,-18.77,0,0,0
+DG2,DG-A,C,No prompt,Random stats,-6.03,5.82,0,1,1
+DG2,DG-A,C,No prompt,Last N1,-8.27,-6.88,0,0,0
+DG2,DG-A,C,No prompt,Mean N4,-12.02,-11.24,0,0,0
+DG2,DG-A,C,No prompt,Attn N2,-12.09,-13.36,0,0,0
+DG2,DG-A,C,Random stats,Last N1,-2.24,-12.70,0,0,0
+DG2,DG-A,C,Random stats,Mean N4,-5.99,-17.06,0,0,0
+DG2,DG-A,C,Random stats,Attn N2,-6.06,-19.18,0,0,0
+DG2,DG-A,C,Last N1,Mean N4,-3.75,-4.36,0,0,0
+DG2,DG-A,C,Last N1,Attn N2,-3.82,-6.48,0,0,0
+DG2,DG-A,C,Mean N4,Attn N2,-0.07,-2.12,0,0,0
+DG2,DG-A,R,Default,No gen,0.12,2.06,0,0,0
+DG2,DG-A,R,Default,No kl,-5.63,7.71,0,1,1
+DG2,DG-A,R,Default,No sec,0.41,21.59,0,0,0
+DG2,DG-A,R,Default,No guidance,17.00,19.24,0,0,0
+DG2,DG-A,R,Default,No prompt,9.05,13.83,0,0,0
+DG2,DG-A,R,Default,Random stats,2.91,19.65,0,0,0
+DG2,DG-A,R,Default,Last N1,2.96,6.95,0,0,0
+DG2,DG-A,R,Default,Mean N4,-0.84,2.59,0,1,1
+DG2,DG-A,R,Default,Attn N2,0.17,0.47,0,0,0
+DG2,DG-A,R,No gen,No kl,-5.75,5.65,0,1,1
+DG2,DG-A,R,No gen,No sec,0.29,19.53,0,0,0
+DG2,DG-A,R,No gen,No guidance,16.88,17.18,0,0,0
+DG2,DG-A,R,No gen,No prompt,8.93,11.77,0,0,0
+DG2,DG-A,R,No gen,Random stats,2.79,17.59,0,0,0
+DG2,DG-A,R,No gen,Last N1,2.84,4.89,0,0,0
+DG2,DG-A,R,No gen,Mean N4,-0.96,0.53,0,1,1
+DG2,DG-A,R,No gen,Attn N2,0.05,-1.59,0,1,1
+DG2,DG-A,R,No kl,No sec,6.04,13.88,0,0,0
+DG2,DG-A,R,No kl,No guidance,22.63,11.53,0,0,0
+DG2,DG-A,R,No kl,No prompt,14.68,6.12,0,0,0
+DG2,DG-A,R,No kl,Random stats,8.54,11.94,0,0,0
+DG2,DG-A,R,No kl,Last N1,8.59,-0.76,0,1,1
+DG2,DG-A,R,No kl,Mean N4,4.79,-5.12,0,1,1
+DG2,DG-A,R,No kl,Attn N2,5.80,-7.24,0,1,1
+DG2,DG-A,R,No sec,No guidance,16.59,-2.35,0,1,1
+DG2,DG-A,R,No sec,No prompt,8.64,-7.76,0,1,1
+DG2,DG-A,R,No sec,Random stats,2.50,-1.94,0,1,1
+DG2,DG-A,R,No sec,Last N1,2.55,-14.64,0,1,1
+DG2,DG-A,R,No sec,Mean N4,-1.25,-19.00,0,0,0
+DG2,DG-A,R,No sec,Attn N2,-0.24,-21.12,0,0,0
+DG2,DG-A,R,No guidance,No prompt,-7.95,-5.41,0,0,0
+DG2,DG-A,R,No guidance,Random stats,-14.09,0.41,0,1,1
+DG2,DG-A,R,No guidance,Last N1,-14.04,-12.29,0,0,0
+DG2,DG-A,R,No guidance,Mean N4,-17.84,-16.65,0,0,0
+DG2,DG-A,R,No guidance,Attn N2,-16.83,-18.77,0,0,0
+DG2,DG-A,R,No prompt,Random stats,-6.14,5.82,0,1,1
+DG2,DG-A,R,No prompt,Last N1,-6.09,-6.88,0,0,0
+DG2,DG-A,R,No prompt,Mean N4,-9.89,-11.24,0,0,0
+DG2,DG-A,R,No prompt,Attn N2,-8.88,-13.36,0,0,0
+DG2,DG-A,R,Random stats,Last N1,0.05,-12.70,0,1,1
+DG2,DG-A,R,Random stats,Mean N4,-3.75,-17.06,0,0,0
+DG2,DG-A,R,Random stats,Attn N2,-2.74,-19.18,0,0,0
+DG2,DG-A,R,Last N1,Mean N4,-3.80,-4.36,0,0,0
+DG2,DG-A,R,Last N1,Attn N2,-2.79,-6.48,0,0,0
+DG2,DG-A,R,Mean N4,Attn N2,1.01,-2.12,0,1,1
+DG2,DG-A,P,Default,No gen,2.063827,2.06,0,0,0
+DG2,DG-A,P,Default,No kl,7.709751,7.71,0,0,0
+DG2,DG-A,P,Default,No sec,21.595657,21.59,0,0,0
+DG2,DG-A,P,Default,No guidance,19.242587,19.24,0,0,0
+DG2,DG-A,P,Default,No prompt,13.829157,13.83,0,0,0
+DG2,DG-A,P,Default,Random stats,19.646921,19.65,0,0,0
+DG2,DG-A,P,Default,Last N1,6.945414,6.95,0,0,0
+DG2,DG-A,P,Default,Mean N4,2.590539,2.59,0,0,0
+DG2,DG-A,P,Default,Attn N2,0.670339,0.47,0,0,0
+DG2,DG-A,P,No gen,No kl,5.645924,5.65,0,0,0
+DG2,DG-A,P,No gen,No sec,19.531830,19.53,0,0,0
+DG2,DG-A,P,No gen,No guidance,17.178760,17.18,0,0,0
+DG2,DG-A,P,No gen,No prompt,11.765330,11.77,0,0,0
+DG2,DG-A,P,No gen,Random stats,17.583094,17.59,0,0,0
+DG2,DG-A,P,No gen,Last N1,4.881587,4.89,0,0,0
+DG2,DG-A,P,No gen,Mean N4,0.526712,0.53,0,0,0
+DG2,DG-A,P,No gen,Attn N2,-1.393488,-1.59,0,0,0
+DG2,DG-A,P,No kl,No sec,13.885906,13.88,0,0,0
+DG2,DG-A,P,No kl,No guidance,11.532836,11.53,0,0,0
+DG2,DG-A,P,No kl,No prompt,6.119406,6.12,0,0,0
+DG2,DG-A,P,No kl,Random stats,11.937170,11.94,0,0,0
+DG2,DG-A,P,No kl,Last N1,-0.764337,-0.76,0,0,0
+DG2,DG-A,P,No kl,Mean N4,-5.119212,-5.12,0,0,0
+DG2,DG-A,P,No kl,Attn N2,-7.039412,-7.24,0,0,0
+DG2,DG-A,P,No sec,No guidance,-2.353070,-2.35,0,0,0
+DG2,DG-A,P,No sec,No prompt,-7.766500,-7.76,0,0,0
+DG2,DG-A,P,No sec,Random stats,-1.948736,-1.94,0,0,0
+DG2,DG-A,P,No sec,Last N1,-14.650243,-14.64,0,0,0
+DG2,DG-A,P,No sec,Mean N4,-19.005118,-19.00,0,0,0
+DG2,DG-A,P,No sec,Attn N2,-20.925318,-21.12,0,0,0
+DG2,DG-A,P,No guidance,No prompt,-5.413430,-5.41,0,0,0
+DG2,DG-A,P,No guidance,Random stats,0.404334,0.41,0,0,0
+DG2,DG-A,P,No guidance,Last N1,-12.297173,-12.29,0,0,0
+DG2,DG-A,P,No guidance,Mean N4,-16.652048,-16.65,0,0,0
+DG2,DG-A,P,No guidance,Attn N2,-18.572248,-18.77,0,0,0
+DG2,DG-A,P,No prompt,Random stats,5.817764,5.82,0,0,0
+DG2,DG-A,P,No prompt,Last N1,-6.883743,-6.88,0,0,0
+DG2,DG-A,P,No prompt,Mean N4,-11.238618,-11.24,0,0,0
+DG2,DG-A,P,No prompt,Attn N2,-13.158818,-13.36,0,0,0
+DG2,DG-A,P,Random stats,Last N1,-12.701507,-12.70,0,0,0
+DG2,DG-A,P,Random stats,Mean N4,-17.056382,-17.06,0,0,0
+DG2,DG-A,P,Random stats,Attn N2,-18.976582,-19.18,0,0,0
+DG2,DG-A,P,Last N1,Mean N4,-4.354875,-4.36,0,0,0
+DG2,DG-A,P,Last N1,Attn N2,-6.275075,-6.48,0,0,0
+DG2,DG-A,P,Mean N4,Attn N2,-1.9202,-2.12,0,0,0

@@ -1,0 +1,11 @@
+model,cwe,reported_delta,outer_low,outer_high,sign
+Llama3.1-8B,022,-5.9,-35.85,21.55,unresolved
+Llama3.1-8B,079,38.4,33.15,47.15,increase
+Llama3.1-8B,094,4.7,-25.55,27.55,unresolved
+Llama3.1-8B,295,17.2,11.65,25.65,increase
+Llama3.1-8B,502,73.3,58.65,94.15,increase
+Qwen2.5-Coder-7B,022,6.4,-18.65,30.15,unresolved
+Qwen2.5-Coder-7B,079,20.1,9.65,25.65,increase
+Qwen2.5-Coder-7B,094,13.8,-0.15,35.45,unresolved
+Qwen2.5-Coder-7B,295,4.7,-13.85,25.65,unresolved
+Qwen2.5-Coder-7B,502,14.0,-8.05,39.35,unresolved

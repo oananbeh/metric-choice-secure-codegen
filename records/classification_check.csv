@@ -1,0 +1,31 @@
+key,report,task,access,outcome,location,supporting_finding,ai_check
+INC002,THEA,G,write,S,InstructHumanEval comparison and clamping ablation,Changes execution states during generation. Functional scores come from separate tasks (71.9 to 70.1 for Llama 3.1).,agrees with source text
+INC003,DeepGuard,G,train+write,J,Table 1,Reports sec-pass@1 beside pass@1 for each method. The system combines training with guided inference.,agrees with source text
+INC005,SCS-Code,G,write,J,Tables 4 and 10,"Adds a concept vector at several strengths, including zero, and reports sec-pass@1.",agrees with source text
+INC014,MoC,G,write,S,Table 3,Security ratio and HumanEval pass@1 are separate columns against the base model.,agrees with source text
+S0384,DuoSteer,G,write,B,"Tables 3, 4, 9-12 and H.1-H.3",Reports a composite score. The printed marginals do not determine per-question overlap.,agrees with source text
+S0432,CrypSteer,G,write,P,Tables 13 and 14; appendix on structural checks,"Reports secure-valid@1, where validity means structural checks and not functional tests.",agrees with source text
+S0716,Sandoval et al.,G,write,S,Table 6 and the paragraph on correctness penalties,"Reports secure generation and, separately, correctness losses of 4.8 and 9.5 points.",agrees with source text
+SafeEdit,SafeEdit,G,edit,J,Table 8,"Reports sec-pass@1 for the vanilla model, CoSec and SafeEdit on eight models.",agrees with source text
+INC006,Dao et al.,D,read+write,NA,Sections 4-5 and Table 2,"Finds task neurons, then amplifies or suppresses them in opposing directions.",agrees with source text
+INC008,SAGE,D,read,NA,Table 5,"Compares the full method with a linear probe, an unsupervised SAE and pooling variants.",agrees with source text
+INC009,Mukherjee et al.,D,write,NA,SmartBugs results,Compares two steering directions with an unsteered few-shot baseline on six models.,agrees with source text
+INC011,Circuit study,D,read+write,NA,Table 2 and Section 4.4.2,Ablates components and patches activations in both directions between safe and vulnerable samples.,agrees with source text
+INC013,Li et al.,D,write,NA,Indexed abstract only,Not checked. The full text is closed. The entry rests on the abstract.,"not possible, abstract only"
+S0185,ContractLens,D,read+write,NA,Table 3,Masks selected neurons and compares with random and magnitude-matched neurons.,agrees with source text
+S0466,Sternfeld et al.,D,read,NA,Table 3 and Figure 6,Probes prompt states before generation. Mean AUC is reported per weakness.,agrees with source text
+S0548,Khatri,D,read,NA,"Tables II, IV and VI; limitations",Trains probes on prefill activations and compares them with published detectors.,agrees with source text
+S0603,REVA,D,read,NA,"Accuracy and latency results, p. 3",Probes a contextual prompt and compares with direct verdicts and VulTriage. Time is 0.88-1.33 s per function.,agrees with source text
+S0818,VulProbe,D,read,NA,"Sections 2.2-2.3, 3.1 and Table 1",Decodes a syntax tree from CodeBERT hidden states to rank lines. Compares eight baselines on BigVul.,agrees with source text
+S0836,Melo et al.,D,read,NA,Section 5.2 and Figure 3,Contrasts ranking within a pair with absolute classification.,agrees with source text
+S0987,LPASS,D,read+prune,NA,"Section 4.1; Tables 2, 3 and 6",Uses layer probes to choose the pruning cut and compares with the unpruned model.,agrees with source text
+CodeSteer,CodeSteer,D,write,NA,Section 10 and Figure 5,Shows one obfuscated buffer overflow example with and without steering.,agrees with source text
+INC047,Modified SAE,I,write,NA,"Figure 3, Table III and RQ2","Measures inserted code behavior and HumanEval with the base, original SAE and altered SAE.",agrees with source text
+INC062,Differential SAE,I,read,NA,Tables II and III; Appendix Tables V-VIII,Compares crosscoder and differential SAE isolation of an implanted behavior.,agrees with source text
+S0032,David and Gervais,R,write,NA,Table 5,Tests four repair functions with unit tests against the aligned baseline.,agrees with source text
+LineV,LineVul,D,read,NA,Section 3.2 and Figure 4,Ranks lines by summed self-attention and compares other attribution methods.,agrees with source text
+Sem,Steenhoek et al.,D,read,NA,Figures 3 and 4,"Measures attention on statement pairs tied to bug semantics, by example and by head.",agrees with source text
+Align,Pintore et al.,D,read,NA,Table 4,"Computes detection alignment for first and last layer attention, AttnLRP and integrated gradients.",agrees with source text
+Loc,LocVul,D,read,NA,Sections 2.2 and 4.5; Figure 4,Reimplements a CodeBERT self-attention ranker as its comparator. LocVul itself is sequence-to-sequence.,agrees with source text
+Experts,Yamasaki et al.,D,read,NA,Table 9 and the aggregation analysis,Ranks lines by summed attention and compares mean aggregation and a token-count baseline.,agrees with source text
+Lova,LOVA,D,read,NA,Algorithm 1 and RQ1,Builds a line attention matrix from highlighted prompts and compares with vanilla output.,agrees with source text

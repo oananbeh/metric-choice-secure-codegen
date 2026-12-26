@@ -1,0 +1,9 @@
+version,rule,selected,loss,reversed_pairs
+printed,F,SCS-Code,7.84,2
+printed,C,Hybrid (SafeCoder + SCS),0.0,0
+printed,R,Hybrid (SafeCoder + SCS),0.0,0
+printed,M,Hybrid (SafeCoder + SCS),0.0,0
+table4_row,F,SCS-Code,1.31,2
+table4_row,C,Hybrid (SafeCoder + SCS),0.0,0
+table4_row,R,Hybrid (SafeCoder + SCS),0.0,0
+table4_row,M,SCS-Code,1.31,2

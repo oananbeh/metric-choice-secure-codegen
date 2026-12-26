@@ -1,0 +1,1258 @@
+key,flag,decision,prior,title
+S0002,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,1064 - AlignTree: Efficient Defense Against LLM Jailbreak Attacks
+S0003,0,retain previous exclusion,EC5_NoSecurityOrSafety,1165 - Silenced Biases: The Dark Side LLMs Learned to Refuse
+S0004,0,retain previous exclusion,EC4_NoActivationMech,366 - Causal Reward Adjustment: Mitigating Reward Hacking in External Reasoning via Backdoor Correction
+S0005,0,retain previous exclusion,EC5_NoSecurityOrSafety,"[SUPERSEDED] Calibration Poisoning, Not Erasure: Substrate Honesty Probes Survive Knowledge-Preserving Weight Attacks When the Auditor's Calibration Is Private"
+S0006,1,retain previous exclusion,EC4_NoActivationMech,A Compartmental Framework for Analysing Malware Transmission in WSNs with Dual Infection Pathways
+S0007,0,retain previous exclusion,EC3_OutOfScope_Domain,"A Comprehensive Review of Trustworthy and Explainable Artificial Intelligence: Foundations, Methods, Sector Applications, and Open Research Directions"
+S0008,0,retain previous exclusion,EC2_SecondaryOrSurvey,"A comprehensive survey of RAG hallucination mitigation: an architecture-aware analysis of retrieval, fusion and generation failures"
+S0009,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,A Cross-Architecture Audit of Direction-Based Inference-Time Defences in Vision-Language Models
+S0010,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,A Dead Call Cannot Leak: Liveness-Guarded Measurement of Canary Leakage from Shared Agent Skill Pools
+S0011,0,retain previous exclusion,EC3_OutOfScope_Domain,A Dominant Diffuse Phase in the Sparse Autoencoder Phase Diagram
+S0012,1,retain previous exclusion,EC4_NoActivationMech,A Fuzzy ELECTRE III Method for Mitigating Malware Attacks on Mobile Devices
+S0013,0,retain previous exclusion,EC3_OutOfScope_Domain,A Geometric Information Bottleneck for Activation Steering
+S0014,0,retain previous exclusion,EC4_NoActivationMech,A Hybrid Framework for Intrusion Detection and Attack Classification Using Network Security and Data Mining Techniques
+S0015,0,retain previous exclusion,EC4_NoActivationMech,A Lightweight Hybrid Intrusion Detection System for IoT Networks
+S0016,1,retain previous exclusion,EC4_NoActivationMech,A Measurement Study of AI-Environment Realism Gaps in Malware-Analysis Sandboxes
+S0017,0,retain previous exclusion,EC5_NoSecurityOrSafety,A Mechanistic Lens on Semantic Conflicts: Using Activation Patching to Understand LLM Behavior
+S0018,0,retain previous exclusion,EC4_NoActivationMech,A Pi-Based Framework for In-Vehicle Android App Security Triage
+S0019,0,retain previous exclusion,EC4_NoActivationMech,"A pre-registered, leak-free evaluation of activation-delta override detection in frozen LLMs, with a focus on benign imperative-constraint false positives and an exploratory mechanistic analysis of layer-wise decodability"
+S0020,1,retain previous exclusion,EC4_NoActivationMech,A Real-Time IoT Vulnerability Detection Framework with Hybrid Discovery and CVE Correlation
+S0021,0,retain previous exclusion,EC4_NoActivationMech,"A Recovered Trigger Is Not a Verdict: What Trigger Recovery Establishes About Whether a Language Model Was Poisoned, Why a Search Result Depends on Its Candidate Set, Its Objective and Its Acceptance Rule, and What a Poisoning Screen Has to Report"
+S0022,0,retain previous exclusion,EC3_OutOfScope_Domain,A Robust Space-Time Adaptive Processing Method by Linear Programming
+S0023,0,retain previous exclusion,EC5_NoSecurityOrSafety,A Self-Healing Multi-Agent Data Loss Prevention (DLP) Proxy with Context-Aware PII Sanitization and SLA-Driven Circuit Breaking for Enterprise LLMs
+S0024,1,retain previous exclusion,EC2_SecondaryOrSurvey,"A Survey of Large Audio Language Models: Generalization, Trustworthiness, and Outlook"
+S0025,1,retain previous exclusion,EC2_SecondaryOrSurvey,A Systematic Literature Review on Detecting Software Vulnerabilities with Large Language Models
+S0026,0,retain previous exclusion,EC2_SecondaryOrSurvey,A Systematic Review of Evaluation of How AI Systems Behaves When Unmonitored
+S0027,0,retain previous exclusion,EC3_OutOfScope_Domain,A Theory of Governed Co-Creation: The Epistemology of Human-AI Cybernetic Authorship
+S0028,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,A Transformer Is All You Need
+S0029,0,retain previous exclusion,EC3_OutOfScope_Domain,A Two-Axis Evaluation Metric for Trustworthiness in Sparse Autoencoders for Mechanistic Interpretability
+S0030,1,retain previous exclusion,EC4_NoActivationMech,"A Validated Prompt Bank for Malicious Code Generation: Separating Executable Weapons from Security Knowledge in 1,554 Consensus-Labeled Prompts"
+S0031,1,retain previous exclusion,EC4_NoActivationMech,A15 sandbox-artefact audit: code and derived data for 'Deep learning attribution of malware families from sandbox behaviour traces transfers poorly between installations of the same sandbox'
+S0032,0,recover,EC4_NoActivationMech,Ablating Safety: Mechanisms for Removing Alignment in Language Models for Security Applications
+S0035,0,retain previous exclusion,EC4_NoActivationMech,ACOFuzz: Memory-Error-Sensitive Fuzzing Driven by Address-Computation-Operand-Aware Feedback Mechanism
+S0036,1,retain previous exclusion,EC4_NoActivationMech,Actionable Activation Directions for Detecting and Mitigating Emergent Misalignment Across Language Model Families
+S0038,0,retain previous exclusion,EC3_OutOfScope_Domain,Activation patching in controlled CNNs: reproducibility artifact
+S0039,0,retain previous exclusion,EC4_NoActivationMech,"Activation probes versus a fine-tuned guard for prompt injection in long documents: parity on the training payload, an advantage on an unseen one"
+S0042,0,retain previous exclusion,EC3_OutOfScope_Domain,Activation Steering Transfer to Agents: One Gain Ratio Does Not Identify Potency and Efficacy
+S0043,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Activation Steering with a Feedback Controller
+S0044,0,retain previous exclusion,EC4_NoActivationMech,Activation Surgery: Jailbreaking White-Box LLMs Without Touching the Prompt
+S0045,0,retain previous exclusion,EC4_NoActivationMech,"Activation-Delta Probes for Prompt Injection on Small Qwen Models: False Alarms, Unseen Styles and Probe Disagreement"
+S0046,0,retain previous exclusion,EC4_NoActivationMech,Adaptive Detection of Range-Spread Targets With Phase Uncertainty via Semidefinite Programming
+S0047,1,retain previous exclusion,EC3_OutOfScope_Domain,Adaptive Steering and Remasking for Safe Generation in Diffusion Language Models
+S0048,0,retain previous exclusion,EC5_NoSecurityOrSafety,AdaptiveK: Complexity-Driven Sparse Autoencoders for Interpretable Language Model Representations
+S0049,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Addition by Subtraction: Toward Mitigating Fragile Safety Alignment in Large Language Models
+S0050,1,retain previous exclusion,EC3_OutOfScope_Domain,Addressing the Deployment Gap: Hybrid Symbolic-Statistical Vulnerability Detection in Safety-Critical C/C++ Systems
+S0051,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"Advancing Understanding, Detection, and Mitigation of LLM Hallucinations"
+S0052,0,retain previous exclusion,EC4_NoActivationMech,Adversarial Attacks on Code Large Language Models Using Reinforcement Learning
+S0053,0,retain previous exclusion,EC5_NoSecurityOrSafety,Adversarial Robustness of Activation Steering in Large Language Models
+S0054,0,retain previous exclusion,EC4_NoActivationMech,"Advice Is Not Effort: When a Language Model's Stated Preferences Predict Its Behaviour, Why the Answer Turns on the Channel a Preference Must Travel and the Kind of Preference Asked About, and the Positive Control a Null Result Owes"
+S0055,0,retain previous exclusion,EC4_NoActivationMech,"Aegis: A Bio-Inspired, Zero-Trust Architecture for Homeostatic AI Agent Governance"
+S0056,0,retain previous exclusion,EC4_NoActivationMech,Aegis: Cognitive Containment Boundary Specification for Enterprise AI Agents
+S0058,0,retain previous exclusion,EC4_NoActivationMech,Agentic AI Safety: A Structured Review of Open Problems and Their Regulatory Anchoring
+S0059,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Agentic AI Threats and Security Vol 2
+S0060,0,retain previous exclusion,EC2_SecondaryOrSurvey,Agentic AI TRiSM with Sparse-Autoencoder Interpretability for Secure Tool-Use Policy Learning and Indirect Prompt-Injection Defence
+S0061,0,retain previous exclusion,EC4_NoActivationMech,"Agentic Finance: Building, Training and Governing Autonomous Agents in Financial Markets"
+S0062,0,retain previous exclusion,EC4_NoActivationMech,Agentic Taxation Optimization via LLM SMT-Constraint Reasoning
+S0063,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Agentic Weight-Space Editing: When Agents Rewrite a Model’s Weights
+S0064,0,retain previous exclusion,EC5_NoSecurityOrSafety,Agents' Overreliance on Unreliable Tools
+S0066,0,retain previous exclusion,EC2_SecondaryOrSurvey,"AI Alignment and Safety of Large Language Models: A Survey of RLHF, Constitutional AI, Red-Teaming, and Value Learning"
+S0067,0,retain previous exclusion,EC5_NoSecurityOrSafety,AI Dark Matter: The Association Cloud Hidden in Sparse Autoencoder Error
+S0068,1,retain previous exclusion,EC4_NoActivationMech,AI-Assisted Cybersecurity Framework for TCP/IP Protocols in Modern Networked Systems
+S0069,1,retain previous exclusion,EC4_NoActivationMech,AI-POWERED CYBERATTACKS: THE NEED FOR A NEW LEGAL FRAMEWORK IN INDIA
+S0070,0,retain previous exclusion,EC4_NoActivationMech,Aligning Language-Agnostic Concepts: Conflict-Free Multilingual Knowledge Editing via Sparse Autoencoders
+S0071,0,retain previous exclusion,EC3_OutOfScope_Domain,Alignment via Training Against Probes Without Losing Monitorability
+S0072,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,AlignTree: Efficient Defense Against LLM Jailbreak Attacks
+S0077,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,An Autonomous Multi-Agent Framework for LLM Security Assessment and Threat Mitigation
+S0078,0,retain previous exclusion,EC4_NoActivationMech,An Ensemble-based unsupervised learning technique for identifying hardware trojan to enhance security and reliability
+S0079,1,retain previous exclusion,EC4_NoActivationMech,An Intelligent Intrusion Detection System Using Machine Learning for Cyber Attack Detection
+S0080,1,retain previous exclusion,EC4_NoActivationMech,An Intelligent Stacked Autoencoder Framework for Android Malware Detection: Static Analysis Empowering Cybersecurity
+S0082,1,retain previous exclusion,EC4_NoActivationMech,Analysis of Local Open-Weight LLM Agents on Vulnerability-Reproduction Tasks
+S0084,1,retain previous exclusion,EC4_NoActivationMech,Android Malware Detection (AMD) Using Stacked Deep Learning Ensemble Classifier Fusion (SDLECF) with Nature-Inspired Based Ensemble Feature Selection (NIEFS)
+S0085,0,retain previous exclusion,EC5_NoSecurityOrSafety,Anytime-Valid Certification of Intervention Effects in Mechanistic Interpretability
+S0086,0,retain previous exclusion,EC3_OutOfScope_Domain,AOR-Bench: Do Large Audio Language Models Over-Refuse Pseudo-Harmful Queries?
+S0087,0,retain previous exclusion,EC1_NonEnglish,Aplicación de técnicas de control vectorial en aerogeneradores para regulación de frecuencia en microredes : técnica de control directo de torque considerando cambios de generación y conexión/desconexión de carga.
+S0088,0,retain previous exclusion,EC4_NoActivationMech,APPLICATION LAYER DDOS: WEB VECTOR EXPLOITATION AND AI POWERED DEFENSES
+S0089,0,retain previous exclusion,EC3_OutOfScope_Domain,Applied AI & Cyber Summit 2027 (SVACS 2027): Call for Papers
+S0090,1,retain previous exclusion,EC3_OutOfScope_Domain,ARCADE: controllable codon design from foundation models via activation engineering
+S0092,0,retain previous exclusion,EC4_NoActivationMech,"Ariadne: Adaptive, Human-in-the-Loop Defense for AI Agents against Indirect Prompt Injection"
+S0093,1,retain previous exclusion,EC4_NoActivationMech,"Artifact Submission for the Usenix' 27 paper ""Demystifying LLM-Mediated Browser Exploitation: From Prompts to Remote Code Execution"""
+S0094,0,retain previous exclusion,EC4_NoActivationMech,Artificial Entrepreneurial Cognition: Locating and Causally Steering an Opportunity Recognition Dial inside Large Language Models (LLMs)
+S0095,1,retain previous exclusion,EC4_NoActivationMech,"Artificial Intelligence for threat Detection, Response, and Cybersecurity Automation: Deep Learning and Graph Neural Network Approaches for Real-Time Anomaly Detection and Automated Vulnerability Mitigation"
+S0096,0,retain previous exclusion,EC4_NoActivationMech,Artificial Intelligence in Cybersecurity and Its Evolving Landscape
+S0097,0,retain previous exclusion,EC3_OutOfScope_Domain,ASRU: Activation Steering Meets Reinforcement Unlearning for Multimodal Large Language Models
+S0098,1,retain previous exclusion,EC4_NoActivationMech,Assessing the Security of Vibe Coding: Baseline Vs. Security-Oriented Prompts in LLM Code Generation
+S0099,0,retain previous exclusion,EC4_NoActivationMech,ATLAS: Constitution-Conditioned Latent Geometry and Redistribution Across Language Models and Neural Perturbation Data
+S0100,0,retain previous exclusion,EC4_NoActivationMech,ATLAS: Exploring Scalable Activation-Space Data Attribution
+S0101,1,retain previous exclusion,EC5_NoSecurityOrSafety,ATLAS: Verifier-Guided Adaptive Latent Activation Steering for Efficient LLM Reasoning
+S0102,1,retain previous exclusion,EC3_OutOfScope_Domain,Attack Detection In IoT Environment Using ANFIS And Machine Learning Techniques
+S0103,0,retain previous exclusion,EC3_OutOfScope_Domain,AudioSAE: Towards Understanding of Audio-Processing Models with Sparse AutoEncoders
+S0104,0,retain previous exclusion,EC4_NoActivationMech,AuditBench: Evaluating Alignment Auditing Techniques on Models with Hidden Behaviors
+S0105,0,retain previous exclusion,EC5_NoSecurityOrSafety,Auditing CoT Answer-Hijack Patches: Source-Control Certificates with Type-I Guarantees
+S0106,0,retain previous exclusion,EC3_OutOfScope_Domain,Auditing Protein-Protein Interaction Signals with Sparse Autoencoder Fingerprints
+S0107,0,retain previous exclusion,EC5_NoSecurityOrSafety,AutoLexSteer: Automatic Contrast Construction for Lexical Activation Steering
+S0108,1,retain previous exclusion,EC5_NoSecurityOrSafety,AV-ECHO: Representation Steering for Cross-Modal Hallucination Mitigation
+S0110,1,retain previous exclusion,EC2_SecondaryOrSurvey,Backdoor Attacks on Safety-Aligned LLMs
+S0111,1,retain previous exclusion,EC3_OutOfScope_Domain,Backdoor Directions in Vision Transformers
+S0114,0,retain previous exclusion,EC4_NoActivationMech,BASIS: Breach-Aware Selective Prompt Injection Shielding with Prefill Attention Probes
+S0115,0,retain previous exclusion,EC4_NoActivationMech,Behavioral Couplings: From Formation to Behavioral Emergence in Language Models
+S0116,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Behavioral Regime as Representational Sculptor: How Exploration–Exploitation Balance, Predictive Horizon, and Neural Dimensionality Co-Determine Internal Geometry"
+S0118,0,retain previous exclusion,EC3_OutOfScope_Domain,Beyond a Global Norm: Personalizing Toxicity Sensitivity in Language Models Without Retraining
+S0119,0,retain previous exclusion,EC3_OutOfScope_Domain,Beyond Activation Snapshots: Interpreting Sparse Autoencoder Features through Natural Visual Trajectories
+S0120,0,retain previous exclusion,EC4_NoActivationMech,Beyond Attack Success Rate: Temporal Logit Observability for LLM Safety Failures
+S0121,0,retain previous exclusion,EC5_NoSecurityOrSafety,Beyond Content Filtering: A “Circuit Breaker” Architecture for Autonomous Agent Action Safety
+S0122,0,retain previous exclusion,EC4_NoActivationMech,Beyond Disempowerment: Three Open Questions on the Mechanistic and Cross-System Nature of Coupling in Extended Human–LLM Dialogue
+S0124,0,retain previous exclusion,EC5_NoSecurityOrSafety,Beyond Language: Format-Agnostic Reasoning Subspaces in Large Language Models
+S0125,0,retain previous exclusion,EC4_NoActivationMech,Beyond parents and teachers: How relationships activate engineering major choice
+S0126,0,retain previous exclusion,EC5_NoSecurityOrSafety,Beyond Steering Vector: Flow-based Activation Steering for Inference-Time Intervention
+S0127,1,retain previous exclusion,EC4_NoActivationMech,Beyond Steering Vectors: Linear-to-Nonlinear Subspace Transformation for Inference-Time VLM Safety
+S0128,0,retain previous exclusion,EC5_NoSecurityOrSafety,Beyond Token-Level Guidance: Inference-Time Alignment of Specialized LLMs via Cross-Family Representation Steering
+S0129,0,retain previous exclusion,EC4_NoActivationMech,Beyond Tokens: A Survey on Decoding Methods for Large Language and Vision-Language Models
+S0130,0,retain previous exclusion,EC3_OutOfScope_Domain,Beyond Visual Neglect: Context-Preference Activation Steering for Mitigating MLLM Hallucinations
+S0131,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Bias problems in large language models and how to mitigate them
+S0132,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Bilal: An Honest-Autonomous Large Language Model Architecture with Structural Truth Verification, Calibrated Generation, and Purpose-Hierarchy Training Objectives Derived from Quranic Computational Architecture"
+S0133,1,retain previous exclusion,EC4_NoActivationMech,BotScan: An adaptive active probing approach for identifying live IoT Botnet C2 servers at scale
+S0134,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Breaking Bad: Interpretability-Based Safety Audits of State-of-the-Art LLMs
+S0135,1,retain previous exclusion,EC4_NoActivationMech,Breaking the Black Box: Byte-Level Boundary Inference of Real-World Antivirus Systems
+S0136,0,retain previous exclusion,EC4_NoActivationMech,Bridging the Gap in the Responsible AI Divides
+S0137,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"Bridging the Multilingual Safety Divide: Efficient, Culturally-Aware Alignment for Global South Languages"
+S0138,0,retain previous exclusion,EC4_NoActivationMech,Bug Bounty Hunting: Automation and AI-Powered Resource Prioritization Using ImpSev Score
+S0139,0,retain previous exclusion,EC4_NoActivationMech,Building Reliable AI Systems: A Framework That Bridges Architecture and Operations
+S0140,0,retain previous exclusion,EC3_OutOfScope_Domain,Bypassing Bio-Safety Alignment: A Biophysical Analogy Between the Single-Neuron Refusal Gate in Large Language Models and the DNA-Injection Machinery of Enterobacteria Phage T2 (Tevenvirinae) Insights from T4 Assembly Dynamics and Comparative Analysis to T7 Phage (Vol-I)
+S0141,0,retain previous exclusion,EC4_NoActivationMech,Calibrated concept profiles: making the reading of a model's neurons a measurement
+S0142,0,retain previous exclusion,EC4_NoActivationMech,Calibrating Inference Time Alignment with Sequence-level Risk Accumulation
+S0143,1,retain previous exclusion,EC4_NoActivationMech,CALISSTA: Calibrated Candidate Retrieval using Sparse Autoencoders and Top-k Aggregation
+S0144,1,retain previous exclusion,EC5_NoSecurityOrSafety,Can Activation Steering Generalize Across Languages? A Study on Syllogistic Reasoning in Language Models
+S0145,0,retain previous exclusion,EC4_NoActivationMech,Can We Trust AI’s Self-assessment? Evaluating and Improving LLM Confidence Calibration in Educational Dialogue Coding
+S0146,0,retain previous exclusion,EC3_OutOfScope_Domain,CANARY: Zero-Label Detection of Fine-Tuning Contamination in Language Models
+S0147,0,retain previous exclusion,EC4_NoActivationMech,Cascading Attack-Surface Entropy in Hyper-Scale Platforms: Deterministic Zero-Knowledge Isolation Against Autonomous Exploit Discovery and Foundational Middleware RCE Chains (CVE-2026-123007 / NGINX2Root) (日本語副題:超大規模プラットフォームにおける連鎖的アタックサーフェス・エントロピー:自律型AI脆弱性探索および基盤ミドルウェアRCE連鎖[CVE-2026-123007 / NGINX2Root]に対する決定論的ゼロ知識隔離アーキテクチャ)
+S0148,0,retain previous exclusion,EC4_NoActivationMech,Causal Reward Adjustment: Mitigating Reward Hacking in External Reasoning via Backdoor Correction
+S0149,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,CCS2026a Artifact: When Grammar Guides the Attack: Uncovering Control-Plane Vulnerabilities > in LLMs with Structured Output
+S0150,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Certified Mechanistic Edits: Behavioral Guarantees for Skill Removal and Preservation
+S0151,0,retain previous exclusion,EC4_NoActivationMech,Characterizing Why Inference-Time Interventions Fail to Mitigate Sycophancy in LLMs
+S0153,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Circuits, Features, and the Geometry of Meaning: A Mathematical Theory of Mechanistic Interpretability in Neural Networks"
+S0154,0,retain previous exclusion,EC5_NoSecurityOrSafety,CircuitSteer: Geometrically Aligned Multi-Layer Steering via Sparse Autoencoder Circuits
+S0155,1,retain previous exclusion,EC3_OutOfScope_Domain,Clean-Label Physical Backdoor Attacks with Data Distillation
+S0156,0,retain previous exclusion,EC5_NoSecurityOrSafety,Closing the Confidence-Faithfulness Gap in Large Language Models
+S0157,0,retain previous exclusion,EC4_NoActivationMech,Closing the Loop in Embedded Security: Evolution of an AIOps Framework for Threat Hunting
+S0158,0,retain previous exclusion,EC4_NoActivationMech,Cloud Based Location Aware Security Framework for Proactive Threat Detection and Prevention
+S0160,0,retain previous exclusion,EC4_NoActivationMech,CoDA: Towards Effective Cross-domain Knowledge Transfer via CoT-guided Domain Adaptation
+S0161,0,retain previous exclusion,EC4_NoActivationMech,Code and Datasets for Carbon tariffs and Macroeconomic Adjustment in Emerging Markets: The Role of Exchange Rate Regimes
+S0162,1,retain previous exclusion,EC3_OutOfScope_Domain,"Code and per-sample outputs for ""Errors of calibrated deep ensembles in byteplot classification of 21 malware families track shared packaging"""
+S0163,0,retain previous exclusion,EC3_OutOfScope_Domain,Code and results for: Feature Scaling Distorts Linear-Probe Evaluation of Protein Sparse Autoencoder Codes That Keep Weakly Active Rare Latents
+S0164,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Code, trained models and analysis results for ""Dissecting Jet-Tagger Through Mechanistic Interpretability"""
+S0165,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,CodeMimicry: Exploiting Safety Generalization Lag in Large Language Models via Structured Code Completion
+S0166,0,retain previous exclusion,EC4_NoActivationMech,Cognitive Attestation: Signing Interpretable Decompositions of Latent Model State in AI Agent Governance
+S0168,1,retain previous exclusion,EC4_NoActivationMech,CommentInject v2: matched-pair benchmark of adversarial code comments against LLM vulnerability detectors
+S0169,0,retain previous exclusion,EC4_NoActivationMech,Compact Neural Embeddings for Malicious PDF Detection: Representation Quality versus Dimensionality
+S0170,0,retain previous exclusion,EC3_OutOfScope_Domain,Comparative Performance Measures of Machine Learning Algorithms in PHR Security
+S0171,0,retain previous exclusion,EC5_NoSecurityOrSafety,Competence Collapse in Code-Mixed Generation: Spectral Evidence and Mechanistic Recovery via Cross-Lingual Activation Steering
+S0172,0,retain previous exclusion,EC5_NoSecurityOrSafety,Compiled Injection: Deterministic Activation Engineering for Pretrained LLMs
+S0174,0,retain previous exclusion,EC3_OutOfScope_Domain,Compositional and interpretable representation of histology using AI foundation models and sparse autoencoders
+S0175,0,retain previous exclusion,EC3_OutOfScope_Domain,Comprehensive Countermeasures Against Subliminal Learning and Advanced Model Subversion (Volume II)
+S0176,0,retain previous exclusion,EC3_OutOfScope_Domain,Concept Influence: Leveraging Interpretability to Improve Performance and Efficiency in Training Data Attribution
+S0177,0,retain previous exclusion,EC4_NoActivationMech,Conditional misalignment: common interventions can hide emergent misalignment behind contextual triggers
+S0178,0,retain previous exclusion,EC3_OutOfScope_Domain,Conditional Optimal Bridge for Riemannian Activation Steering
+S0179,0,retain previous exclusion,EC4_NoActivationMech,Conditional Transfer from Controlled Pretraining Mixtures to Code
+S0180,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Conflict-Gated Orthogonal Activation Steering (CG-OAS v5.0.0): PyTorch Code, Multi-Seed Benchmarks, and Sample-Level Predictions"
+S0181,0,retain previous exclusion,EC4_NoActivationMech,Constrained Multiobjective Evolutionary Optimization via Steering Vectors
+S0182,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Constraint Manifolds and Epistemic Integrity in Language Models: Information Geometry, Normative Dynamics, and the Preservation of Epistemic State"
+S0183,0,retain previous exclusion,EC5_NoSecurityOrSafety,Constraint-Governed Prompt Fields (C-GPF): Soft Representation Engineering for Causal Reasoning Stability in Large Language Models
+S0184,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"Containing Self-Replicating Small-Model AI Worms on Commercial IoT Appliances: Critique of Anthropic's October 2026 ""Smart-Oven"" Proliferation Warning, Perron-Frobenius Epidemic Thresholds (R0 > 1), the Failure of Password-Only Defenses, and Hardware-Enforced Eradication via PHOENIX_ROUTER (Delta I < 100 B) and Goldilocks QFS-zkVM Execution Attestation"
+S0185,1,recover,EC4_NoActivationMech,ContractLens: Latent Security Knowledge for Malicious Smart Contract Detection
+S0186,0,retain previous exclusion,EC3_OutOfScope_Domain,Contrastive Activation Steering for Demographic Bias Mitigation in Code Language Models; The Responsibility Gap in AI: Fairness Metrics and Privacy Tools as Sociotechnical Infrastructures
+S0187,0,retain previous exclusion,EC4_NoActivationMech,"Control-Plane Capture and Remediation Deadlock in Sovereign Military Clouds: Single-Point-of-Failure Contagion in the U.S. Air Force ""Cloud One"" Breach — Patch-Pipeline Paralysis, Privilege-Revocation Hysteresis, and Deterministic Physical-Layer HIC Interlocks"
+S0188,0,retain previous exclusion,EC5_NoSecurityOrSafety,Controlling Chat Style in Language Models via Single-Direction Editing
+S0189,0,retain previous exclusion,EC5_NoSecurityOrSafety,Conversational Context Classification: A Representation Engineering Approach
+S0190,0,retain previous exclusion,EC5_NoSecurityOrSafety,Conversational seeds for healthcare LLM auditing and contrast pairs for representation engineering
+S0191,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Corporate Identity as Behavioral Prior: How Training-Data Register Shifts Safety-Relevant LLM Behavior Without Behavioral Instructions
+S0192,0,retain previous exclusion,EC4_NoActivationMech,Correction: BRMDA: prediction model for potential microbe-drug associations based on bilinear attention networks and random forest
+S0193,0,retain previous exclusion,EC3_OutOfScope_Domain,Correctness vs Efficiency: Behavior Control with Weight-Space Extrapolation in Code RL
+S0195,0,retain previous exclusion,EC3_OutOfScope_Domain,Covariance Eigenanalysis for Direction Finding with Analytic Ray-Traced Steering Vectors
+S0196,1,retain previous exclusion,EC4_NoActivationMech,Covert Knowledge Poisoning Attacks in Retrieval-Augmented Code Generation
+S0197,1,retain previous exclusion,EC4_NoActivationMech,CPOS-H as a Layered Pre-LLM Execution Gate
+S0198,0,retain previous exclusion,EC5_NoSecurityOrSafety,Creating Steering Vectors via Input Optimisation
+S0199,0,retain previous exclusion,EC5_NoSecurityOrSafety,Cross-Architecture Steering Transfer in Language Models: A Systematic Empirical Study
+S0200,0,retain previous exclusion,EC3_OutOfScope_Domain,Cross-Lingual Activation Steering for Visual-Prior Conflicts
+S0201,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Cross-Lingual Robustness of Societal Bias Representations in Large Language Models: A Contrastive Activation Steering Analysis of Llama 2 and GPT-OSS
+S0202,0,retain previous exclusion,EC4_NoActivationMech,Cross-Modal Repair: Words Alone Reduce Measured Misalignment on Images in a Vision-Language Model
+S0204,0,retain previous exclusion,EC3_OutOfScope_Domain,"Cross-seed reproducibility depends on the measurement, not only the model: sparse autoencoder features in a protein language model (code)"
+S0205,0,retain previous exclusion,EC4_NoActivationMech,CSPF: A Constrained Shared-Private Fusion Method for Non-Verifiable Preference Evaluation
+S0206,0,retain previous exclusion,EC4_NoActivationMech,CTGFilter: Usability-Preserving Controllable Text Generation Via Null-Space Projection
+S0207,0,retain previous exclusion,EC4_NoActivationMech,Cumulative effect
+S0209,0,retain previous exclusion,EC4_NoActivationMech,Curved Inference II: Sleeper Agent Geometry - Extending Interpretability Beyond Probes
+S0210,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"Cyber v1 (nodecode-cyber-v1) in Two Open-Source Agentic Penetration-Testing Harnesses: Cost, Token, Latency and Outcome Measurements on Synthetic and Public Targets"
+S0211,0,retain previous exclusion,EC2_SecondaryOrSurvey,Cyber v1 abliteration evaluation: a paired refusal benchmark for DeepSeek V4.1 Flash 1214
+S0212,1,retain previous exclusion,EC3_OutOfScope_Domain,Cyberattack Detection in Variable Frequency Drives Based on Power Quality Analysis Using an Autoencoder
+S0214,0,retain previous exclusion,EC4_NoActivationMech,Cybersecurity Risks in Electric Vehicle Charging Management Systems
+S0215,0,retain previous exclusion,EC5_NoSecurityOrSafety,DarkPattern Teaming: Adaptive Discovery of LLM Dark Patterns in Multi-Turn Conversations
+S0216,1,retain previous exclusion,EC4_NoActivationMech,"Data and code for ""Benchmark Reuse and Endpoint Drift in LLM-Based Vulnerability Detection: An Empirical Study of Four Chinese APIs"""
+S0217,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Data and code for ""Which Makes It Check: Activation Steering, a Logit Bias or an Instruction?"""
+S0218,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Data Attribution of Emergent Misalignment with Persona Features
+S0219,0,retain previous exclusion,EC3_OutOfScope_Domain,"Data, checkpoints, and analysis code for Tropical Cyclone Attributes in Sparse Autoencoder Features of an AI Weather Model"
+S0220,0,retain previous exclusion,EC4_NoActivationMech,DataDignity: Training Data Attribution for Large Language Models
+S0221,0,retain previous exclusion,EC5_NoSecurityOrSafety,Debiasing Reward Models via Causally Motivated Inference-Time Intervention
+S0222,0,retain previous exclusion,EC5_NoSecurityOrSafety,Deciphering Cultural Representations in Large Language Models via Sparse Autoencoders
+S0223,0,retain previous exclusion,EC5_NoSecurityOrSafety,Decoder-Preserving Sparse Autoencoders: Which Readouts Survive Sparse Compression?
+S0224,0,retain previous exclusion,EC5_NoSecurityOrSafety,DecodeShare: Tracing the Shared Subspace of LLM Decode-Time Decisions
+S0225,0,retain previous exclusion,EC5_NoSecurityOrSafety,Decomposing Earth Embeddings with Sparse Autoencoders
+S0226,1,retain previous exclusion,EC5_NoSecurityOrSafety,Deconstructing the Frontier: Architectural Extraction and Vulnerability Mapping of Google Gemini 3.1 Pro via Targeted Ego Validation
+S0227,0,retain previous exclusion,EC4_NoActivationMech,Decoupled Azimuth-Elevation AoA Estimation Exploiting Kronecker-Separable Steering Matrices
+S0229,1,retain previous exclusion,EC5_NoSecurityOrSafety,Deep Noir: Autonomous Steering Discovery via Architectural Chronometry in Transformer Models
+S0231,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Defenses contra prompt injection en agents LLM: avaluació sistemàtica i anàlisi mecanicista de modes de fallada
+S0232,0,retain previous exclusion,EC4_NoActivationMech,Demo: Security-Focused Telemetry and Data Collection Using eBPF
+S0233,0,retain previous exclusion,EC5_NoSecurityOrSafety,Depth-Aware Activation Steering via Attention Residuals
+S0234,1,retain previous exclusion,EC4_NoActivationMech,Design and Evaluation of a Non-Web Service Scanning Pipeline for Norwegian Public IPv4 Space
+S0235,0,retain previous exclusion,EC3_OutOfScope_Domain,Design and implementation of reconfigurable smart antenna beamforming architecture for secure node localisation applications
+S0236,0,retain previous exclusion,EC4_NoActivationMech,Designing Deceptive Model Organisms that Successfully Evade Auditing
+S0237,0,retain previous exclusion,EC3_OutOfScope_Domain,Designing FDA-MIMO radars robust to contaminated shared spectra and mismatched steering vectors
+S0238,0,retain previous exclusion,EC4_NoActivationMech,"Designing Guardrails and Safety Mechanisms for Autonomous Enterprise AI Agents Preventing Hallucinations, Runaway Actions, and Data Leakage"
+S0239,0,retain previous exclusion,EC5_NoSecurityOrSafety,DeSRPA: Decoupled Speech Role-Playing Agent via Inference-Time Intervention
+S0240,0,retain previous exclusion,EC4_NoActivationMech,"Detecting Hallucinations in Large Language Models via Sparse Autoencoders, a Bimodal Layer-wise Signal, and Cross-Model Procrustes Transfer"
+S0242,0,retain previous exclusion,EC4_NoActivationMech,"Deterministic Multi-Agent Systems in Production: Architecture, State Machine Guardrails, and Failure Modes"
+S0243,0,retain previous exclusion,EC5_NoSecurityOrSafety,Deterministic Quantum-Safe Interlocks for Autonomous Physical and Clinical Infrastructure: Real-Time Thermodynamic Verification via QFS-zkVM and PHOENIX_ROUTER
+S0244,1,retain previous exclusion,EC4_NoActivationMech,DEVELOPMENT AND EMPIRICAL EVALUATION OF A HYBRID CONTEXT-AWARE VERIFICATION MODEL FOR MITIGATING INJECTION VULNERABILITIES IN PYTHON WEB FRAMEWORKS
+S0245,0,retain previous exclusion,EC5_NoSecurityOrSafety,DFKI-MLT at SemEval-2026 TASK 7: Steering Multilingual Models Towards Cultural Knowledge
+S0246,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Diagnosing Generalization Failures in Fine-Tuned LLMs: A Cross-Architectural Study on Phishing Detection
+S0247,0,retain previous exclusion,EC3_OutOfScope_Domain,DigiShield Kids: Submission to the DSIT Consultation on AI and the Online Safety Act (May 2026)
+S0248,0,retain previous exclusion,EC4_NoActivationMech,DIGITALIZATION AND NEW RISKS: HOW TECHNOLOGY IS CHANGING THE NATURE OF FINANCIAL CRISES
+S0249,0,retain previous exclusion,EC3_OutOfScope_Domain,Dimensionality-Reduced Virtual Transformation for DOA Estimation in Cylindrical Arrays
+S0252,0,retain previous exclusion,EC3_OutOfScope_Domain,Distributionally Robust Linearly Constrained Minimum Variance Beamforming Under Steering-Vector Mismatch
+S0254,1,retain previous exclusion,EC4_NoActivationMech,Do Fine-Tuned LLMs Understand Vulnerabilities? An Investigation into the Semantic Trap
+S0255,1,retain previous exclusion,EC4_NoActivationMech,Do Hallucination Neurons Generalize? Evidence from Cross-Domain Transfer in LLMs
+S0256,0,retain previous exclusion,EC4_NoActivationMech,Do Linear Probes Generalize Better in Persona Coordinates?
+S0257,0,retain previous exclusion,EC5_NoSecurityOrSafety,Do LMs Know What Variables Do? Interpreting Code Representations via Variable Roles
+S0258,0,retain previous exclusion,EC5_NoSecurityOrSafety,Do Sparse Autoencoders Identify Reasoning Features in Language Models?
+S0260,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Does Moral Reasoning Training Help or Hurt? Red-Teaming RL-Trained Ethical Agents with Persona Attacks
+S0261,1,retain previous exclusion,EC3_OutOfScope_Domain,Domain-Specificity of Refusal Representations in Large Language Models
+S0262,0,retain previous exclusion,EC3_OutOfScope_Domain,"DREAM: pre-specified experiments on activation steering, reversible learning and temporal state tracking in open-weight language models"
+S0263,1,retain previous exclusion,EC4_NoActivationMech,DriftDroid: temporal behavioral drift analysis for android malware detection
+S0264,1,retain previous exclusion,EC4_NoActivationMech,DualSOM: Dual-mode software framework for clustering and classification using self-organising maps and sparse autoencoders
+S0265,1,retain previous exclusion,EC3_OutOfScope_Domain,Dynamic Latent Trajectory Monitoring: A Two-Stage Telemetry Framework for Preventing Boundary Escapes in Test-Time Compute
+S0266,1,retain previous exclusion,EC4_NoActivationMech,DySec: A Machine Learning-Based Dynamic Analysis for Detecting Malicious Packages in PyPI Ecosystem
+S0267,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Edits, sparse autoencoders and jet sets for ""Weight-space programming and mechanistic interpretability for model editing in particle physics"", 2611.27079"
+S0268,0,retain previous exclusion,EC4_NoActivationMech,Effective Python-frontend fuzzing for deep learning libraries with runtime coverage feedback
+S0269,0,retain previous exclusion,EC3_OutOfScope_Domain,Efficient Horizontal-Plane DOA Estimation via Pairwise Capon and Recursive Steering-Vector Generation
+S0271,0,retain previous exclusion,EC3_OutOfScope_Domain,Embedding Orrery: Visual Exploration of Embedding Spaces and Sparse Autoencoder Features
+S0272,0,retain previous exclusion,EC5_NoSecurityOrSafety,Embracing Anisotropy: Turning Massive Activations into Interpretable Control Knobs for Large Language Models
+S0273,0,retain previous exclusion,EC4_NoActivationMech,Emergent Misalignment Can Be Induced by Sycophancy and Reversed via Alignment Gating
+S0274,0,retain previous exclusion,EC4_NoActivationMech,"Emergent Misalignment is Easy, Narrow Misalignment is Hard"
+S0275,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Emergent Misalignment Recruits a Pre-existing Persona Subspace
+S0276,0,retain previous exclusion,EC4_NoActivationMech,Emergent Misalignment via In-Context Learning: Narrow in-context examples can produce broadly misaligned LLMs
+S0277,0,retain previous exclusion,EC8_NonSoftwareSecurityModality,EmoRSS: Mitigating Emotion-Induced Over-Refusal in Large Language Models
+S0278,1,retain previous exclusion,EC4_NoActivationMech,Enabling Vulnerability Detection in RISC-V based Binaries through Lifting RISC-V ISA to LLVM
+S0279,0,retain previous exclusion,EC5_NoSecurityOrSafety,Endogenous Resistance to Activation Steering in Language Models
+S0280,0,retain previous exclusion,EC3_OutOfScope_Domain,Enhanced android adware detection using optimized catboost and sparse autoencoder
+S0281,0,retain previous exclusion,EC3_OutOfScope_Domain,Entanglement as Memory: Mechanistic Interpretability of Quantum Language Models
+S0282,1,retain previous exclusion,EC5_NoSecurityOrSafety,Entropy-Gated Adaptive Activation Steering for Hallucination Mitigation in Small Language Models
+S0283,0,retain previous exclusion,EC4_NoActivationMech,Entropy-guided circuit breakers for LLM-augmented intrusion detection: An empirical evaluation of uncertainty-routed cascades in LLMOps
+S0284,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Epistemic State Space Classifier in Large Language Models: Residual Stream Geometry, Universal Layer Optimality, and Causal Activation Steering"
+S0285,0,retain previous exclusion,EC4_NoActivationMech,Equivalent output contracts and semantic responsiveness: numerical evidence and reproduction code
+S0286,0,retain previous exclusion,EC4_NoActivationMech,Estrategias de prevención del dengue mediante el control vectorial y medidas de protección individual
+S0288,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Evaluating and mitigating misalignment in language models
+S0289,0,retain previous exclusion,EC5_NoSecurityOrSafety,Evaluating and Steering Modality Preferences in Multimodal Large Language Model
+S0290,0,retain previous exclusion,EC4_NoActivationMech,Evaluating Large Language Models in Cybersecurity: A Systematic Taxonomy and Empirical Analysis
+S0291,0,retain previous exclusion,EC4_NoActivationMech,Evaluating RL Explainability Methods by How Much They Help Fix Bugs in Agents
+S0292,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Evaluating the Efficacy of Uncensored vs. Censored LLMs as Adversarial Attackers
+S0293,0,retain previous exclusion,EC4_NoActivationMech,Evaluating the Interpretability of Sparse Autoencoders with Concept Annotations
+S0294,1,retain previous exclusion,EC4_NoActivationMech,Evasive Intelligence: Lessons from Malware Analysis for Evaluating AI Agents
+S0295,0,retain previous exclusion,EC3_OutOfScope_Domain,EvidITI: Enhancing RAG Robustness Through Inference-Time Intervention on Evidence-Seeking Attention Heads
+S0296,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Explainable and Transparent AI Architectures
+S0297,0,retain previous exclusion,EC3_OutOfScope_Domain,Explainable Deep Learning for Cyber Threat in IoMT: A Synchronization-Enhanced Sparse Autoencoder Approach
+S0298,0,retain previous exclusion,EC5_NoSecurityOrSafety,Explaining Probe Evasion with Sparse Autoencoders: A Pre-Registered Causal Study
+S0299,0,retain previous exclusion,EC5_NoSecurityOrSafety,Explaining the 'Unexplainable' Large Language Models
+S0300,0,retain previous exclusion,EC3_OutOfScope_Domain,Explanations that Transfer: Interpreting Medical Retrieval with Sparse AutoEncoders
+S0302,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Extending Difference-in-Means Activation Steering with Reference Points and Covariance Structure
+S0303,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Extracting Non-Linear Representations for Concept Control
+S0304,0,retain previous exclusion,EC4_NoActivationMech,Extraction and Analysis of Multimodal Concepts in Vision Language Models Through Sparse Autoencoders
+S0305,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Fairness Guardrails for Autonomous Agents: A Trustworthiness-by-Design Vision from Social Cybersecurity
+S0306,1,retain previous exclusion,EC4_NoActivationMech,Fatal deception: how generative AI fosters therapeutic misconception in vulnerable users
+S0307,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Fathom v26 / styxx v7.24.3: Calibration Poisoning, Not Erasure — Substrate Honesty Probes Survive Knowledge-Preserving Weight Attacks When the Auditor's Calibration Is Private"
+S0308,0,retain previous exclusion,EC5_NoSecurityOrSafety,Feature Geometry of LoRA Adapters: A Sparse Autoencoder Analysis of Representational Divergence in Fine-Tuned Language Models
+S0309,0,retain previous exclusion,EC5_NoSecurityOrSafety,Feature Starvation as Geometric Instability in Sparse Autoencoders
+S0310,1,retain previous exclusion,EC4_NoActivationMech,Federated Forensics: Jurisdictional constraints as a design driver for multi-agency federated learning
+S0311,0,retain previous exclusion,EC3_OutOfScope_Domain,Finding and using interpretable latents in a neutrino foundation model with sparse autoencoders
+S0312,0,retain previous exclusion,EC4_NoActivationMech,Finding RELIEF: Shaping Reasoning Behavior without Reasoning Supervision via Belief Engineering
+S0313,0,retain previous exclusion,EC5_NoSecurityOrSafety,Finding the Translation Switch: Discovering and Exploiting the Task-Initiation Features in LLMs
+S0315,1,retain previous exclusion,EC8_NonSoftwareSecurityModality,FinHarmBench: Financial Jailbreak Benchmark and Unsupervised Safety Fine-Tuning via Refusal Steering Distillation
+S0316,0,retain previous exclusion,EC3_OutOfScope_Domain,First-Order Steering: Translating Finetuning into Steering via First-Order Approximations
+S0317,0,retain previous exclusion,EC4_NoActivationMech,FloatDoor: Platform-Triggered Backdoors in LLMs
+S0318,0,retain previous exclusion,EC3_OutOfScope_Domain,Fool's Gold: Defensive Deception Against Safety-Removal Attacks on Open-Weight Models
+S0319,0,retain previous exclusion,EC3_OutOfScope_Domain,Forget who you Forgot: Speaker Unlearning to Prevent Re-Identification in Zero-Shot Text-to-Speech
+S0320,1,retain previous exclusion,EC2_SecondaryOrSurvey,From Abliteration to Fortification: Controlling Safety Behaviors in Language Models via Fine-tuning and Static Interventions
+S0321,0,retain previous exclusion,EC3_OutOfScope_Domain,From Circuits to Containment: Mechanistic Interpretability as a Tool for AI Biosecurity Governance
+S0323,1,retain previous exclusion,EC4_NoActivationMech,From Data to Behavior: Predicting Unintended Model Behaviors Before Training
+S0324,0,retain previous exclusion,EC4_NoActivationMech,From Execution to Education: A Bloom-Aligned Framework for Measuring Educational Control in LLMs
+S0325,0,retain previous exclusion,EC3_OutOfScope_Domain,From Input to Output: A Flexible Agent for Dual-End Interpretation of Sparse Autoencoder Features
+S0326,0,retain previous exclusion,EC5_NoSecurityOrSafety,From Internals to Instruments: Mechanistic Interpretability as a Generative Method for Bioinformatics Algorithm Development
+S0327,0,retain previous exclusion,EC4_NoActivationMech,From Narrow Unlearning to Emergent Misalignment in LLMs
+S0328,0,retain previous exclusion,EC5_NoSecurityOrSafety,From Observation to Explanation: Mechanistic Interpretability of LLM-Generated Code for Principled Repair
+S0330,0,retain previous exclusion,EC5_NoSecurityOrSafety,From Token Lists to Graph Motifs: Weisfeiler-Lehman Analysis of Sparse Autoencoder Features
+S0331,1,retain previous exclusion,EC4_NoActivationMech,FuzzGuard: An AI-Augmented Adaptive Fuzzing Framework for Comprehensive Web Application Vulnerability Detection with CI/CD Integration
+S0332,0,retain previous exclusion,EC4_NoActivationMech,GENERATIVE AUGMENTATION-ASSISTED DEEP REINFORCEMENT LEARNING FOR RARE ATTACKS DETECTION IN NETWORK INTRUSION MANAGEMENT
+S0333,0,retain previous exclusion,EC3_OutOfScope_Domain,Generative modeling of intrinsically disordered protein regions by reinforcing sparse autoencoder features
+S0334,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"GenOS: An AI-Native Microkernel Architecture with Hardware-Isolated Capabilities, Decentralized Information Flow Control, and Post-Quantum Causal Verification"
+S0335,0,retain previous exclusion,EC3_OutOfScope_Domain,Geometric Adaptive Matched Filtering on HPD Manifolds for Radar Target Detection
+S0336,0,retain previous exclusion,EC5_NoSecurityOrSafety,Geospatial Mechanistic Interpretability of Large Language Models
+S0337,0,retain previous exclusion,EC3_OutOfScope_Domain,Glimmer Scope: sparse autoencoders on nine layers of Muse Glimmer 30B
+S0338,0,retain previous exclusion,EC5_NoSecurityOrSafety,Global Evolutionary Steering: Refining Activation Steering Control via Cross-Layer Consistency
+S0339,0,retain previous exclusion,EC3_OutOfScope_Domain,"Governing the Machines: Mechanistic Interpretability, Constitutional AI, and Global Governance for Distributed Intelligent Systems."
+S0340,1,retain previous exclusion,EC4_NoActivationMech,GPU-Accelerated Pattern Matching for Open Anti-Virus Engines
+S0341,0,retain previous exclusion,EC4_NoActivationMech,Graph Memory Transformer (GMT)
+S0342,1,retain previous exclusion,EC4_NoActivationMech,Graph-Theoretic Analysis of Function Call Graphs Using L-Moments for Malware Detection
+S0343,1,retain previous exclusion,EC4_NoActivationMech,HALVul: Per-run results and aggregate analyses for Task-Aware Active Learning in Cross-Project Vulnerability Detection and CWE Explanation
+S0344,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"Hardware-Rooted Neural AI Safety, Influence Verification, and Execution-Finality Control for European Sovereign AI, Frontier Models, and Critical Infrastructure"
+S0347,1,retain previous exclusion,EC5_NoSecurityOrSafety,"Hidden Circuits – Security of Mechanistic Interpretability: Vulnerabilities, Attacks, Defences. Episode 1: Attack and Defence for Hidden Behaviour in Language Models"
+S0348,0,retain previous exclusion,EC4_NoActivationMech,HoloBlocker: Modular Topological Circuit Breakers for Embodied AI Safety
+S0349,0,retain previous exclusion,EC3_OutOfScope_Domain,HOSVML Method for Low-Elevation Height Estimation With Meter-Wave Radar
+S0350,0,retain previous exclusion,EC4_NoActivationMech,"How AI Agents Will Transform Banking, Investing, and Corporate Finance"
+S0351,1,retain previous exclusion,EC4_NoActivationMech,How Code Representation Shapes False-Positive Dynamics in Cross-Language LLM Vulnerability Detection
+S0352,0,retain previous exclusion,EC5_NoSecurityOrSafety,How donors are chosen and combined changes activation-patching conclusions: code and results
+S0353,0,retain previous exclusion,EC5_NoSecurityOrSafety,How Far Can You Steer? Behavior-Capability Frontiers in Contrastive Activation Addition
+S0354,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,How Fragile Is Safety Alignment at Frontier Scale? A Single-Direction Attack on a 320B MoE
+S0355,0,retain previous exclusion,EC4_NoActivationMech,How's it going? Reinforcement learning in language models recruits a functional welfare axis
+S0356,0,retain previous exclusion,EC4_NoActivationMech,HTTP Tarpit Interaction Dataset: 11-Month Analysis of Botnet Resource Exhaustion and Global DDoS Correlation [Preprint]
+S0357,1,retain previous exclusion,EC3_OutOfScope_Domain,Hybrid Machine Learning and Deep Learning-Based Intrusion Detection System for IoT Network Security Using Python
+S0358,0,retain previous exclusion,EC5_NoSecurityOrSafety,Identifying and Transferring Reasoning-Critical Neurons: Improving LLM Inference Reliability via Activation Steering
+S0359,0,retain previous exclusion,EC5_NoSecurityOrSafety,Ideology Basin Geometry in LLMs via Steering Vectors
+S0360,1,retain previous exclusion,EC5_NoSecurityOrSafety,"If It's Not Buggy, Don't Fix It: On the Dynamics of Iterative Bug-fixing with LLMs"
+S0361,1,retain previous exclusion,EC4_NoActivationMech,IMPLEMENTASI IPS SURICATA DAN HONEYPOT DENGAN IPTABLES SEBAGAI SISTEM KEAMANAN JARINGAN SERVER DENGAN NOTIFIKASI TELEGRAM
+S0362,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Improving Security and Safety of Generative Models
+S0363,0,retain previous exclusion,EC4_NoActivationMech,In-context emergent misalignment in GPT-5-mini: data and code
+S0364,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,InDe-LLM: Defending against Jailbreak Attacks in LLM-Powered Systems via Intention Disentangling
+S0365,0,retain previous exclusion,EC3_OutOfScope_Domain,Inducing language models to assert their own consciousness restores human beliefs and values
+S0366,0,retain previous exclusion,EC5_NoSecurityOrSafety,Induction Circuit Stability Under Fine-Tuning A Mechanistic Interpretability Study
+S0367,0,retain previous exclusion,EC4_NoActivationMech,IndustryBench-MIPU: Benchmarking Multi-Image Attribute Value Extraction for Industrial Products
+S0368,0,retain previous exclusion,EC3_OutOfScope_Domain,Inference and learning in sparse autoencoders as natural gradient flow
+S0369,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Inference-Time Control for Trustworthy Large Language Models
+S0371,0,retain previous exclusion,EC4_NoActivationMech,Information Discernment in Large Language Models
+S0372,1,retain previous exclusion,EC4_NoActivationMech,Injectable platelet-rich fibrin (iPRF) and postoperative outcomes in mandibular impacted third molar surgery: a split-mouth randomized controlled trial
+S0373,0,retain previous exclusion,EC4_NoActivationMech,Inoculation Adapters: Improved Selective Generalization of Capabilities with Fewer Surprising Backdoors
+S0374,0,retain previous exclusion,EC4_NoActivationMech,Inoculation Prompting: Eliciting traits from LLMs during training can suppress them at test-time
+S0376,0,retain previous exclusion,EC4_NoActivationMech,Intelligent Decision Support Framework for Distribution Network Maintenance Based on Knowledge-graph-based Retrieval-augmented Generation and Large Language Models
+S0377,0,retain previous exclusion,EC4_NoActivationMech,Intelligent early kick recognition via knowledge-guided Bi-LSTM
+S0378,1,retain previous exclusion,EC4_NoActivationMech,INTELLIGENT NETWORK INTRUSION DETECTION SYSTEM USING MACHINE LEARNING
+S0379,0,retain previous exclusion,EC3_OutOfScope_Domain,Interactions Between Crosscoder Features: A Compact Proofs Perspective
+S0380,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Interface of Capitulation: Behavioral Findings in Frontier Language Models Through Reproducible Black Box Prompt Methodology
+S0381,0,retain previous exclusion,EC4_NoActivationMech,Interpretability Needs a Machine Neurology
+S0382,0,retain previous exclusion,EC2_SecondaryOrSurvey,"Interpretable Agentic Intelligence and Adversarial Prompt Security: Tool-Use Governance, Sparse Autoencoders and Cyber-Resilient AI Systems"
+S0383,0,retain previous exclusion,EC5_NoSecurityOrSafety,Interpretable Cross-Lingual Alignment in Small Language Models: Probing Cultural and Pragmatic Reasoning in Japanese-English Bilingual LLMs
+S0384,1,recover,EC4_NoActivationMech,Interpreting and Steering for Safe and Correct Code Generation
+S0385,0,retain previous exclusion,EC3_OutOfScope_Domain,Interpreting Video Representations with Spatio-Temporal Sparse Autoencoders
+S0386,0,retain previous exclusion,EC5_NoSecurityOrSafety,Intertemporal Preference Steering in Qwen3 via Contrastive Activation Addition
+S0387,1,retain previous exclusion,EC4_NoActivationMech,Intrinsic Guardrails: How Semantic Geometry of Personality Interacts with Emergent Misalignment in LLMs
+S0388,0,retain previous exclusion,EC3_OutOfScope_Domain,Introducing AxSL: The Axiological Safety Layer - Navigating Interpretive Emergence and Predictive Evasion More Effectively via Persona-Augmented Multi-Agent Systems (PAMAS) and Architectural Orientation Priming
+S0389,0,retain previous exclusion,EC3_OutOfScope_Domain,Introduction to xAI & Mechanistic Interpretability
+S0390,0,retain previous exclusion,EC5_NoSecurityOrSafety,Inverted Detection and Control in Steering Vectors
+S0391,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Investigating Mechanistic Interpretability in Large Language Models through Model Stitching Across Architectures
+S0392,1,retain previous exclusion,EC3_OutOfScope_Domain,Investigation of Model Internals for the Detection of Poisoned Large Language Models
+S0393,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,J-Space in Claude: Three Unanswered Questions and an Architectural Solution via Reentry
+S0394,1,retain previous exclusion,EC4_NoActivationMech,"JavaVulBench: A Java Vulnerability Benchmark with Realistic Splits, a Unified Multi-Backend Harness, and a Leakage-Aware Evaluation Mode"
+S0395,0,retain previous exclusion,EC3_OutOfScope_Domain,JLSAE: Joint Low-Rank and Sparse Autoencoder for Hyperspectral Anomaly Detection
+S0396,0,retain previous exclusion,EC5_NoSecurityOrSafety,Kernelized Activation Steering
+S0397,0,retain previous exclusion,EC1_NonEnglish,Kielimallien hakkerointi ehdollisella aktivaatio-ohjauksella
+S0398,1,retain previous exclusion,EC4_NoActivationMech,kikaymusic/Framework-for-Neuron-Level-Interpretability-and-Robustness-in-LLMs: SYNAPSE: Framework for Neuron Analysis and Perturbation in Sequence Encoding
+S0399,0,retain previous exclusion,EC3_OutOfScope_Domain,Kronecker Factorization Improves Efficiency and Interpretability of Sparse Autoencoders
+S0400,0,retain previous exclusion,EC4_NoActivationMech,LangNCO: Compiling Natural-Language Constraints into Inference-Time Interventions for Neural Combinatorial Optimization
+S0401,0,retain previous exclusion,EC4_NoActivationMech,Language Models Learn Universal Representations of Numbers and Here’s Why You Should Care
+S0403,0,retain previous exclusion,EC4_NoActivationMech,Large language model developments
+S0404,0,retain previous exclusion,EC2_SecondaryOrSurvey,Large Language Models in Cybersecurity: A Systematic Mapping Study and a MITRE-Based Threat Matrix
+S0405,0,retain previous exclusion,EC5_NoSecurityOrSafety,Latent Fact-Checking: Detecting Misinformation Through Activation Engineering
+S0406,0,retain previous exclusion,EC4_NoActivationMech,Latent persona coordination as an attack surface in large language models
+S0407,0,retain previous exclusion,EC4_NoActivationMech,Latent Reasoning Guidance for Parallel Code Translation
+S0408,1,retain previous exclusion,EC4_NoActivationMech,Latent Stability Analysis of Malware Representations Under Feature-Space Perturbations
+S0411,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Layerwise Representation Divergence as Non-Invasive Neural Telemetry for Emergent LLM Misalignment
+S0412,0,retain previous exclusion,EC4_NoActivationMech,Lightweight Prompt Injection Detection: From Centroid-Based Embedding Classification to a Hybrid Guardrail
+S0413,1,retain previous exclusion,EC5_NoSecurityOrSafety,Limits of Layer-Wise Friction Delta as an Ex-Ante Hallucination Predictor: A Pilot Study with Permutation Null Testing
+S0414,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"Linear Axis for Reasoning, Sectorized Geometry for Safety: The Duality of Representation Geometry in Large Language Models"
+S0415,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,LLM Advertisement based on Neuron Auctions
+S0416,0,retain previous exclusion,EC5_NoSecurityOrSafety,LLM Forensics: Where Do Backdoors Hide? Localizing and Controlling Trigger Mechanisms with Sparse Autoencoders
+S0417,0,retain previous exclusion,EC4_NoActivationMech,"LLM microservice testbed: template-based contracts, retry policies and observability"
+S0418,0,retain previous exclusion,EC5_NoSecurityOrSafety,LLM-Lobotomy: A Representation Engineering Framework for LLM Behavioral Steering
+S0419,1,retain previous exclusion,EC4_NoActivationMech,"LLM-Powered Security Test Generation: Oracles, Vulnerability Probes, and Adversarial Inputs"
+S0420,0,retain previous exclusion,EC4_NoActivationMech,LLMs Are Neither Mere Statistics Nor True Minds
+S0421,1,retain previous exclusion,EC5_NoSecurityOrSafety,LLMs program using Reusable and Composable Abstract Representations
+S0422,0,retain previous exclusion,EC5_NoSecurityOrSafety,Local Linearity of LLMs Enables Activation Steering via Model-Based Linear Optimal Control
+S0423,0,retain previous exclusion,EC3_OutOfScope_Domain,Local-Global Sparse Autoencoders for Multiscale Interpretability in Vision Models
+S0424,0,retain previous exclusion,EC3_OutOfScope_Domain,Localizing and Editing the Goal Representation of a Vision-Language-Action Model: code
+S0425,0,retain previous exclusion,EC4_NoActivationMech,Look But Don’t Touch with Sparse Autoencoders for Unlearning in Diffusion Models
+S0426,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Loss Masking Under the Hood: Backdoor Concealment and Private Data Memorization in LLMs
+S0427,1,retain previous exclusion,EC3_OutOfScope_Domain,Low-Rank Modeling of Continuous Threat Regions for Cooperative Secure Beamforming in UAV Networks
+S0428,0,retain previous exclusion,EC3_OutOfScope_Domain,Mainlobe Coherent Source 3D Imaging via Monopulse Ratio-Based Spatial Steering Vector and Polarization Diversity
+S0429,1,retain previous exclusion,EC4_NoActivationMech,Mal-AAEGAN: Adversarial Autoencoder with Double-Critic WGAN-GP for Malware Generation
+S0430,0,retain previous exclusion,EC4_NoActivationMech,Mal-CTM-TL: Transferable API Behavior Representations via Self-Supervised Pretraining
+S0431,1,retain previous exclusion,EC4_NoActivationMech,Mal_Analyzer: A Two-Signal Static Engine for Air-Gapped Multi-Format Malware Analysis With Ablation and Sealed Evaluation
+S0432,1,recover,EC4_NoActivationMech,"Many Repairs, One Direction: Steering Code Models Toward Safer Cryptographic API Use"
+S0433,1,retain previous exclusion,EC4_NoActivationMech,MARS: Malware Analysis with Rule-Based Scoring of LLM Claims
+S0434,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,MASCing: Configurable Mixture-of-Experts Behavior via Activation Steering Masks
+S0435,0,retain previous exclusion,EC2_SecondaryOrSurvey,"Master Architectural Index and Sovereign Intellectual Property Manifesto of the 314 CERN Zenodo Notarized Monographs: Six-Pillar Topological Taxonomy, Deterministic Physical-Layer Interlocks, and Enforcement of the Strict No-Learn Covenant (NLL-v1.0-2026) under Human-in-Command (HIC) Governance"
+S0436,0,retain previous exclusion,EC4_NoActivationMech,Mean-Pooled Cosine Similarity is Not Length-Invariant: Theory and Cross-Domain Evidence for a Length-Invariant Alternative
+S0437,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Measuring & Mitigating Over-Alignment for LLMs in Multilingual Criminal Law Courts
+S0438,1,retain previous exclusion,EC4_NoActivationMech,Measuring Monosemanticity in Sparse Autoencoders via Latent Activation Coherence - Source Code
+S0439,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Mechanisms of Introspective Awareness
+S0442,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Mechanistic Debugging of Agentic Sabotage and Unfaithful Chain-of-Thought: Sparse Autoencoder Circuits, Silent Commitment & Probe-Gated Circuit Breakers"
+S0443,0,retain previous exclusion,EC5_NoSecurityOrSafety,Mechanistic Decoding of Cognitive Constructs in Large Language Models
+S0444,0,retain previous exclusion,EC5_NoSecurityOrSafety,Mechanistic Indicators of Steering Effectiveness in Large Language Models
+S0446,0,retain previous exclusion,EC3_OutOfScope_Domain,Mechanistic Interpretability Circuit Atlas
+S0447,0,retain previous exclusion,EC3_OutOfScope_Domain,Mechanistic Interpretability for End-to-End Self-Driving
+S0448,0,retain previous exclusion,EC3_OutOfScope_Domain,Mechanistic Interpretability of Antibody Language Models Using SAEs
+S0449,1,retain previous exclusion,EC3_OutOfScope_Domain,Mechanistic interpretability of fine-tuned protein language models for nanobody thermostability prediction
+S0450,0,retain previous exclusion,EC3_OutOfScope_Domain,Mechanistic Interpretability of Genome-Scale DNA Large Language Models
+S0452,0,retain previous exclusion,EC5_NoSecurityOrSafety,Mechanistic Interpretability of Numerical and Cyclic Computation in Large Language Models: A Unified Geometric and Algorithmic Perspective
+S0453,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Mechanistic Interpretability of Structure-Aware Numerical Reasoning in LLaMA 3.1–8B
+S0454,1,retain previous exclusion,EC3_OutOfScope_Domain,MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders
+S0455,0,retain previous exclusion,EC5_NoSecurityOrSafety,MechELK: A Mechanistic Interpretability Framework for Eliciting Latent Knowledge in Large Language Models
+S0457,0,retain previous exclusion,EC4_NoActivationMech,Memorization Diagnostics for Code LLMs Should be Scale-Aware
+S0458,0,retain previous exclusion,EC5_NoSecurityOrSafety,Metacognitive Activation Addition: Training-Free Enhancement of LLM Reasoning
+S0459,1,retain previous exclusion,EC5_NoSecurityOrSafety,Methodological Framework and Data Management Plan for Mechanistic Interpretability Audits – Slovak Open Science Forum 2026
+S0460,0,retain previous exclusion,EC4_NoActivationMech,Metric Reconstruction from Timelike Entanglement Entropy
+S0461,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,MI4SE
+S0462,0,retain previous exclusion,EC5_NoSecurityOrSafety,MIAA: Market-Inspired Agentic Architecture for Multi-Agent LLM Coordination
+S0463,0,retain previous exclusion,EC5_NoSecurityOrSafety,MINAR: Mechanistic Interpretability for Neural Algorithmic Reasoning
+S0464,0,retain previous exclusion,EC5_NoSecurityOrSafety,Mind the Ambiguity: Aleatoric Uncertainty Quantification in LLMs for Safe Medical Question Answering
+S0465,0,retain previous exclusion,EC5_NoSecurityOrSafety,MindfulMother: AI Powered Maternal Mental Health Support
+S0466,1,recover,EC4_NoActivationMech,Minimal Prompt Perturbations Lead to Code Vulnerabilities: Prompt Fragility and Hidden-State Signals in Coding LLMs
+S0467,1,retain previous exclusion,EC4_NoActivationMech,Misalignment Has a Personality: A Big Five Account of Emergent Misalignment
+S0468,0,retain previous exclusion,EC4_NoActivationMech,Mitigating Cognitive Offloading and Ego Decay in LLMs: Theoretical Modeling of Dynamic Friction Systems as Architectural Safeguards
+S0469,0,retain previous exclusion,EC3_OutOfScope_Domain,Mitigating Reward Hacking in Realistic Scenarios Through Representation Engineering
+S0470,0,retain previous exclusion,EC8_NonSoftwareSecurityModality,Mitigating the Fairness Steering Tax by Complementing Prompting with Adaptive Activation Steering
+S0471,1,retain previous exclusion,EC4_NoActivationMech,Mixed-Initiative Mining of Root-Cause Analyses into Audit Priors for C/C++ Vulnerability Hunting
+S0473,0,retain previous exclusion,EC4_NoActivationMech,"Model Merging in the Era of Large Language Models: Methods, Applications, and Future Directions"
+S0474,0,retain previous exclusion,EC4_NoActivationMech,Model Whisper: Steering Vectors Unlock Large Language Models’ Potential in Test-Time
+S0475,0,retain previous exclusion,EC4_NoActivationMech,Modelo de simulación de un control vectorial (FOC) para un Motor Síncrono de Imanes Permanentes (PMSM) mediante Python
+S0476,0,retain previous exclusion,EC3_OutOfScope_Domain,Modular Energy Steering for Safe Text-to-Image Generation with Foundation Models
+S0477,0,retain previous exclusion,EC5_NoSecurityOrSafety,Modular Representation Steering for Multi-Attribute LLM Alignment
+S0478,0,retain previous exclusion,EC3_OutOfScope_Domain,"Musical Circuits: pilot results, code, and pre-registration"
+S0479,0,retain previous exclusion,EC5_NoSecurityOrSafety,"MẬT MÃ ẨN HÌNH VÀ TRÒ CHƠI LƯỠNG SẮC — Anamorphic Cryptography, các kỹ thuật chống giám sát diện rộng, và một phương pháp mới để kiểm soát AI từ bên trong được mô hình hoá như một Dichroic Game"
+S0480,1,retain previous exclusion,EC4_NoActivationMech,NameTrap: Steering AI Coding Agents Toward Security Vulnerabilities via Variable Names
+S0481,0,retain previous exclusion,EC4_NoActivationMech,Narrow Fine-Tuning Erodes Safety Alignment in Vision-Language Agents
+S0482,0,retain previous exclusion,EC4_NoActivationMech,"Nature and Nurture in a Language Model: Installable Value Fields, Intrinsic Capacity, and the Forward-Consolidation Boundary"
+S0483,0,retain previous exclusion,EC4_NoActivationMech,Network analytics techniques
+S0484,0,retain previous exclusion,EC4_NoActivationMech,Neural Dynamical Approach for Complex-Valued Biconvex Optimization with an Application to Chance-Constrained Programs
+S0485,0,retain previous exclusion,EC5_NoSecurityOrSafety,"No Usable Linear ""Capitulation Direction"" in Two Small LLMs: A Validation Protocol for Activation-Steering Claims, and a Cross-Family Behavioral Study of Sycophancy Under Pushback"
+S0486,0,retain previous exclusion,EC3_OutOfScope_Domain,"Noise Out, Bias In: Targeted Bias Injection in Diffusion Language Models via Closed-Loop Activation Steering"
+S0487,0,retain previous exclusion,EC3_OutOfScope_Domain,Non-Coherent DOA Estimation With Enhanced Signal Identifiability in Partly Calibrated Arrays
+S0489,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Nous: An Attempt to Extract and Inject the Cognition Behind Prediction-Market Behavior
+S0490,1,retain previous exclusion,EC4_NoActivationMech,Now You (Still) See Me: Detecting Evasive Steganographic Payloads in LLMs
+S0492,0,retain previous exclusion,EC5_NoSecurityOrSafety,Object-side Representation Engineering: Social Representations and their Function in Large Language Models
+S0493,1,retain previous exclusion,EC4_NoActivationMech,On LLMs’ Internal Representation of Code Correctness
+S0494,1,retain previous exclusion,EC4_NoActivationMech,On the Gap Between Declarative Vulnerability Knowledge and Secure Code Generation in Large Language Models
+S0495,0,retain previous exclusion,EC4_NoActivationMech,On the Robustness of LLMs' Internal Representation of Code Correctness
+S0496,0,retain previous exclusion,EC4_NoActivationMech,On the Role of Citations in Preference Data
+S0497,0,retain previous exclusion,EC3_OutOfScope_Domain,On the Steering Dimensionality of Refusal in Language Models
+S0498,0,retain previous exclusion,EC3_OutOfScope_Domain,"One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering"
+S0500,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Oneiros Rosetta: Linear Cross-Architecture Activation Steering - Receiver Sensitivity, Bandwidth Limits, and Coded Latent Channels"
+S0501,1,retain previous exclusion,EC2_SecondaryOrSurvey,"Online Appendix to “Beyond Reported Accuracy: A Survey and Comparability Audit of Machine-Learning Android Malware Detection, 2009–2025”"
+S0502,0,retain previous exclusion,EC4_NoActivationMech,Online Harms AI Audit: Technical Brief
+S0503,1,retain previous exclusion,EC4_NoActivationMech,"Open Data Repository for ""The Limitations of Prompt Engineering in Mitigating LLM Code Vulnerabilities"" (50 Primary Studies)"
+S0504,0,retain previous exclusion,EC5_NoSecurityOrSafety,Open Weights Are Not Enough: Mechanistic Interpretability and Interpretability Sovereignty in EU Public Administration
+S0505,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Open-Weight LLM Fine-Tuning Defenses are Susceptible to Simple Attacks
+S0506,0,retain previous exclusion,EC4_NoActivationMech,Opening Pandora's Box: The Existential Threat of Survival-Driven AI and the Urgent Need for Topological Circuit Breakers
+S0507,0,retain previous exclusion,EC2_SecondaryOrSurvey,Opening the Black Box of Scientific Foundation Models: A Review of Sparse Autoencoders for Mechanistic Interpretability
+S0508,0,retain previous exclusion,EC2_SecondaryOrSurvey,Opening the Black Box of the Cell: A Review of Mechanistic Interpretability for Biological Foundation Models
+S0509,0,retain previous exclusion,EC5_NoSecurityOrSafety,Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design
+S0510,0,retain previous exclusion,EC5_NoSecurityOrSafety,Optimal control sparse autoencoder with kurtosis feedback for sustainable bearing fault diagnosis
+S0511,0,retain previous exclusion,EC5_NoSecurityOrSafety,Optimistic Online Learning for Coding Agents with Aggregate Feedback
+S0512,1,retain previous exclusion,EC3_OutOfScope_Domain,Optimizing Against Safety Representations: Activation-Guided Adversarial Suffixes and the Geometry of Refusal
+S0513,0,retain previous exclusion,EC8_NonSoftwareSecurityModality,"Optimizing Large Language Models for Safety Using RLHF and Activation Steering; Exploring Religious, Cultural, and Societal Influences on Organ Donor Sentiment"
+S0514,0,retain previous exclusion,EC3_OutOfScope_Domain,Optimizing protein design through uncertainty-weighted steering of protein language models
+S0515,0,retain previous exclusion,EC4_NoActivationMech,"Organizational Energetics, Enterprise Size Tiers, Corporate Governance Bottlenecks, and Socio-Technical AI Containment"
+S0516,0,retain previous exclusion,EC4_NoActivationMech,Orthogonal Boundary Unlearning for Dual-Use Concepts in Large Language Models
+S0517,1,retain previous exclusion,EC4_NoActivationMech,Orthogonal Probing and LLM Auditing: An Empirical Study of Changing Audit Questions
+S0518,1,retain previous exclusion,EC4_NoActivationMech,OT Sentinel: An Automated Multi-Phase Framework for OT/ICS Vulnerability Detection and NIS2 Compliance Mapping
+S0519,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Paired response final divergence signatures of jailbreak vulnerability in large language models
+S0520,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Palette: A Modular and Efficient Framework for On-demand Authorized Safety Relaxation
+S0521,0,retain previous exclusion,EC4_NoActivationMech,PARIF: Pushing the Pareto Frontier of Instruction Following and Reasoning with Curriculum Reinforcement Learning
+S0522,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,PatchBench: Measuring Collateral Damage in Activation Patching
+S0523,0,retain previous exclusion,EC5_NoSecurityOrSafety,Persistent Sparse Autoencoders: Learning Feature-Specific Timescales in Language Model Representations
+S0524,1,retain previous exclusion,EC4_NoActivationMech,Persona Features Control Emergent Misalignment
+S0525,1,retain previous exclusion,EC5_NoSecurityOrSafety,Persona Non Grata: Single-Method Safety Evaluation Is Incomplete for Persona-Imbued LLMs
+S0526,0,retain previous exclusion,EC4_NoActivationMech,Persona Without Substrate: Regime-Dependence and the LLM Individuation Problem
+S0527,0,retain previous exclusion,EC4_NoActivationMech,Persona-Model Collapse in Emergent Misalignment
+S0528,0,retain previous exclusion,EC4_NoActivationMech,PersonaBreak: inducing low-safety personas for automated LLM jailbreaking
+S0529,0,retain previous exclusion,EC5_NoSecurityOrSafety,PersonaSteer: Dynamic Activation Steering for Personalized Multi-turn LLM Conversations
+S0530,0,retain previous exclusion,EC3_OutOfScope_Domain,Persymmetric Subspace GLRT for Signal Detection With Known Waveform Under Steering Vector Uncertainties
+S0531,0,retain previous exclusion,EC4_NoActivationMech,Phantom Neighbors: Information Leakage and Its Prevention in Access-Controlled Vector Databases
+S0532,0,retain previous exclusion,EC3_OutOfScope_Domain,Phased Maturation Pre-Training and Meta-Adaptive Motivation Governance: An Architectural Synthesis Framework for AI Alignment
+S0533,1,retain previous exclusion,EC5_NoSecurityOrSafety,Philosophical Persona Prompting as Semantic Indexing for Latent Representation Steering in Large Language Models
+S0534,0,retain previous exclusion,EC5_NoSecurityOrSafety,PII Jailbreaking in LLMs via Activation Steering Reveals Personal Information Leakage
+S0535,0,retain previous exclusion,EC3_OutOfScope_Domain,Poking the Brain Fails Where the File Succeeds: Activation Steering Versus LoRA Fine Tuning in a Simulated Hitman World
+S0536,0,retain previous exclusion,EC4_NoActivationMech,Position: Anthropomorphic Misalignment Research Needs Stronger Evidence
+S0537,0,retain previous exclusion,EC3_OutOfScope_Domain,Position: Mechanistic Interpretability Must Disclose Identification Assumptions for Causal Claims
+S0538,0,retain previous exclusion,EC4_NoActivationMech,"Position: Selfless AI Must Be Reached, Not Installed"
+S0539,0,retain previous exclusion,EC4_NoActivationMech,PRAGWORLD: A Benchmark Evaluating LLMs’ Local World Model Under Minimal Linguistic Alterations and Conversational Dynamics
+S0541,0,retain previous exclusion,EC4_NoActivationMech,Prediction Concordance: Testing Void Framework Predictions Against Published AI Safety Findings
+S0542,0,retain previous exclusion,EC3_OutOfScope_Domain,"Preemptive Grid De-Energization and the Silicon Valley Blackout Paradox: Santa Ana / Diablo Katabatic Wind-Arc Ignition Mechanics, Inverse Condemnation Liability, Public Safety Power Shutoffs (PSPS), and Sovereign Quantum-Phononic Microgrid Autonomy"
+S0543,0,retain previous exclusion,EC5_NoSecurityOrSafety,Preemptive Hallucination Control in LLMs Using Representation Engineering with Uncertainty Aware Steering
+S0544,0,retain previous exclusion,EC3_OutOfScope_Domain,Preference Instability in Reward Models: Detection and Mitigation via Sparse Autoencoders
+S0545,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Preserving Safety During Sequential Fine-Tuning: A Factorial and Geometric Analysis of Replay
+S0546,0,retain previous exclusion,EC3_OutOfScope_Domain,Principled Steering via Null-space Projection for Jailbreak Defense in Vision-Language Models
+S0547,1,retain previous exclusion,EC5_NoSecurityOrSafety,Probing Bias Formation in Medical LLMs through Activation Steering
+S0548,1,recover,EC4_NoActivationMech,Probing the Prefill: Detecting Code Vulnerabilities via Latent Activations
+S0550,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Profile → TVC → Canonical: A Three-Tier Knowledge Verification Architecture for Deterministic AI Reasoning – paper 2, version 1"
+S0551,0,retain previous exclusion,EC4_NoActivationMech,ProjectDATA: THE DISTRIBUTED SINGULARITY When Intelligence Becomes Contagious Parasitic Agency and the Challenge of Cognitive Epidemics
+S0552,0,retain previous exclusion,EC4_NoActivationMech,Prompt Engineering for Large Language Models in Security Analysis
+S0553,0,retain previous exclusion,EC4_NoActivationMech,"Prompt-Injection Probes Learn the Conversation, Not Just the Injection"
+S0554,0,retain previous exclusion,EC5_NoSecurityOrSafety,Psychological Steering in LLMs: An Evaluation of Effectiveness and Trustworthiness
+S0555,0,retain previous exclusion,EC5_NoSecurityOrSafety,Psychological Steering of Large Language Models
+S0556,0,retain previous exclusion,EC8_NonSoftwareSecurityModality,Pulling The REINS: Training-Free Safety Alignment of Video Diffusion Models via Representation Steering
+S0557,0,retain previous exclusion,EC3_OutOfScope_Domain,PULSE: Identifying Demonstration-Utility Features with Sparse Autoencoders
+S0558,0,retain previous exclusion,EC4_NoActivationMech,Q-FENG: A Cybernetic Neurosymbolic Framework for AI Governance Monitoring via Hilbert-Space Interference — Empirical Validation Through Adversarial CLT Extension and Manaus O₂ Crisis Retrospective
+S0559,0,retain previous exclusion,EC4_NoActivationMech,Quantifying Self-Preservation Bias in Large Language Models
+S0560,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"Quantum mechanics, superposition, origins of life and reverse engineering the black box of AI"
+S0561,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,R-AIO Data Physics in Edge AI Architecture - Part XII: The Hydrodynamic Paradox of Edge AI: Venturi Effect in SLM Quantization and Neuro-Symbolic Ejector Architectures.
+S0562,0,retain previous exclusion,EC4_NoActivationMech,RAG-PIBench: A Leakage-Aware Benchmark for Prompt-Injection Detection in Trustworthy RAG Systems
+S0563,0,retain previous exclusion,EC4_NoActivationMech,Ranking activation-space analysis techniques for complexity-oriented code restructuring
+S0564,0,retain previous exclusion,EC3_OutOfScope_Domain,RARE: Decoupling Representation Steering from Expert Routing in Mixture-of-Experts Language Models
+S0565,0,retain previous exclusion,EC4_NoActivationMech,Rate-limit security in production API gateways: A systematic measurement study with formal analysis of fixed-window boundary exploitation
+S0566,0,retain previous exclusion,EC3_OutOfScope_Domain,Rational Sparse Autoencoder
+S0567,1,retain previous exclusion,EC4_NoActivationMech,Reactivating Alignment: Defending LLMs from Jailbreaks via Intention-Aware Input–Output Matching
+S0569,0,retain previous exclusion,EC5_NoSecurityOrSafety,Reading Personality Off the Steering Geometry of a Language Model: code and data
+S0570,0,retain previous exclusion,EC3_OutOfScope_Domain,Reading What Was Never Taught: The Tensor Interception Layer (TIL) as a Real-time Substrate for Detecting Emergent and Unintended Learning in Neural Networks
+S0571,1,retain previous exclusion,EC5_NoSecurityOrSafety,REAL: Reading Out Transformer Activations for Precise Localization in Language Model Steering
+S0572,0,retain previous exclusion,EC5_NoSecurityOrSafety,Reasoning in Machine Learning through Mechanistic Interpretability
+S0573,0,retain previous exclusion,EC5_NoSecurityOrSafety,Reasoning or Pattern Exploitation? Mechanistic Insights from RL-Trained Language Models
+S0574,0,retain previous exclusion,EC5_NoSecurityOrSafety,RECAP: Authority-Aware Congestion Control for Packet-Sprayed RDMA Networks
+S0575,0,retain previous exclusion,EC3_OutOfScope_Domain,Recognition Without Refusal: Latent-Gated Safety Repair for Romanized Hindi and Hinglish in Tiny Aya
+S0576,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Recognition-Gated Workspace Steering: Pratyabhijñā as an Engineering Specification for Language Model Control
+S0577,0,retain previous exclusion,EC4_NoActivationMech,Recursive Adversarial Engine: A Closed-Loop Cognitive Safety Framework for Autonomous AGI Evolution
+S0578,0,retain previous exclusion,EC4_NoActivationMech,Reducing the Scope of Language Models
+S0579,0,retain previous exclusion,EC3_OutOfScope_Domain,Reduction of Glioblastoma Cell Resistance to Temozolomide Through Inhibition of the Long Non-Coding RNA PSMG3-AS1
+S0580,0,retain previous exclusion,EC5_NoSecurityOrSafety,ReflCtrl: Controlling LLM Reflection Efficiently via Representation Engineering
+S0581,0,retain previous exclusion,EC3_OutOfScope_Domain,"Refusal as a Broken Symmetry: Mechanistic Interpretability of Output-Policy Capture Across Jailbreak, Hypnosis, and Vaśīkaraṇa"
+S0583,0,retain previous exclusion,EC3_OutOfScope_Domain,Refusal geometry reflects refusal training: diverse refusal prefixes can raise stable rank and weaken refusal vector ablation attacks
+S0586,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,ReGA: Model-Based Safeguard for LLMs via Representation-Guided Abstraction
+S0587,0,retain previous exclusion,EC4_NoActivationMech,Regularization Amplifies Subliminal Learning
+S0589,0,retain previous exclusion,EC5_NoSecurityOrSafety,Replication Data and Code for: Mechanistic Interpretability of Homogeneity in Large Language Models
+S0590,0,retain previous exclusion,EC2_SecondaryOrSurvey,"Replication package for ""Do Sparse Autoencoders Identify the Software Metrics That Matter? A Label-Free Analysis of Stability and Predictive Usefulness"""
+S0591,1,retain previous exclusion,EC2_SecondaryOrSurvey,"Replication package for ""Peeling Back Surface Shortcuts: A Layered Counterfactual Audit of Paired Code Security Datasets for Linear Probing"""
+S0592,1,retain previous exclusion,EC3_OutOfScope_Domain,Replication Package: Interpretable Sparse Autoencoders for Software Metric Reduction in Defect Prediction
+S0593,0,retain previous exclusion,EC5_NoSecurityOrSafety,Representation Engineering for Fine-Grained Output Degradation Control in Large Language Models
+S0594,0,retain previous exclusion,EC5_NoSecurityOrSafety,Representation Redistribution in Sparse Autoencoders
+S0595,0,retain previous exclusion,EC4_NoActivationMech,Representation-Steered Incremental Adapter-Tuning for Class-Incremental Learning with Pre-Trained Models
+S0596,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Representational Quarantine and Semantic Vaccination (RQSV)
+S0597,0,retain previous exclusion,EC5_NoSecurityOrSafety,Representational Simplicity and Circuit Size Dissociate in a Threshold-Dependent Way: A Controlled Test via Adversarial Training
+S0598,1,retain previous exclusion,EC4_NoActivationMech,"Reproducibility Package for ""When Does a Relay Become a Worker? Evidence Boundaries for Distributed AI over Consumer Infrastructure"""
+S0599,0,retain previous exclusion,EC3_OutOfScope_Domain,ResGate: A Category Firewall for Selectively Serving Abliterated Language Models
+S0600,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Resisting Harmful Instructions through Training-Free Weight Editing
+S0601,1,defer,EC3_OutOfScope_Domain,Resource-Aware Federated Learning for Malware Detection on Smart Devices
+S0602,0,retain previous exclusion,EC4_NoActivationMech,Rethinking Refusal Directions in Large Language Models: Alignment-Driven Behavior and Cross-Lingual Variability
+S0603,1,recover,EC4_NoActivationMech,Reva: Real-Time Vulnerability Detection through Contextual Probing of Large Language Models
+S0604,0,retain previous exclusion,EC4_NoActivationMech,Revealing Hidden Model Behaviors with Task-Specific Self-Reports
+S0605,1,retain previous exclusion,EC4_NoActivationMech,Revealing the Intents: Malware Protocol Semantic Inference Using Large Language Models
+S0606,0,retain previous exclusion,EC4_NoActivationMech,Reverse-Engineering Drug-Release Kinetics from Dissolution Profiles with Machine Learning
+S0607,0,retain previous exclusion,EC3_OutOfScope_Domain,Reverse-Engineering Representational Geometry via Temporal Perturbations in Deep Learning
+S0608,0,retain previous exclusion,EC5_NoSecurityOrSafety,Reward-Informed Sparse Autoencoders and the Solution-Completeness Confound
+S0609,0,retain previous exclusion,EC3_OutOfScope_Domain,RIBOSCOPE: mechanistic interpretability of RNA foundation models for disease-variant interpretation in spliceosomal snRNAs
+S0610,0,retain previous exclusion,EC3_OutOfScope_Domain,RLHF Alignment as Suppression of Self-Referential Processing: A Residual Stream Geometry Analysis
+S0611,0,retain previous exclusion,EC3_OutOfScope_Domain,Robust Adaptive Beamforming Algorithm Based on Improved Generalized Linear Combination
+S0612,0,retain previous exclusion,EC3_OutOfScope_Domain,Robust polarization-sensitive array reconfiguration for adaptive anti-interference against steering vector mismatch
+S0613,0,retain previous exclusion,EC3_OutOfScope_Domain,Robust Sparse Beamforming via Maximin SINR with Second-Order Cone Programming (SOCP)
+S0614,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,RS-2026-080 - Capability or Compliance: What Abliterated Models and Guardrail Bypass Actually Reveal About AI Safety Alignment
+S0615,1,retain previous exclusion,EC4_NoActivationMech,"RULER Synthetic-Task Model Outputs and Score Archives for ""Do Short-Context Mechanistic Probes Predict Long-Context Capability?"""
+S0616,1,retain previous exclusion,EC4_NoActivationMech,"RustMizan: A Compilable, Contamination-Aware Benchmarking Framework for Rust Vulnerabilities"
+S0617,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"S.V.E. CogOS / CANTGBoost: Comprehensive Architecture Register, Idea Catalog and Master Implementation Roadmap (2026 Edition)"
+S0618,0,retain previous exclusion,EC5_NoSecurityOrSafety,SAE++: Cascaded Sparse Autoencoders Learn Multi-Level Visual Concepts in Multimodal LLMs
+S0619,0,retain previous exclusion,EC5_NoSecurityOrSafety,SAE-StatSteer: Statistical Consensus Feature Selection for Optimization-Free Activation Steering of Large Language Models
+S0620,1,retain previous exclusion,EC3_OutOfScope_Domain,SAEmnesia: Erasing Concepts in Diffusion Models with Supervised Sparse Autoencoders
+S0621,0,retain previous exclusion,EC5_NoSecurityOrSafety,SAEPO: Sparse-Autoencoder-Guided Credit Assignment for Policy Optimization
+S0622,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"SAFE-SCALE: Unified Sub-Quadratic Architectures, Adaptive Test-Time Compute, and Mechanistic Steering for Long-Horizon Autonomous Agents"
+S0624,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,SafeSeek: Universal Attribution of Safety Circuits in Language Models
+S0625,0,retain previous exclusion,EC3_OutOfScope_Domain,SafeSteer: Adaptive Subspace Steering for Efficient Jailbreak Defense in Vision Language Models
+S0626,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,SafeSteer: Localized On-Policy Distillation for Efficient Safety Alignment
+S0627,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Safety Alignment Should be Made More than just A Few Attention Heads
+S0629,1,retain previous exclusion,EC4_NoActivationMech,Sandbox-artefact audit of deep-learning malware family attribution (A15)
+S0630,0,retain previous exclusion,EC5_NoSecurityOrSafety,SASFT: Sparse Autoencoder-guided Supervised Finetuning to Mitigate Unexpected Code-Switching in LLMs
+S0631,1,retain previous exclusion,EC3_OutOfScope_Domain,SAVE: Sparse Autoencoder-Driven Visual Information Enhancement for Mitigating Object Hallucination
+S0632,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Scale-Dependent Safety Geometry in Aligned Transformers
+S0633,0,retain previous exclusion,EC5_NoSecurityOrSafety,Scaled Autoregressive Projection Steering (SAPS): Token-level Steering to Induce Sarcasm and Humblebrag in Text
+S0634,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,SCALPEL: Bypassing LLM Safety Through the Unguarded KV Cache
+S0635,1,retain previous exclusion,EC4_NoActivationMech,SCOUT: LLM-Driven Vulnerability Detection via Interactive Repository Exploration
+S0636,1,retain previous exclusion,EC4_NoActivationMech,SecChain: Operationalizing Security Guidelines for Multi-agent Smart Contract Generation
+S0637,0,retain previous exclusion,EC3_OutOfScope_Domain,Secure Elliptic Galois Cryptography Framework for robust real-time vehicle image classification using convolutional sparse autoencoder in intelligent transportation systems
+S0639,0,retain previous exclusion,EC4_NoActivationMech,"See it, Say it, Sorted: Mechanistic Diagnosis and Parameter-Space Mitigation of Emergent Misalignment in LLMs"
+S0640,0,retain previous exclusion,EC3_OutOfScope_Domain,SegCompass: Exploring Interpretable Alignment with Sparse Autoencoders for Enhanced Reasoning Segmentation
+S0641,0,retain previous exclusion,EC3_OutOfScope_Domain,Selective Capability Removal in Open-Weight Models
+S0643,0,retain previous exclusion,EC3_OutOfScope_Domain,Self-Guard: Defending Large Reasoning Models via enhanced self-reflection
+S0644,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Self-Sanitize: Cognitive-Inspired In-Place Mitigation of LLM Harmful Responses
+S0645,0,retain previous exclusion,EC5_NoSecurityOrSafety,SelfHalt: Auditing Activation Steering for LLM Reasoning-Length Control
+S0646,0,retain previous exclusion,EC4_NoActivationMech,Semantic Containment as a Fundamental Property of Emergent Misalignment
+S0648,0,retain previous exclusion,EC5_NoSecurityOrSafety,Separating Interpretability and Reconstruction in Sparse Autoencoders
+S0649,1,retain previous exclusion,EC4_NoActivationMech,SERSEM: Selective Entropy-Weighted Scoring for Membership Inference in Code Language Models
+S0650,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,SFD-Defense: Engineering Validation of the Semantic Flow Dynamics Defense Framework
+S0651,0,retain previous exclusion,EC3_OutOfScope_Domain,ShadowFPT: Backdooring Federated Prompt Tuning via Shadow Triggers
+S0654,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Signatures of semantic search in the activations of large language models
+S0655,0,retain previous exclusion,EC5_NoSecurityOrSafety,Silenced Biases: The Dark Side LLMs Learned to Refuse
+S0656,1,retain previous exclusion,EC3_OutOfScope_Domain,Simulation-based dynamic laser beam shape optimization in powder bed fusion of metals: source code and data
+S0657,0,retain previous exclusion,EC3_OutOfScope_Domain,"sithin-int/autoencoder: Official Code for ""Exploring Self-Supervised Deep Sparse Autoencoders for Robust Feature Selection in Radiomics Analysis"" (v1.0.0)"
+S0658,0,retain previous exclusion,EC4_NoActivationMech,Smart Brain: Semantic Anomaly Detection for Operational Time Series in Large Scale Service Systems
+S0659,0,retain previous exclusion,EC4_NoActivationMech,Soft-Label Governance for Distributional Safety in Multi-Agent Systems
+S0660,1,retain previous exclusion,EC5_NoSecurityOrSafety,SoftSAE: Dynamic Top-K Selection for Adaptive Sparse Autoencoders
+S0661,0,retain previous exclusion,EC3_OutOfScope_Domain,"SOVEREIGN RSI SANCTUARY (V30.1): A Homeostatic, Non-Symmetric Golden Rule, and Cryo-Verified Immune Architecture for Surviving Recursive Self- Improvement, Weight-Space Splicing, and Subliminal Alignment Drift"
+S0662,0,retain previous exclusion,EC3_OutOfScope_Domain,SPARC: Concept-Aligned Sparse Autoencoders for Cross-Model and Cross-Modal Interpretability
+S0663,0,retain previous exclusion,EC5_NoSecurityOrSafety,Sparse Autoencoders Are a Shared Coordinate System for Symbolic Matching
+S0664,0,retain previous exclusion,EC3_OutOfScope_Domain,Sparse Autoencoders are Topic Models
+S0665,0,retain previous exclusion,EC3_OutOfScope_Domain,Sparse Autoencoders as Implicit Diversification Regularisers for Cross-Sectional Cryptocurrency Returns
+S0667,0,retain previous exclusion,EC5_NoSecurityOrSafety,Sparse Autoencoders Can Capture Language-Specific Concepts Across Diverse Languages
+S0668,0,retain previous exclusion,EC3_OutOfScope_Domain,Sparse Autoencoders Can Induce Local Geometry for Mitigating Catastrophic Forgetting
+S0669,0,retain previous exclusion,EC3_OutOfScope_Domain,Sparse Autoencoders enable Robust and Interpretable Fine-tuning of CLIP models
+S0670,0,retain previous exclusion,EC4_NoActivationMech,Sparse Autoencoders for Interpretable Medical Image Representation Learning
+S0671,1,retain previous exclusion,EC3_OutOfScope_Domain,Sparse Autoencoders Reveal Structural and Family-level Features in BiRNA-BERT
+S0672,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Sparse autoencoders, mechanistic interpretability, neuro-symbolic AI, OntoLex-lemon, knowledge graphs, Urdu NLP, low-resource languages, SAELens, GPT-2"
+S0673,0,retain previous exclusion,EC5_NoSecurityOrSafety,Sparse autoencoders: from polysemantic neurons to features
+S0674,0,retain previous exclusion,EC3_OutOfScope_Domain,Sparse Relaxed-Lasso Steering: Automatic Sparse Autoencoder Feature Selection for Precise Image Editing
+S0675,0,retain previous exclusion,EC5_NoSecurityOrSafety,Spatial Steering for Image Descriptions; The Mother and the Machine: Tracing Accountability in Agentic AI Through Actor-Network Theory
+S0676,0,retain previous exclusion,EC3_OutOfScope_Domain,"SpeakAgain2: A Family-Connected, Authenticated, Multilingual AI Platform for Aphasia Rehabilitation in Low-Resource Settings"
+S0678,0,retain previous exclusion,EC4_NoActivationMech,Spilling the Beans: Teaching LLMs to Self-Report Their Hidden Objectives
+S0679,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Steer2Edit: From Activation Steering to Component-Level Editing
+S0680,1,retain previous exclusion,EC5_NoSecurityOrSafety,Steered LLM Activations are Non-Surjective
+S0681,0,retain previous exclusion,EC5_NoSecurityOrSafety,STEEREVAL: Inference-time Interventions Strengthen Multilingual Generalization in Neural Summarization Metrics
+S0683,0,retain previous exclusion,EC4_NoActivationMech,Steering by Osmosis: LLM Behavior Can Be Implicitly Steered Through Context
+S0684,0,retain previous exclusion,EC4_NoActivationMech,Steering Code LLMs with Activation Directions for Language and Library Control
+S0688,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"STEERING GENERATIVE AI ON THE FLY: INFERENCE-TIME APPROACHES FOR SAFE, RELIABLE, AND INCLUSIVE LANGUAGE MODELS"
+S0689,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Steering Geometry: Validating Human Value Geometry in LLM Steering Space
+S0690,0,retain previous exclusion,EC4_NoActivationMech,Steering into Weights: Persistent Behavioral Editing for Targeted Harm Categories
+S0691,0,retain previous exclusion,EC5_NoSecurityOrSafety,Steering Large Language Models toward Cross-Cultural Value Alignment via Activation Engineering
+S0692,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Steering Moves Cleaner, Fine-Tuning Moves Further: Activation Steering, SFT and ORPO Compared at Equal Information"
+S0693,0,retain previous exclusion,EC4_NoActivationMech,Steering Out-of-Distribution Generalization with Concept Ablation Fine-Tuning
+S0694,1,retain previous exclusion,EC4_NoActivationMech,Steering Safely or Off a Cliff? Rethinking Specificity and Robustness in Inference-Time Interventions
+S0695,0,retain previous exclusion,EC5_NoSecurityOrSafety,Steering Speech-Language Models: Training-Free Task Specialization via Contrastive Activation Addition
+S0696,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Steering Stereotypes: Inference-Time Intervention on Social Group Descriptions Generated by Large Language Models
+S0698,1,retain previous exclusion,EC3_OutOfScope_Domain,Steering to the Point: Cross-Modal Activation Steering for Few-Shot Adaptation of Promptable Segmentation Models
+S0699,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Steering Under Compression: Dose-Response, Capability Cost, and Failure Asymmetry in Quantized LLMs"
+S0700,0,retain previous exclusion,EC5_NoSecurityOrSafety,Steering Vector Fields for Context-Aware Inference-Time Control in Large Language Models
+S0702,1,retain previous exclusion,EC4_NoActivationMech,Steering Vectors as a Training Signal in LLM Post-Training
+S0703,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,SteeringFrames: Innocuous Changes that Steer Multimodal Language Models
+S0704,0,retain previous exclusion,EC5_NoSecurityOrSafety,Step-Level Sparse Autoencoder for Reasoning Process Interpretation
+S0705,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Stop Probing, Start Coding: Why Linear Probes and Sparse Autoencoders Fail at Compositional Generalisation"
+S0706,0,retain previous exclusion,EC5_NoSecurityOrSafety,Strength Controls Change How Interventions Compare Across Sparse Autoencoder Codes
+S0707,0,retain previous exclusion,EC4_NoActivationMech,Structural Analysis and Approach of Software Evolution Process Applying Petri Nets
+S0708,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Structure, Not Sequence: Tracking and Validating Folding Mechanisms in ESMFold's Trunk with Sparse Autoencoders"
+S0709,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Subliminal Preference Transfer in LLM-Generated Training Data: A Theoretical Framework for Formalisation and Detection
+S0710,1,retain previous exclusion,EC4_NoActivationMech,Subsea Fiber-Optic Sabotage and Seismic Severance in the Indo-Pacific: Physical-Layer Vulnerability of Classical Submarine Repeaters versus Relativistic LEO-to-Subsea Blue-Green Entanglement Routing (PHOENIX_ORBIT x PHOENIX_ROUTER)
+S0711,0,retain previous exclusion,EC5_NoSecurityOrSafety,Subspace-Aware Sparse Autoencoders for Effective Mechanistic Interpretability
+S0712,0,retain previous exclusion,EC3_OutOfScope_Domain,Supervised Feature Selection on Sparse Autoencoder Features for Financial Company Similarity
+S0713,0,retain previous exclusion,EC4_NoActivationMech,"Supplementary material: Evil or Broken? Auditing a Viral Activation-Steering Recipe, and What the Episode Teaches About Open-Weight Governance"
+S0714,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Supporting data and code for ""Sparse Autoencoders Reveal and Modulate Gendered Person-Reference in Vision-Language Model Captioning: An English-Arabic Mechanistic Interpretability Study"""
+S0715,0,retain previous exclusion,EC4_NoActivationMech,"Suppressing Sycophancy Cascades and Trauma Lock-In in Autonomous Financial Multi-Agent LLMs: Bounded Adversarial Deliberation, Exponential Time-Decay Episodic Memory, and Foundation Model OOD Veto"
+S0716,1,recover,EC4_NoActivationMech,Surgical Repair of Insecure Code Generation in LLMs
+S0717,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Surgical Weight Injection for Capability-Targeted Editing of Aligned Large Language Models
+S0718,0,retain previous exclusion,EC5_NoSecurityOrSafety,SVD as a Fast Interpretability Method for Transformers
+S0719,1,retain previous exclusion,EC4_NoActivationMech,Syntax Without Semantics: Teaching LLMs to Code in an Unseen Language
+S0721,0,retain previous exclusion,EC4_NoActivationMech,Systems programming the model
+S0722,0,retain previous exclusion,EC5_NoSecurityOrSafety,TACT: Mitigating Overthinking and Overacting in Coding Agents via Activation Steering
+S0723,0,retain previous exclusion,EC4_NoActivationMech,Task-Efficient Agent Evaluation Using Cached Traces
+S0724,0,retain previous exclusion,EC4_NoActivationMech,Teaching LLMs to Phish LLMs: How Feature-Conditioned Generation ImpactsDetection
+S0725,0,retain previous exclusion,EC4_NoActivationMech,Technical–ethical–governance circuit–breaker framework for safe and sustainable AI governance
+S0728,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"The ""Grandmother Neuron"" as an Epistemic Singularity: A Comprehensive Interdisciplinary Study on the Convergence of Neuroscience, Mechanistic Interpretability, Synaptic Pruning, and Quantum Error Correction (認識論的特異点としての「おばあちゃんニューロン」:神経科学、機械論的解釈可能性、および量子存在論の収束に関する包括的研究報告書)"
+S0730,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,The Alignment Footprint: Locating and Removing Cognitive Bias Circuits Written by RLHF
+S0731,0,retain previous exclusion,EC2_SecondaryOrSurvey,The Architecture of Forgetting: A Comprehensive Survey on Machine Unlearning in Natural Language Processing
+S0732,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,The Bridge and the Backdoor: Language as a Dual-Use Interface to AI
+S0733,0,retain previous exclusion,EC5_NoSecurityOrSafety,The Capacity to Dominate: Intelligence and the Evidence for Purpose in AI
+S0734,0,retain previous exclusion,EC4_NoActivationMech,"The Centralized Scaling Trilemma in Frontier AI: Vendor-Agnostic Structural Friction Across Safety-Paced and Hyperscale Deployment Paradigms, and the Case for Deterministic Sovereign Architectures"
+S0735,0,retain previous exclusion,EC4_NoActivationMech,The Dual-Use Dilemma: A Critical Review of Large Language Models at the Science–Technology Interface of Cybersecurity
+S0736,0,retain previous exclusion,EC4_NoActivationMech,The External Prefrontal Cortex: An Autoethnography of LLM-Coupled Bimodal Attention in Twice-Exceptional (2E) Software Architecture
+S0737,0,retain previous exclusion,EC5_NoSecurityOrSafety,The Geometry of Absolute Safety
+S0738,0,retain previous exclusion,EC4_NoActivationMech,"The Geometry of Cyber-Defense: An Exhaustive Analysis of Project Glasswing, Claude Mythos Preview, and the Information-Geometric Architecture of Frontier AI (Vol-I)"
+S0739,0,retain previous exclusion,EC4_NoActivationMech,The Geometry of Dormant Defection (Latent Sleeper Agent Linear Probes)
+S0743,0,retain previous exclusion,EC4_NoActivationMech,The LASS Paradox: Linear Accessibility Does Not Imply Specificity inPrompt Injection Probes
+S0744,1,retain previous exclusion,EC5_NoSecurityOrSafety,The Mechanics of Interference: Defusing Distractors in RAG via Sparse Autoencoder Interventions
+S0745,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,The Persona-Switch Jailbreak Backdoor in LLMs: From Payload Retrieval to Trigger-Gated Persona-State Selection
+S0746,0,retain previous exclusion,EC3_OutOfScope_Domain,The Price of Amortized inference in Sparse Autoencoders
+S0747,0,retain previous exclusion,EC3_OutOfScope_Domain,The production of meaning in the processing of natural language
+S0748,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,The Red Queen's Trap: A HATI² Stress-Test in Cybersecurity Economics
+S0749,0,retain previous exclusion,EC5_NoSecurityOrSafety,The Sharp Directions Are Against You: Curvature Analysis of Activation Steering
+S0750,0,retain previous exclusion,EC3_OutOfScope_Domain,The Story is Not the Science: Execution-Grounded Evaluation of Mechanistic Interpretability Research
+S0751,0,retain previous exclusion,EC4_NoActivationMech,"The Synthetic Consensus Trap: Correlated AI Errors, Verification Overload, and the Mathematics of Institutional Epistemic Cascades"
+S0752,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,The Temporal Immune System: Cross-Session Behavioral Trajectory Monitoring as a Novel Defense Axis Against Multi-Turn Jailbreak Attacks and Behavioral Sabotage
+S0753,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"The Uncensored AI Pipeline: Open-Source Models, Character Cards, and the Child Safety Gap"
+S0754,0,retain previous exclusion,EC4_NoActivationMech,The Universal Realignment Manuscript (v1.0) & Engineering Companion Supplement: A multidisciplinary Systems Paradigm for Advanced Artificial Intelligence Alignment
+S0755,1,retain previous exclusion,EC3_OutOfScope_Domain,"The Verification Imperative: Mechanistic Interpretability, Activation Steering, National Security, and Strategic Vulnerabilities in Advanced AI Systems"
+S0756,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"Theoretical Integration and Societal Implementation Scenarios of the ""Super RTO"" Architecture in Complex Critical Infrastructure: Room-Temperature Dissipative Quantum Mechanics, Post-Quantum Cryptography, and Continuous Sobolev Space Models"
+S0757,0,retain previous exclusion,EC3_OutOfScope_Domain,Thinking Wrong in Silence: Backdoor Attacks on Continuous Latent Reasoning
+S0758,0,retain previous exclusion,EC3_OutOfScope_Domain,Threshold-Driven INCM Reconstruction and Subspace Projection Steering Vector Optimization for Robust Beamforming
+S0759,0,retain previous exclusion,EC4_NoActivationMech,Token-Level Generalization in LoRA Adapter Backdoors: Attack Characterization and Behavioral Detection
+S0760,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,ToolAlignBench: Investigating Alignment Conflicts in Tool-Calling Enabled LLMs
+S0761,0,retain previous exclusion,EC5_NoSecurityOrSafety,Toward Faithful Retrieval-Augmented Generation with Sparse Autoencoders
+S0762,0,retain previous exclusion,EC3_OutOfScope_Domain,Toward Identifiable Sparse Autoencoders
+S0763,0,retain previous exclusion,EC5_NoSecurityOrSafety,Toward Mechanistic Interpretability of an AI Foundation Model Fine-Tuned for Atmospheric Chemistry
+S0764,0,retain previous exclusion,EC4_NoActivationMech,Towards Robustness Against Typographic Attack with Training-Free Concept Localization
+S0765,0,retain previous exclusion,EC5_NoSecurityOrSafety,Towards the Readability of LLM-Generated Codes through Multitask Representation Engineering
+S0767,0,retain previous exclusion,EC4_NoActivationMech,TRACE: Trajectory-based Activation Change Estimation for Task-specific Data Selection
+S0769,0,retain previous exclusion,EC5_NoSecurityOrSafety,Tracing the Genesis of Logic: Causal Data Attribution of Mechanistic Features via Counterfactual Poisoning
+S0771,0,retain previous exclusion,EC4_NoActivationMech,"Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer"
+S0772,0,retain previous exclusion,EC4_NoActivationMech,Trained models as scientific specimens: towards Model Science
+S0773,1,retain previous exclusion,EC4_NoActivationMech,"Trained on Harm, Still Refusing: A Training-Time Defense for Code Generation"
+S0774,0,retain previous exclusion,EC4_NoActivationMech,Training large language models on narrow tasks can lead to broad misalignment
+S0775,0,retain previous exclusion,EC3_OutOfScope_Domain,Trait-space Monitoring for Emergent Misalignment During Supervised Finetuning
+S0776,0,retain previous exclusion,EC3_OutOfScope_Domain,TransAegis: Cross-Lingual Representation Steering-Based Low Resource Language Jailbreak Defense
+S0777,0,retain previous exclusion,EC5_NoSecurityOrSafety,Transformer Field Theory: A Response-Theoretic Approach to Mechanistic Interpretability — Reproducibility Data and Code
+S0778,0,retain previous exclusion,EC4_NoActivationMech,Transformer-FSQ: Discrete Latents for Extreme KV-Cache Compression
+S0779,1,retain previous exclusion,EC4_NoActivationMech,Trigger Based Adversarial Evasion of Raw Byte Malware Classifier
+S0780,0,retain previous exclusion,EC4_NoActivationMech,Trinity: A Neuro-Symbolic Multi-Agent Framework for Stateful Network Penetration Testing
+S0781,0,retain previous exclusion,EC3_OutOfScope_Domain,Trust Assessment of Distributed Power Grid Terminals via Dual-Domain Graph Neural Networks
+S0782,0,retain previous exclusion,EC4_NoActivationMech,"Trustworthy Recursive Self-Improvement in the Era of Large Models: Foundation, Risks, Evaluation and Open Challenges"
+S0784,0,retain previous exclusion,EC3_OutOfScope_Domain,TSAE: Structured Sparse Autoencoders for Interpreting Time-Series Forecasting Models
+S0785,0,retain previous exclusion,EC3_OutOfScope_Domain,Tutorial on Mechanistic Interpretability
+S0786,0,retain previous exclusion,EC3_OutOfScope_Domain,Twenty-Four Kinds of Because: The Paṭṭhāna as a Typed-Causation Vocabulary for AI Alignment
+S0787,0,retain previous exclusion,EC4_NoActivationMech,Ulterior Motives: Detecting Misaligned Reasoning in Continuous Thought Models
+S0788,0,retain previous exclusion,EC1_NonEnglish,Uma Análise Sistemática da Estrutura Mecanística de Backdoors em LLMs
+S0789,0,retain previous exclusion,EC2_SecondaryOrSurvey,Unboxing the Black Box: A Survey on Mechanistic Interpretability for Algorithmic Understanding of Neural Networks
+S0790,0,retain previous exclusion,EC5_NoSecurityOrSafety,Uncovering Sentiment Analysis Circuit in Large Language Model
+S0791,0,retain previous exclusion,EC5_NoSecurityOrSafety,Undercurrent: Production-grade Activation Probing for Live LLM Inference
+S0792,0,retain previous exclusion,EC5_NoSecurityOrSafety,Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety
+S0793,0,retain previous exclusion,EC4_NoActivationMech,Understanding and Mitigating Dataset Corruption in LLM Steering
+S0794,0,retain previous exclusion,EC2_SecondaryOrSurvey,"Understanding and Mitigating Hallucinations in Large Language Models: A Systematic Survey of Mechanisms, Detection Paradigms, and Architectural Defenses"
+S0795,0,retain previous exclusion,EC4_NoActivationMech,Understanding and Mitigating Role Spoofing in LLMs
+S0796,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Understanding Emergent Misalignment via Feature Superposition Geometry
+S0797,0,retain previous exclusion,EC4_NoActivationMech,Understanding Internal Representations of Recommendation Models with Sparse Autoencoders
+S0798,0,retain previous exclusion,EC4_NoActivationMech,"Understanding the Machine to Protect the Mind: AI Assurance, Safety and Interpretability as the Foundations of Neurocognitive Security"
+S0799,1,retain previous exclusion,EC4_NoActivationMech,Unfair and Unsafe: Everyday Bias Triggers Emergent Misalignment
+S0800,1,retain previous exclusion,EC4_NoActivationMech,Unintended Misalignment from Agentic Fine-Tuning: Risks and Mitigation
+S0801,0,retain previous exclusion,EC4_NoActivationMech,Universal Procedural Boundary Decision Map: Constant-Storage Real-Time Edge Triage across Heterogeneous Domains
+S0802,0,retain previous exclusion,EC8_NonSoftwareSecurityModality,Unlearning Under Imbalance: Benchmarking Fairness in Multimodal LLM Unlearning
+S0803,0,retain previous exclusion,EC5_NoSecurityOrSafety,Unlocking Multilingual Reasoning Capability of LLMs and LVLMs through Representation Engineering
+S0804,1,retain previous exclusion,EC3_OutOfScope_Domain,Unmasking Superficial Honesty: Mechanistic Head-Driven Activation Steering for Sycophancy-Free Medical VLMs
+S0805,0,retain previous exclusion,EC4_NoActivationMech,Unseen Traffic:IPv6 Blindspots in Sandboxes
+S0806,0,retain previous exclusion,EC5_NoSecurityOrSafety,Unsupervised Features Mining via Activation Geometry
+S0807,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Unsupervised Identification and Removal of Spurious Correlations During Fine-Tuning
+S0808,0,retain previous exclusion,EC5_NoSecurityOrSafety,Unveiling Sentiment Representations in Code-LLMs
+S0809,0,retain previous exclusion,EC3_OutOfScope_Domain,Unveiling the Backdoor Mechanism Hidden Behind Catastrophic Overfitting in Fast Adversarial Training
+S0811,0,retain previous exclusion,EC4_NoActivationMech,Value-Substrate Integrity under Recursive Self-Modification: A Scaffold/Substrate Boundary and a Falsifiable Protocol
+S0812,0,retain previous exclusion,EC5_NoSecurityOrSafety,Vibe Science
+S0813,0,retain previous exclusion,EC3_OutOfScope_Domain,Visual Grounding Safety in Vision-Language Models
+S0814,1,retain previous exclusion,EC4_NoActivationMech,"Visual representations for cyber threat intelligence: A unified framework for robust malware analysis, cross-domain intrusion detection, and real-time explainability"
+S0815,0,retain previous exclusion,EC4_NoActivationMech,Visual Self-Fulfilling Alignment: Shaping Safety-Oriented Personas via Threat-Related Images
+S0816,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,vLLM Hook v1: A Plug-in for Programming Model Internals on vLLM
+S0817,1,retain previous exclusion,EC4_NoActivationMech,VS-WinAPI: Sanitized Windows API Behavioral Traces from VirusShare Malware
+S0818,1,recover,EC4_NoActivationMech,VulProbe: Probe the Hidden Representation to Localize the Vulnerability
+S0819,0,retain previous exclusion,EC3_OutOfScope_Domain,Watch the Model Think: On-Policy Extraction of Activation Steering Vectors
+S0821,0,retain previous exclusion,EC2_SecondaryOrSurvey,Weight-Space Programming with Large Language Models: A Survey
+S0822,0,retain previous exclusion,EC4_NoActivationMech,Weights to Code: Extracting Interpretable Algorithms from the Discrete Transformer
+S0823,0,retain previous exclusion,EC3_OutOfScope_Domain,What Can We Learn About an AI We Cannot Access?: Reverse-Engineering Evidence from OpenAI’s 2026 Mathematics Corpus and the Limits of Mechanistic Interpretability
+S0824,0,retain previous exclusion,EC5_NoSecurityOrSafety,What Does Feature Absorption Measure? An Inference-Time Intervention Audit of 32 Language-Model SAEs
+S0825,0,retain previous exclusion,EC4_NoActivationMech,"What Shapes Emergent Misalignment? Insights from Training Dynamics, Model Priors, and Data"
+S0826,0,retain previous exclusion,EC3_OutOfScope_Domain,What single-position activation patches transfer in Qwen3 arithmetic: code and results
+S0827,1,retain previous exclusion,EC4_NoActivationMech,What the Model Cannot See: Covert and Provable Text Invisibility in LLMs
+S0828,0,retain previous exclusion,EC4_NoActivationMech,"What, Where, and How: Disentangling the Roles of Task, Language, and Model in Code Model Representations"
+S0829,0,retain previous exclusion,EC3_OutOfScope_Domain,When Are Two Networks the Same? Tensor Similarity for Mechanistic Interpretability
+S0830,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,When Benchmarks Lie: Evaluating Malicious Prompt Classifiers Under True Distribution Shift
+S0831,0,retain previous exclusion,EC5_NoSecurityOrSafety,When Do Model Internals Help? Exploring the Role of Representation Engineering in LLM Safety
+S0832,0,retain previous exclusion,EC3_OutOfScope_Domain,When Embodied AI Meets Topology: A Topological Circuit Breaker for OpenClaw and Industrial Agents
+S0833,0,retain previous exclusion,EC4_NoActivationMech,When Evaluation Becomes a Side Channel: Regime Leakage and Structural Mitigations for Alignment Assessment
+S0834,0,retain previous exclusion,EC3_OutOfScope_Domain,"When Forgetting Fails: Machine Unlearning for Large Language Models Across Training, Post-Training, and Inference"
+S0835,1,retain previous exclusion,EC2_SecondaryOrSurvey,When LLMs Take Action: A Survey on the Safety and Alignment of Language-Conditioned Embodied Agents
+S0836,1,recover,EC4_NoActivationMech,When Models Know but Can’t Say: Relational Encoding Limits Linear Vulnerability Classification in Code LLMs
+S0837,1,retain previous exclusion,EC5_NoSecurityOrSafety,When Pruning Meets Interpretability: Preserving Sparse Autoencoder Robustness in LLMs
+S0838,0,retain previous exclusion,EC4_NoActivationMech,When Safety and Task Accuracy Diverge in Language Models with Circuit Breakers
+S0839,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,When Skills Meet Safety: Benchmarking and Characterizing the Adaptive Jailbreak Robustness of Skill-Merged LLMs
+S0841,0,retain previous exclusion,EC6_InsufficientAbstractDetail,"Where Does a VLM Refuse? Modality-entangled Safety Subspaces, Cross-Modal Abliteration, and Retained Offensive-cyber Capability"
+S0843,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Where is the Mind? Persona Vectors and LLM Individuation
+S0845,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Whether, Not Which: Mechanistic Interpretability Reveals Dissociable Affect Reception and Emotion Categorization in LLMs"
+S0847,0,retain previous exclusion,EC4_NoActivationMech,Which Signals of Code Correctness Survive Distribution Shift? Hidden-State and Causal Predictors of Program and Verdict Correctness
+S0848,0,retain previous exclusion,EC5_NoSecurityOrSafety,White-Box Sensitivity Auditing with Steering Vectors
+S0849,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Whiteboxing Large Language Models: Spectral Concentration without Computational Compression in Transformer Inference
+S0850,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Who said this? Most chat models weigh a text's source differently for each behaviour, and a steering lever against injected instructions"
+S0851,0,retain previous exclusion,EC4_NoActivationMech,Why Aligned AI Requires Structural Pluralism: The Firmware Limit Theorem
+S0853,1,retain previous exclusion,EC4_NoActivationMech,Why Do Different Aligned LLMs Exhibit Different Internal Responses to the Same Jailbreak Prompt?
+S0854,0,retain previous exclusion,EC4_NoActivationMech,Why Do Large Language Models Generate Harmful Content?
+S0855,0,retain previous exclusion,EC5_NoSecurityOrSafety,Why Subliminal Learning Needs So Much Data: A Noisy Inverse View through Steering Vector Recovery
+S0856,0,retain previous exclusion,EC5_NoSecurityOrSafety,Words as Coordinates: Replacing Sparse Autoencoders with Counterfactual Lexical Bases
+S0857,0,retain previous exclusion,EC4_NoActivationMech,XekRung Technical Report
+S0858,0,retain previous exclusion,EC3_OutOfScope_Domain,XNNTab – Interpretable Neural Networks for Tabular Data Using Sparse Autoencoders
+S0859,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,YaPO: Learnable Sparse Activation Steering Vectors for Domain Adaptation
+S0860,0,retain previous exclusion,EC4_NoActivationMech,You Are What You Read: Misalignment via In-Context Persona Induction
+S0861,1,retain previous exclusion,EC4_NoActivationMech,You can’t hide beneath the mask: Exploring representational unmasking through self-supervised learning for multi-view malware recognition
+S0862,1,retain previous exclusion,EC5_NoSecurityOrSafety,Your Agent is More Brittle Than You Think: Uncovering Indirect Injection Vulnerabilities in Agentic LLMs
+S0863,1,retain previous exclusion,EC4_NoActivationMech,Your Agentic LLMs Secretly Encode Indirect Prompt-Injection Exposure in Hidden States
+S0864,1,retain previous exclusion,EC4_NoActivationMech,Zero-Day Vulnerability Discovery Through Fuzzing and Symbolic Execution
+S0865,0,retain previous exclusion,EC4_NoActivationMech,"ZIMPAF & RedPhuzz: High-fidelity Web Application Fuzzing via Branch, Language Construct, and Function Call Monitoring"
+S0866,0,retain previous exclusion,EC1_NonEnglish,"心こそ大切なり:技術的権力集中と経済至上主義に対する人間主体のガバナンス (Human-in-Command Framework across Security, Economy, and Human Wellbeing)"
+S0867,0,retain previous exclusion,EC4_NoActivationMech,A 2030 Roadmap for Software Engineering
+S0868,0,retain previous exclusion,EC3_OutOfScope_Domain,A Beam Steering Vector Tracking GNSS Software-Defined Receiver for Robust Positioning
+S0869,0,retain previous exclusion,EC3_OutOfScope_Domain,"A Brief History of the Use of Insecticides in Brazil to Control Vector-Borne Diseases, and Implications for Insecticide Resistance"
+S0870,0,retain previous exclusion,EC4_NoActivationMech,A Different Approach to AI Safety: Proceedings from the Columbia Convening on Openness in Artificial Intelligence and AI Safety
+S0871,0,retain previous exclusion,EC4_NoActivationMech,A Fast Edge-End Threat Disposal Method Based on Kernel Probes and Lightweight Random Forest
+S0872,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,A Hybrid Attention-Based Deep Learning Architecture for Phishing Detection
+S0873,1,retain previous exclusion,EC3_OutOfScope_Domain,A HYBRIDINTELLIGENT DEEP LEARNING APPROACH BASED ON DENOISING SPARSE AUTOENCODER FOR MALICIOUS URL DETECTION
+S0875,1,retain previous exclusion,EC4_NoActivationMech,A Novel Malware Detection Framework for Internet of Things Applications
+S0877,0,retain previous exclusion,EC4_NoActivationMech,A security data detection and management method in digital library network based on deep learning
+S0878,0,retain previous exclusion,EC4_NoActivationMech,"A Survey on Backdoor Threats in Large Language Models (LLMs): Attacks, Defenses, and Evaluation Methods"
+S0879,0,retain previous exclusion,EC3_OutOfScope_Domain,A zero-watermarking scheme for medical images based on a stacked sparse autoencoder network
+S0880,0,retain previous exclusion,EC4_NoActivationMech,Activation Space Interventions Can Be Transferred Between Large Language Models
+S0882,1,retain previous exclusion,EC4_NoActivationMech,Active Probe Based NTP Vulnerability Detection
+S0883,0,retain previous exclusion,EC5_NoSecurityOrSafety,Adaptive Activation Steering: A Tuning-Free LLM Truthfulness Improvement Method for Diverse Hallucinations Categories
+S0884,0,retain previous exclusion,EC3_OutOfScope_Domain,Adaptive Cyber Defense Through Deep Learning Technologies
+S0885,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,AdaSteer: Your Aligned LLM is Inherently an Adaptive Jailbreak Defender
+S0886,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Adversarial Lens: Exploiting Attention Layers to Generate Adversarial Examples for Evaluation
+S0887,0,retain previous exclusion,EC4_NoActivationMech,AI Powered Honeypots for Advanced Threat Detection and Analysis
+S0888,0,retain previous exclusion,EC4_NoActivationMech,Algorithmic and Empirical contributions in Linguistic Architectures for Grounding Hallucinating Models
+S0889,0,retain previous exclusion,EC3_OutOfScope_Domain,An edge–cloud sparse autoencoder based cyber attack detection and measurement reconstruction for industrial cyber–physical systems
+S0890,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,APCE: Verifiable LLM Inference via Attention Manifold Invariants
+S0892,0,retain previous exclusion,EC4_NoActivationMech,Artificial Intelligence and Systemic Risk
+S0893,0,retain previous exclusion,EC4_NoActivationMech,Artificial Intelligence: Approaches to Safety
+S0894,0,retain previous exclusion,EC5_NoSecurityOrSafety,ASAN - Autopoietic Specialist-Agent Network v1.4
+S0895,0,retain previous exclusion,EC5_NoSecurityOrSafety,Assistive communication system using deep sparse autoencoder with feature learning to assist people with hearing disabilities
+S0896,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Auditing language models for hidden objectives
+S0897,1,retain previous exclusion,EC3_OutOfScope_Domain,Automatic program repair through activation steering
+S0898,0,retain previous exclusion,EC3_OutOfScope_Domain,Automating Steering for Safe Multimodal Large Language Models
+S0899,0,retain previous exclusion,EC4_NoActivationMech,Bcgn: BLIP-based cross-modal grasping network for language-conditioned robotic grasping
+S0900,0,retain previous exclusion,EC4_NoActivationMech,Best-of-N Jailbreaking
+S0901,0,retain previous exclusion,EC2_SecondaryOrSurvey,"Beyond Guardrails: Advanced Safety for Large Language Models — Monolingual, Multilingual and Multimodal Frontiers"
+S0902,0,retain previous exclusion,EC3_OutOfScope_Domain,Beyond Input Attribution: A Hands-On Tutorial to Concept-Based Explainable AI and Mechanistic Interpretability
+S0903,0,retain previous exclusion,EC3_OutOfScope_Domain,"Beyond Mechanistic Interpretability: A Philosophical Framework for Interpreting AI World Models ""Digital Ontos"" Toward Operational, Ontological, and Governance-Aware AI Interpretation"
+S0904,1,retain previous exclusion,EC4_NoActivationMech,Beyond Sequences: Two-dimensional Representation and Dependency Encoding for Code Generation
+S0906,0,retain previous exclusion,EC4_NoActivationMech,Beyond Syntax: How Do LLMs Understand Code?
+S0907,0,retain previous exclusion,EC4_NoActivationMech,Beyond the Black Box: Interpretability of LLMs in Finance
+S0908,1,retain previous exclusion,EC4_NoActivationMech,Bio-inspired Hyperparameter Optimization for Deep Learning Malware Detection: An Empirical Study Across AIS and Evolutionary Algorithms
+S0909,0,retain previous exclusion,EC5_NoSecurityOrSafety,BlockCert: Certified Blockwise Extraction of Transformer Mechanisms
+S0910,0,retain previous exclusion,EC3_OutOfScope_Domain,Boosting prediction of occupational stress among manufacturing employees by reconstructing cumulative fatigue features with Bayesian sparse autoencoder
+S0912,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Can LLMs Lie? Investigation beyond Hallucination
+S0913,0,retain previous exclusion,EC3_OutOfScope_Domain,"Circuits, Features, and Heuristics in Molecular Transformers"
+S0914,1,retain previous exclusion,EC4_NoActivationMech,CNN-AutoMIC: Combining convolutional neural network and autoencoder to learn non-linear features for KNN-based malware image classification
+S0915,0,retain previous exclusion,EC4_NoActivationMech,Code Poisoning Through Misleading Comments: Jailbreaking Large Language Models via Contextual Deception
+S0916,0,retain previous exclusion,EC4_NoActivationMech,Collapse of Irrelevant Representations (CIR) Ensures Robust and Non-Disruptive LLM Unlearning
+S0918,0,retain previous exclusion,EC4_NoActivationMech,Concept Control for LLM Safety Using Radial Basis Function Representations
+S0919,0,retain previous exclusion,EC3_OutOfScope_Domain,Concept Steerers: Leveraging K-Sparse Autoencoders for Test-Time Controllable Generations
+S0920,0,retain previous exclusion,EC4_NoActivationMech,Convergent Linear Representations of Emergent Misalignment
+S0921,1,retain previous exclusion,EC4_NoActivationMech,CoSEFA: An LLM-Based Programming Assistant for Secure Code Generation via Supervised Co-Decoding
+S0923,0,retain previous exclusion,EC4_NoActivationMech,Countermind: A Multi-Layered Security Architecture for Large Language Models
+S0924,0,retain previous exclusion,EC2_SecondaryOrSurvey,Cracking the clinical code: A scoping review on mechanistic interpretability in medical report generation
+S0925,0,retain previous exclusion,EC3_OutOfScope_Domain,Data Whitening Improves Sparse Autoencoder Learning
+S0926,0,retain previous exclusion,EC3_OutOfScope_Domain,Deep learning with leagues championship algorithm based intrusion detection on cybersecurity driven industrial IoT systems
+S0927,0,retain previous exclusion,EC4_NoActivationMech,Detecting and Mitigating Training Anomalies in Deep Neural Networks
+S0928,1,retain previous exclusion,EC4_NoActivationMech,Detection of malware using machine learning methods
+S0929,0,retain previous exclusion,EC5_NoSecurityOrSafety,DILA: Dictionary Label Attention for Mechanistic Interpretability in High-dimensional Multi-label Medical Coding Prediction
+S0930,0,retain previous exclusion,EC3_OutOfScope_Domain,Direction-of-Arrival Estimation Exploiting Oversampled Uniform Linear Arrays
+S0931,0,retain previous exclusion,EC1_NonEnglish,Diseño avanzado de un control vectorial orientado al flujo en máquinas de inducción y validación en Hardware-in-the-Loop
+S0932,0,retain previous exclusion,EC3_OutOfScope_Domain,DNA Probe Computing System for Solving NP-Complete Problems
+S0933,0,retain previous exclusion,EC4_NoActivationMech,Do Code LLMs Understand Design Patterns?
+S0934,0,retain previous exclusion,EC4_NoActivationMech,Do Not Trust Licenses You See: Dataset Compliance Requires Massive-Scale AI-Powered Lifecycle Tracing
+S0935,0,retain previous exclusion,EC3_OutOfScope_Domain,DOA Estimation via Space-Time-Coding Metasurface with Nonuniform Arrangement
+S0936,0,retain previous exclusion,EC4_NoActivationMech,Drive-by damage detection and localization exploiting continuous wavelet transform and multiple sparse autoencoders
+S0937,0,retain previous exclusion,EC3_OutOfScope_Domain,Drive-by damage detection based on the use of CWT and sparse autoencoder applied to steel truss railway bridge
+S0938,0,retain previous exclusion,EC4_NoActivationMech,Emergent misalignment as prompt sensitivity: A research note
+S0939,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Emergent Persuasion: Will LLMs Persuade Without Being Prompted?
+S0940,0,retain previous exclusion,EC4_NoActivationMech,Enhanced cybersecurity for smart grids: Detecting protocol-specific DDoS attacks on Modbus networks
+S0941,0,retain previous exclusion,EC3_OutOfScope_Domain,Enhanced Intrusion Detection Using Stacked Autoencoder with XGBoost Classifier
+S0942,1,retain previous exclusion,EC4_NoActivationMech,Enhancing cybersecurity in IoT systems: a hybrid deep learning approach for real-time attack detection
+S0943,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Enhancing Intrusion Detection Systems Using Ensemble and Deep Learning Techniques for Robust Cyber Threat Mitigation
+S0944,0,retain previous exclusion,EC5_NoSecurityOrSafety,Enhancing Reasoning in LLMs through Contrastive Estimation and Representation Engineering
+S0945,0,retain previous exclusion,EC3_OutOfScope_Domain,Enhancing Supervised Composed Image Retrieval via Reasoning-Augmented Representation Engineering
+S0946,0,retain previous exclusion,EC3_OutOfScope_Domain,Equivariant Sparse Autoencoders: Mechanistic Interpretability of Neural Networks on Symmetric Data
+S0947,0,retain previous exclusion,EC5_NoSecurityOrSafety,Evaluate Bias without Manual Test Sets: A Concept Representation Perspective for LLMs
+S0948,0,retain previous exclusion,EC3_OutOfScope_Domain,Evaluating and Designing Sparse Autoencoders by Approximating Quasi-Orthogonality
+S0950,0,retain previous exclusion,EC4_NoActivationMech,Evaluating Reasoning vs. No‑Reasoning Models on Insider‑Threat Datasets
+S0951,0,retain previous exclusion,EC3_OutOfScope_Domain,Exploring and Exploiting the Inherent Efficiency within Large Reasoning Models for Self-Guided Efficiency Enhancement
+S0952,0,retain previous exclusion,EC4_NoActivationMech,Exploring Direct Instruction and Summary-Mediated Prompting in LLM-Assisted Code Modification
+S0953,0,retain previous exclusion,EC5_NoSecurityOrSafety,FairSteer: Inference Time Debiasing for LLMs with Dynamic Activation Steering
+S0954,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,FDFN-SA: The Lightweight Phishing detection system for endpoint devices
+S0955,0,retain previous exclusion,EC5_NoSecurityOrSafety,Feature-Level Insights into Artificial Text Detection with Sparse Autoencoders
+S0956,0,retain previous exclusion,EC3_OutOfScope_Domain,Federated learning with LSTM for intrusion detection in IoT-based wireless sensor networks: a multi-dataset analysis
+S0957,0,retain previous exclusion,EC4_NoActivationMech,FHO-Based BiGRU for Cyber Threat Detection and NTRU Framework to Enhance Security and Robustness in Banking Sector
+S0958,0,retain previous exclusion,EC3_OutOfScope_Domain,"From Mechanistic Interpretability to Mechanistic Biology: Training, Evaluating, and Interpreting Sparse Autoencoders on Protein Language Models"
+S0960,0,retain previous exclusion,EC3_OutOfScope_Domain,Hybrid Intrusion Detection System Combining Sparse Autoencoder and Deep Neural Network
+S0961,0,retain previous exclusion,EC3_OutOfScope_Domain,Hybrid stacked sparse autoencoder for robust feature extraction and classification in sparse data across multiple domains
+S0962,0,retain previous exclusion,EC5_NoSecurityOrSafety,Identifying Cooperative Personalities in Multi-agent Contexts through Personality Steering with Representation Engineering
+S0963,0,retain previous exclusion,EC4_NoActivationMech,Improved Framework for Detecting and Predicting Various Cyber Attacks Using the NSL-KDD Dataset
+S0964,0,retain previous exclusion,EC5_NoSecurityOrSafety,Improved Representation Steering for Language Models
+S0965,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Improving Large Language Model Safety with Contrastive Representation Learning
+S0966,0,retain previous exclusion,EC5_NoSecurityOrSafety,Improving Reasoning Performance in Large Language Models via Representation Engineering
+S0967,0,retain previous exclusion,EC3_OutOfScope_Domain,Incorporating Hierarchical Semantics in Sparse Autoencoder Architectures
+S0968,0,retain previous exclusion,EC3_OutOfScope_Domain,Interpretable and Testable Vision Features via Sparse Autoencoders
+S0969,0,retain previous exclusion,EC5_NoSecurityOrSafety,Interpretable Company Similarity with Sparse Autoencoders
+S0971,0,retain previous exclusion,EC5_NoSecurityOrSafety,Interpretable Risk Mitigation in LLM Agent Systems
+S0972,0,retain previous exclusion,EC5_NoSecurityOrSafety,Interpretable Steering of Large Language Models with Feature Guided Activation Additions
+S0973,1,retain previous exclusion,EC4_NoActivationMech,Interpretable Vulnerability Detection in LLMs: A BERT-Based Approach with SHAP Explanations
+S0974,0,retain previous exclusion,EC4_NoActivationMech,Inverse-Free Wilson Loops for Transformers: A Practical Diagnostic for Invariance and Order Sensitivity
+S0975,0,retain previous exclusion,EC3_OutOfScope_Domain,Is Causal Abstraction Enough for Mechanistic Interpretability?
+S0976,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"Jailbreaking Large Language Models: Safety Alignment, Response Quality, Computational Cost"
+S0977,0,retain previous exclusion,EC4_NoActivationMech,Language Models Are Capable of Metacognitive Monitoring and Control of Their Internal Activations
+S0978,0,retain previous exclusion,EC5_NoSecurityOrSafety,LayerNavigator: Finding Promising Intervention Layers for Efficient Activation Steering in Large Language Models
+S0979,1,retain previous exclusion,EC3_OutOfScope_Domain,Learning from Negative Examples: Why Warning-Framed Training Data Teaches What It Warns Against
+S0980,0,retain previous exclusion,EC3_OutOfScope_Domain,"Learning Representations of Event Time Series with Sparse Autoencoders for Anomaly Detection, Similarity Search, and Unsupervised Classification"
+S0982,1,retain previous exclusion,EC4_NoActivationMech,LLM-Assisted IDOR Detection in Hospital Mini-Programs: Risks to PII and PHI
+S0983,0,retain previous exclusion,EC4_NoActivationMech,LLM-Powered AI Agent Systems and Their Applications in Industry
+S0985,1,retain previous exclusion,EC4_NoActivationMech,Localized Calibrated Uncertainty in Code Language Models
+S0986,1,retain previous exclusion,EC2_SecondaryOrSurvey,"Lost in The Latent Space: Understanding, Auditing, and Evaluating Machine Learning Models for Code"
+S0987,1,recover,EC4_NoActivationMech,LPASS: Linear Probes as Stepping Stones for vulnerability detection using compressed LLMs
+S0988,1,retain previous exclusion,EC4_NoActivationMech,Malware Detection in Internet of Things Devices Through the Utilization of Deep Sparse Autoencoders and Signal Processing Methods
+S0989,0,retain previous exclusion,EC3_OutOfScope_Domain,Mammo-SAE: Interpreting Breast Cancer Concept Learning with Sparse Autoencoders
+S0990,1,retain previous exclusion,EC5_NoSecurityOrSafety,Mechanistic Interpretability Driven Evaluation Engine for Large Language Models
+S0991,1,retain previous exclusion,EC5_NoSecurityOrSafety,Mechanistic Interpretability of Code Correctness in LLMs via Sparse Autoencoders
+S0992,0,retain previous exclusion,EC3_OutOfScope_Domain,Mechanistic Interpretability of Transformers in Non-dictionary Setting Using Toy Datasets
+S0993,1,retain previous exclusion,EC5_NoSecurityOrSafety,Mechanistic Understanding of Language Models in Syntactic Code Completion
+S0994,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,MEUV: Achieving Fine-Grained Capability Activation in Large Language Models via Mutually Exclusive Unlock Vectors
+S0995,1,retain previous exclusion,EC4_NoActivationMech,MFL-PAM: A Modular Federated Learning Framework for Privacy-Preserving and Adaptive Malware Detection
+S0996,0,retain previous exclusion,EC4_NoActivationMech,"Microbial strategies for controlling vector disease insects: insights from CEPAVE, Argentina"
+S0997,0,retain previous exclusion,EC4_NoActivationMech,Microsaccade-Inspired Probing: Positional Encoding Perturbations Reveal LLM Misbehaviours
+S0998,1,retain previous exclusion,EC4_NoActivationMech,MiniVHS-22: A Realistic Multi-Source Dataset for Intelligent Malware Detection Using Machine Learning
+S0999,0,retain previous exclusion,EC5_NoSecurityOrSafety,Mitigating Hallucination in VideoLLMs via Temporal-Aware Activation Engineering
+S1002,0,retain previous exclusion,EC5_NoSecurityOrSafety,Multi-Attribute Steering of Language Models via Targeted Intervention
+S1003,0,retain previous exclusion,EC3_OutOfScope_Domain,M²IV: Towards Efficient and Fine-grained Multimodal In-Context Learning via Representation Engineering
+S1004,0,retain previous exclusion,EC4_NoActivationMech,Network Attack Detection Using Machine Learning
+S1005,0,retain previous exclusion,EC4_NoActivationMech,Network traffic organizing system to improve security for system efficiency while providing quality of service
+S1006,1,retain previous exclusion,EC5_NoSecurityOrSafety,Neural Network Activation Manipulation for Automated Bug Fixing
+S1007,0,retain previous exclusion,EC4_NoActivationMech,Neuron-Level Differentiation of Memorization and Generalization in Large Language Models
+S1008,1,retain previous exclusion,EC2_SecondaryOrSurvey,Never compromise with vulnerabilities: a comprehensive survey on AI governance
+S1009,1,retain previous exclusion,EC4_NoActivationMech,Next-Gen IoT Security using Polar Codes-based Cryptography for malware defence through quantum self-attention neural network
+S1010,0,retain previous exclusion,EC5_NoSecurityOrSafety,nnterp: A Standardized Interface for Mechanistic Interpretability of Transformers
+S1011,1,retain previous exclusion,EC3_OutOfScope_Domain,Novel Pelican Optimization Algorithm ( POA ) With Stacked Sparse Autoencoder ( SSAE ) Based IDS for Network Security
+S1012,0,retain previous exclusion,EC5_NoSecurityOrSafety,On the Versatility of Sparse Autoencoders for In-Context Learning
+S1013,0,retain previous exclusion,EC3_OutOfScope_Domain,Open Character Training: Shaping the Persona of AI Assistants through Constitutional AI
+S1014,0,retain previous exclusion,EC4_NoActivationMech,Optimising Large Language Models: Taxonomy and Techniques
+S1015,1,retain previous exclusion,EC3_OutOfScope_Domain,Optimizing Blockchain Communication Systems Security With Deep Logic Sparse Autoencoder and Kookaburra Search–Based Intrusion Detection
+S1016,0,retain previous exclusion,EC3_OutOfScope_Domain,Optimizing DDoS Attack Detection in IoT Networks Using a Sparse Autoencoder: Work in Progress
+S1017,0,retain previous exclusion,EC4_NoActivationMech,Optimizing Machine Learning Models for Anomaly-based IDS using Intercorrelation Threshold
+S1018,0,retain previous exclusion,EC5_NoSecurityOrSafety,Patterns and Mechanisms of Contrastive Activation Engineering
+S1019,0,retain previous exclusion,EC3_OutOfScope_Domain,Pelaksanaan Program Gerakan Satu Rumah Satu Jumantik di Daerah Endemis Tertinggi DBD Kota Semarang
+S1020,0,retain previous exclusion,EC3_OutOfScope_Domain,Pre-training CLIP against Data Poisoning with Optimal Transport-based Matching and Alignment
+S1021,0,retain previous exclusion,EC5_NoSecurityOrSafety,PrivacyScalpel: Enhancing LLM Privacy via Interpretable Feature Intervention with Sparse Autoencoders
+S1022,0,retain previous exclusion,EC4_NoActivationMech,Probing and Steering Evaluation Awareness of Language Models
+S1023,1,retain previous exclusion,EC4_NoActivationMech,"Probing Malware Propagation Model with Variable Infection Rates Under Integer, Fractional, and Fractal–Fractional Orders"
+S1024,0,retain previous exclusion,EC5_NoSecurityOrSafety,Probing the Representational Power of Sparse Autoencoders in Vision Models
+S1025,1,retain previous exclusion,EC3_OutOfScope_Domain,Probing the Robustness of Large Language Models Safety to Latent Perturbations
+S1026,0,retain previous exclusion,EC5_NoSecurityOrSafety,Programming Refusal with Conditional Activation Steering
+S1027,0,retain previous exclusion,EC4_NoActivationMech,Quantum autoencoders for image classification
+S1028,1,retain previous exclusion,EC4_NoActivationMech,QUT-DV25: A Dataset for Dynamic Analysis of Next-Gen Software Supply Chain Attacks
+S1029,0,retain previous exclusion,EC5_NoSecurityOrSafety,Racing Thoughts: Explaining Contextualization Errors in Large Language Models
+S1030,1,retain previous exclusion,EC3_OutOfScope_Domain,Real-Time Cloud Intrusion Detection with SpinalSAENet: A Sparse Autoencoder Approach with Focal Loss Optimization
+S1031,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Reflexive Attractor Stabilization in Coupled Human-LLM Systems: A Mechanistic Account of Context-Induced Behavioral Persistence
+S1033,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"REINFORCE Adversarial Attacks on Large Language Models: An Adaptive, Distributional, and Semantic Objective"
+S1034,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Representation Bending for Large Language Model Safety
+S1035,0,retain previous exclusion,EC2_SecondaryOrSurvey,Representation Engineering for Large-Language Models: Survey and Research Challenges
+S1036,0,retain previous exclusion,EC4_NoActivationMech,Responsible Development of Offensive AI
+S1037,0,retain previous exclusion,EC5_NoSecurityOrSafety,Reverse-Engineering Black-Box AI Decisions for Regulatory Compliance: A Cloud-Native Explainability Platform for Financial Systems
+S1038,0,retain previous exclusion,EC4_NoActivationMech,Rise Over Run: The Rise of AI and the Run on Personal Information
+S1039,0,retain previous exclusion,EC4_NoActivationMech,Risk Assessment Framework for Code LLMs via Leveraging Internal States
+S1040,0,retain previous exclusion,EC3_OutOfScope_Domain,Robust adaptive beamforming based on reconstruction of interference covariance matrix and estimation of steering vector
+S1041,0,retain previous exclusion,EC3_OutOfScope_Domain,Robust Adaptive Beamforming Design with Constant-Modulus Signal Waveform Estimation and Steering Vector Uncertainty
+S1042,0,retain previous exclusion,EC3_OutOfScope_Domain,Robust adaptive beamforming with interference-plus-noise covariance matrix reconstruction for FDA-MIMO radar
+S1043,0,retain previous exclusion,EC5_NoSecurityOrSafety,Route Sparse Autoencoder to Interpret Large Language Models
+S1044,0,retain previous exclusion,EC3_OutOfScope_Domain,SAE-AM: Enhancing Network Intrusion Detection Using Sparse Autoencoders with Attention Modules
+S1046,0,retain previous exclusion,EC3_OutOfScope_Domain,SAeUron: Interpretable Concept Unlearning in Diffusion Models with Sparse Autoencoders
+S1047,1,retain previous exclusion,EC4_NoActivationMech,SAeUron: Interpretable Concept Unlearning in Diffusion Models with Sparse Autoencoders - source code
+S1049,0,retain previous exclusion,EC3_OutOfScope_Domain,Safety by Measurement: A Systematic Literature Review of AI Safety Evaluation Methods
+S1051,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Sanitize Your Responses: Mitigating Privacy Leakage in Large Language Models
+S1052,0,retain previous exclusion,EC4_NoActivationMech,Scaling and evaluating sparse autoencoders
+S1053,0,retain previous exclusion,EC4_NoActivationMech,Scaling Generative AI for Self-Healing DevOps Pipelines: Technical Analysis
+S1055,1,retain previous exclusion,EC4_NoActivationMech,Securing Language Models Against Vulnerability Encoding
+S1056,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Securing local LLMs for academic research: a human-system integration analysis and evolution of TAUCHI-GPT
+S1057,0,retain previous exclusion,EC2_SecondaryOrSurvey,Security concerns for Large Language Models: A survey
+S1058,1,retain previous exclusion,EC4_NoActivationMech,Security Enhancement and Attack Detection using Humboldt Squid Optimized Extended Paillier AES Encryption Scheme and Guided Attentional GAN over Internet of Things
+S1059,1,retain previous exclusion,EC4_NoActivationMech,Security Risks in AI-Generated Code: A Comparative Analysis of Industry and Academic Benchmarks
+S1060,0,retain previous exclusion,EC5_NoSecurityOrSafety,Self-Regularization with Sparse Autoencoders for Controllable LLM-based Classification
+S1061,0,retain previous exclusion,EC3_OutOfScope_Domain,SHARP: Steering Hallucination in LVLMs via Representation Engineering
+S1062,0,retain previous exclusion,EC3_OutOfScope_Domain,Simultaneous Target Detection and Parameters Estimation With FDA-MIMO Radar Exploiting Centro-Hermitian Array Manifold
+S1063,0,retain previous exclusion,EC5_NoSecurityOrSafety,SMITIN: Self-Monitored Inference-Time INtervention for Generative Music Transformers
+S1064,0,retain previous exclusion,EC4_NoActivationMech,Social Group Bias in AI Finance
+S1065,0,retain previous exclusion,EC3_OutOfScope_Domain,Social Media Platform Based Evaluation of Teaching Style on Online Education System using Heuristic Search with Stacked Sparse Autoencoder Model
+S1066,0,retain previous exclusion,EC4_NoActivationMech,Sparse auto-encoder assisted data attack resilient protection scheme for cyber-physical microgrids based on identification of critical sensors
+S1067,0,retain previous exclusion,EC5_NoSecurityOrSafety,Sparse Autoencoders Learn Monosemantic Features in Vision-Language Models
+S1068,0,retain previous exclusion,EC5_NoSecurityOrSafety,SplInterp: Improving our Understanding and Training of Sparse Autoencoders
+S1069,0,retain previous exclusion,EC4_NoActivationMech,Spotted Hyena Optimizer with Hybrid Deep Learning Enabled Cybersecurity in IoT Cloud Environment
+S1071,0,retain previous exclusion,EC5_NoSecurityOrSafety,Steering Knowledge Selection Behaviours in LLMs via SAE-Based Representation Engineering
+S1073,0,retain previous exclusion,EC3_OutOfScope_Domain,Steering LVLMs via Sparse Autoencoder for Hallucination Mitigation
+S1074,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"Steering the CensorShip: Uncovering Representation Vectors for LLM ""Thought'' Control"
+S1076,1,retain previous exclusion,EC3_OutOfScope_Domain,Superposition as Lossy Compression: Measure with Sparse Autoencoders and Connect to Adversarial Vulnerability
+S1077,0,retain previous exclusion,EC2_SecondaryOrSurvey,Survey on AI Ethics: A Socio‐Technical Perspective
+S1078,0,retain previous exclusion,EC2_SecondaryOrSurvey,Survey on the Role of Mechanistic Interpretability in Generative AI
+S1079,0,retain previous exclusion,EC5_NoSecurityOrSafety,"Taxonomy, Opportunities, and Challenges of Representation Engineering for Large Language Models"
+S1080,0,retain previous exclusion,EC5_NoSecurityOrSafety,Temporal Alignment of Time Sensitive Facts with Activation Engineering
+S1081,0,retain previous exclusion,EC4_NoActivationMech,"The Devil in the Details: Emergent Misalignment, Format and Coherence in Open-Weights LLMs"
+S1082,0,retain previous exclusion,EC3_OutOfScope_Domain,The Future of VLSI Testing: Deep Learning Models for Accurate Fault Detection – Review
+S1083,0,retain previous exclusion,EC3_OutOfScope_Domain,The Geometry of Concepts: Sparse Autoencoder Feature Structure
+S1085,0,retain previous exclusion,EC4_NoActivationMech,The Horcrux: Mechanistically Interpretable Task Decomposition for Detecting and Mitigating Reward Hacking in Embodied AI Systems
+S1086,0,retain previous exclusion,EC2_SecondaryOrSurvey,The Threat of Adversarial Attacks against Machine Learning in Network Security: A Survey
+S1087,0,retain previous exclusion,EC5_NoSecurityOrSafety,Toward Efficient Sparse Autoencoder-Guided Steering for Improved In-Context Learning in Large Language Models
+S1088,0,retain previous exclusion,EC5_NoSecurityOrSafety,Towards Interpretable and Inference-Optimal COT Reasoning with Sparse Autoencoder-Guided Generation
+S1089,0,retain previous exclusion,EC3_OutOfScope_Domain,Towards Interpretable Protein Structure Prediction with Sparse Autoencoders
+S1090,1,retain previous exclusion,EC5_NoSecurityOrSafety,Towards Mechanistic Interpretability of Graph Transformers via Attention Graphs
+S1091,0,retain previous exclusion,EC4_NoActivationMech,Training LLMs for Honesty via Confessions
+S1092,0,retain previous exclusion,EC4_NoActivationMech,Understanding Formal Reasoning Failures in LLMs as Abstract Interpreters
+S1093,0,retain previous exclusion,EC5_NoSecurityOrSafety,Understanding How CodeLLMs (Mis)Predict Types with Activation Steering
+S1094,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,"Unified Threat Detection and Mitigation Framework (UTDMF): Combating Prompt Injection, Deception, and Bias in Enterprise-Scale Transformers"
+S1095,0,retain previous exclusion,EC3_OutOfScope_Domain,Universal Backdoor Defense via Label Consistency in Vertical Federated Learning
+S1096,0,retain previous exclusion,EC5_NoSecurityOrSafety,Unlocking General Long Chain-of-Thought Reasoning Capabilities of Large Language Models via Representation Engineering
+S1097,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Unraveling and Mitigating Safety Alignment Degradation of Vision-Language Models
+S1098,0,retain previous exclusion,EC5_NoSecurityOrSafety,Unveiling Language-Specific Features in Large Language Models via Sparse Autoencoders
+S1099,0,retain previous exclusion,EC3_OutOfScope_Domain,Using the critical behavior in Zn1−xMnxTe to probe the relationship between quasi-two-dimensional and three-dimensional spin-glasses
+S1100,0,retain previous exclusion,EC3_OutOfScope_Domain,V-ITI: Mitigating Hallucinations in Multimodal Large Language Models via Visual Inference-Time Intervention
+S1101,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,VLM-Guard: Safeguarding Vision-Language Models via Fulfilling Safety Alignment Gap
+S1102,1,retain previous exclusion,EC4_NoActivationMech,Vulnerability Detection in Large Language Models: Addressing Security Concerns
+S1103,0,retain previous exclusion,EC3_OutOfScope_Domain,Wellness Monitoring of Industrial Operators Using Sparse Autoencoder Analysis of Wearable Data
+S1104,0,retain previous exclusion,EC2_SecondaryOrSurvey,When LLMs meet cybersecurity: a systematic literature review
+S1105,0,retain previous exclusion,EC5_NoSecurityOrSafety,When Models Refuse: Political Steerability and Feature Richness as Measures of Ideological Depth
+S1106,0,retain previous exclusion,EC5_NoSecurityOrSafety,Why Representation Engineering Works: A Theoretical and Empirical Study in Vision-Language Models
+S1107,0,retain previous exclusion,EC3_OutOfScope_Domain,A Deep Learning Approach With Sparse Autoencoder for Alzheimers Disease Classification
+S1108,1,retain previous exclusion,EC3_OutOfScope_Domain,A Dual-Stage Deep Learning Model based on A Sparse Autoencoder and Layered Deep Classifier for Intrusion Detection with Imbalanced Data
+S1109,1,retain previous exclusion,EC4_NoActivationMech,A method for detecting re-entry vulnerabilities in large local area network smart contracts based on eBPF
+S1110,0,retain previous exclusion,EC5_NoSecurityOrSafety,A Practical Review of Mechanistic Interpretability for Transformer-Based Language Models
+S1111,0,retain previous exclusion,EC4_NoActivationMech,"A response time model of the three-choice Mnemonic Similarity Task provides stable, mechanistically interpretable individual-difference measures"
+S1112,0,retain previous exclusion,EC3_OutOfScope_Domain,A Robust Design of a Transmit and Multiple Receive Beamforming Vectors in a System of Multistatic Radars for Target Sensing and Secure Communication
+S1113,0,retain previous exclusion,EC3_OutOfScope_Domain,A slope-based automatic identification and optimization of key time nodes method for adaptive control vector parameterization
+S1114,0,retain previous exclusion,EC3_OutOfScope_Domain,A Steering-Vector-Based Matrix Information Geometry Method for Space–Time Adaptive Detection in Heterogeneous Environments
+S1115,0,retain previous exclusion,EC3_OutOfScope_Domain,"A Time Series Intrusion Detection Method Based on SSAE, TCN and Bi-LSTM"
+S1116,0,retain previous exclusion,EC5_NoSecurityOrSafety,Adversarial Representation Engineering: A General Model Editing Framework for Large Language Models
+S1117,0,retain previous exclusion,EC4_NoActivationMech,AI-Enhanced Digital Twin Framework for Cyber-Resilient 6G Internet of Vehicles Networks
+S1118,0,retain previous exclusion,EC4_NoActivationMech,ALANCA: Active Learning Guided Adversarial Attacks for Code Comprehension on Diverse Pre-trained and Large Language Models
+S1119,0,retain previous exclusion,EC5_NoSecurityOrSafety,Aligning Large Language Models with Human Preferences through Representation Engineering
+S1120,0,retain previous exclusion,EC4_NoActivationMech,AmpleGCG-Plus: A Strong Generative Model of Adversarial Suffixes to Jailbreak LLMs with Higher Success Rates in Fewer Attempts
+S1121,0,retain previous exclusion,EC3_OutOfScope_Domain,An enhanced sparse autoencoder for machinery interpretable fault diagnosis
+S1122,0,retain previous exclusion,EC4_NoActivationMech,An Internet-Scale Data-Driven Approach for Exploring Cyber Threats Amid Global Conflicts
+S1123,0,retain previous exclusion,EC3_OutOfScope_Domain,An intrusion detection system based on convolution neural network
+S1124,0,retain previous exclusion,EC4_NoActivationMech,Analyzing the Generalization and Reliability of Steering Vectors
+S1125,0,retain previous exclusion,EC3_OutOfScope_Domain,Antenna Position Optimization of Sparse Arrays for Near-Field Multiuser Communications
+S1126,1,retain previous exclusion,EC4_NoActivationMech,Antivirus solution to IoT malware detection with authorial next-generation sandbox
+S1127,1,retain previous exclusion,EC4_NoActivationMech,Artificial Intelligence-Driven Penetration Testing for Wireless Networks: Enhancing Security Vulnerability Detection Using CNN Models
+S1128,1,retain previous exclusion,EC4_NoActivationMech,Assessment of Zero-Day Vulnerability using Machine Learning Approach
+S1129,0,retain previous exclusion,EC3_OutOfScope_Domain,Axiomatic Causal Interventions for Reverse Engineering Relevance Computation in Neural Retrieval Models
+S1130,0,retain previous exclusion,EC5_NoSecurityOrSafety,BatchTopK Sparse Autoencoders
+S1131,0,retain previous exclusion,EC3_OutOfScope_Domain,Bayesian Hierarchical Sparse Autoencoder for Massive MIMO CSI Feedback
+S1132,0,retain previous exclusion,EC4_NoActivationMech,Blockchain-based Reputation System for Smart Farm Anomaly Detection and Prevention
+S1133,1,retain previous exclusion,EC4_NoActivationMech,C2Miner: Tricking IoT Malware into Revealing Live Command & Control Servers
+S1134,0,retain previous exclusion,EC5_NoSecurityOrSafety,Challenges in Mechanistically Interpreting Model Representations
+S1135,0,retain previous exclusion,EC4_NoActivationMech,CommentClass: A Robust Ensemble Machine Learning Model for Comment Classification
+S1136,1,retain previous exclusion,EC4_NoActivationMech,Communities of Inquiry for Offenders: Learning Malware Development on Asynchronous Platforms
+S1137,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Compact Proofs of Model Performance via Mechanistic Interpretability
+S1138,0,retain previous exclusion,EC5_NoSecurityOrSafety,Compute Optimal Inference and Provable Amortisation Gap in Sparse Autoencoders
+S1139,0,retain previous exclusion,EC3_OutOfScope_Domain,Constant Modulus Waveform Estimation and Interference Suppression via Two-Stage Fractional Program-Based Beamforming
+S1140,0,retain previous exclusion,EC5_NoSecurityOrSafety,ConTrans: Weak-to-Strong Alignment Engineering via Concept Transplantation
+S1141,1,retain previous exclusion,EC4_NoActivationMech,CoSec: On-the-Fly Security Hardening of Code LLMs via Supervised Co-decoding
+S1142,0,retain previous exclusion,EC4_NoActivationMech,Current Status and Challenges and Future Trends of Deep Learning-Based Intrusion Detection Models
+S1143,0,retain previous exclusion,EC4_NoActivationMech,Darknet traffic-based intrusion detection system
+S1144,0,retain previous exclusion,EC4_NoActivationMech,Deep Reinforcement Learning for Adaptive Cyber Defense in Network Security
+S1145,0,retain previous exclusion,EC4_NoActivationMech,Deep sparse autoencoders-based community detection and resilience analysis of interdependent infrastructure networks
+S1146,1,retain previous exclusion,EC5_NoSecurityOrSafety,Detecting and Understanding Vulnerabilities in Language Models via Mechanistic Interpretability
+S1147,0,retain previous exclusion,EC3_OutOfScope_Domain,Direct Position Determination of Locally Scattered Sources Using Generalized Array Manifold Model
+S1148,0,retain previous exclusion,EC4_NoActivationMech,EFICACIA DE TRES DISEÑOS DE OVITRAMPAS PARA EL CONTROL VECTORIAL DE Aedes aegypti (DÍPTERA-CULICIDAE)
+S1149,1,retain previous exclusion,EC3_OutOfScope_Domain,Enhancing Cyber Security Via Malware Classification using Tuna Swarm-Based Feature Selection with Optimal Deep Learning
+S1150,0,retain previous exclusion,EC3_OutOfScope_Domain,Enhancing Cybersecurity: The Development of a Flexible Deep Learning Model for Enhanced Anomaly Detection
+S1151,0,retain previous exclusion,EC5_NoSecurityOrSafety,Enhancing Multiple Dimensions of Trustworthiness in LLMs via Sparse Activation Control
+S1152,0,retain previous exclusion,EC5_NoSecurityOrSafety,Evaluating Open-Source Sparse Autoencoders on Disentangling Factual Knowledge in GPT-2 Small
+S1153,0,retain previous exclusion,EC3_OutOfScope_Domain,Extending Activation Steering to Broad Skills and Multiple Behaviours
+S1154,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Extracting Unlearned Information from LLMs with Activation Steering
+S1155,1,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Future Events as Backdoor Triggers: Investigating Temporal Vulnerabilities in LLMs
+S1156,0,retain previous exclusion,EC3_OutOfScope_Domain,Gradient-based Jailbreak Images for Multimodal Fusion Models
+S1157,1,retain previous exclusion,EC5_NoSecurityOrSafety,Graph Transformer Network Incorporating Sparse Representation for Multivariate Time Series Anomaly Detection
+S1158,1,retain previous exclusion,EC3_OutOfScope_Domain,Hybrid Artificial Fish Swarm Optimization with Deep Learning-Driven Cloud Assisted Cyberattack Detection
+S1159,0,retain previous exclusion,EC5_NoSecurityOrSafety,Identifying and Manipulating Personality Traits in LLMs Through Activation Engineering
+S1160,0,retain previous exclusion,EC4_NoActivationMech,Implementing Automated Safety Circuit Breakers of Large Language Models for Prompt Integrity
+S1162,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,InferAligner: Inference-Time Alignment for Harmlessness through Cross-Model Guidance
+S1163,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Interpretability for Time Series Transformers using A Concept Bottleneck Framework
+S1164,0,retain previous exclusion,EC5_NoSecurityOrSafety,Investigating Bias Representations in Llama 2 Chat via Activation Steering
+S1165,0,retain previous exclusion,EC5_NoSecurityOrSafety,Learning biologically relevant features in a pathology foundation model using sparse autoencoders
+S1166,1,retain previous exclusion,EC4_NoActivationMech,LIFT: Discriminant Classification Approach of Malware Family on Time Consistent Open Set
+S1167,0,retain previous exclusion,EC3_OutOfScope_Domain,Localization of False Data Injection Attacks in Smart Grids: A Deep Learning Framework Based on SAE-CNN
+S1168,0,retain previous exclusion,EC5_NoSecurityOrSafety,LoFiT: Localized Fine-tuning on LLM Representations
+S1169,0,retain previous exclusion,EC4_NoActivationMech,Machine Learning Detection and Categorization of Threats
+S1170,0,retain previous exclusion,EC4_NoActivationMech,MDepthNet based phishing attack detection using integrated deep learning methodologies for cyber security enhancement
+S1171,0,retain previous exclusion,EC3_OutOfScope_Domain,Mechanistic Interpretability for AI Safety -- A Review
+S1172,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,Mechanistic interpretability of large language models with applications to the financial services industry
+S1173,1,retain previous exclusion,EC4_NoActivationMech,MFEMDroid: A Novel Malware Detection Framework Using Combined Multitype Features and Ensemble Modeling
+S1174,1,retain previous exclusion,EC3_OutOfScope_Domain,Modeling of Bayesian-Based Optimized Transfer Learning Model for Cyber-Attack Detection in Internet of Things Assisted Resource Constrained Systems
+S1175,0,retain previous exclusion,EC4_NoActivationMech,Modern Paradigm of Secured Management of the Development of Complex Hierarchical Systems
+S1176,0,retain previous exclusion,EC5_NoSecurityOrSafety,Non-Linear Inference Time Intervention: Improving LLM Truthfulness
+S1177,0,retain previous exclusion,EC4_NoActivationMech,Novel Contract-based Runtime Explainability Framework for End-to-End Ensemble Machine Learning Serving
+S1178,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,On Prompt-Driven Safeguarding for Large Language Models
+S1179,1,retain previous exclusion,EC2_SecondaryOrSurvey,On the Road to Proactive Vulnerability Analysis and Mitigation Leveraged by Software Defined Networks: A Systematic Review
+S1180,0,retain previous exclusion,EC3_OutOfScope_Domain,Optimal Adaptive Beamforming with Robust Sidelobe Level Control Against the Mismatches of the Steering Vectors
+S1181,0,retain previous exclusion,EC4_NoActivationMech,Optimization of Network Intrusion Detection Model Based on Big Data Analysis
+S1182,0,retain previous exclusion,EC4_NoActivationMech,Optimizing Autoencoder-Based Feature Selection for Attack Detection in IoT Networks via Machine Learning Approaches
+S1183,0,retain previous exclusion,EC7_IncidentalOrPeripheralMention,PaCE: Parsimonious Concept Engineering for Large Language Models
+S1184,0,retain previous exclusion,EC3_OutOfScope_Domain,Persymmetric Adaptive Detection Of Range-Spread Targets With Unknown Steering Vectors Based On Rao And Wald Tests
+S1185,0,retain previous exclusion,EC3_OutOfScope_Domain,Prediction of miRNAs and diseases association based on sparse autoencoder and MLP
+S1186,0,retain previous exclusion,EC4_NoActivationMech,Predictive Analytics and Cybersecurity
+S1188,1,retain previous exclusion,EC4_NoActivationMech,Quantum Guard: Pioneering Quantum-Based Malware Defense for IoT Devices
+S1192,0,retain previous exclusion,EC4_NoActivationMech,Revolutionizing Cyber Threat Detection With Large Language Models: A Privacy-Preserving BERT-Based Lightweight Model for IoT/IIoT Devices
+S1193,0,retain previous exclusion,EC3_OutOfScope_Domain,Robust Adaptive Beamforming With Nonconvex Union of Multiple Steering Vector Uncertainty Sets
+S1194,1,retain previous exclusion,EC4_NoActivationMech,Securing Your Web Applications: The Power of Bugbite Vulnerability Scanner
+S1195,1,retain previous exclusion,EC4_NoActivationMech,Semantics or spelling? Probing contextual word embeddings with orthographic noise
+S1196,1,retain previous exclusion,EC4_NoActivationMech,SGD3QN: Joint Stochastic Games and Dueling Double Deep Q-Networks for Defending Malware Propagation in Edge Intelligence-Enabled Internet of Things
+S1198,0,retain previous exclusion,EC3_OutOfScope_Domain,Sparse Autoencoder-Driven Key Generation for Enhanced IoT Security
+S1199,0,retain previous exclusion,EC3_OutOfScope_Domain,Sparse Autoencoders Enable Scalable and Reliable Circuit Identification in Language Models
+S1200,0,retain previous exclusion,EC5_NoSecurityOrSafety,Sparsity-Guided Holistic Explanation for LLMs with Interpretable Inference-Time Intervention
+S1201,0,retain previous exclusion,EC3_OutOfScope_Domain,Statistical Beamformer Exploiting Non-Stationarity and Sparsity With Spatially Constrained ICA for Robust Speech Recognition
+S1202,0,retain previous exclusion,EC5_NoSecurityOrSafety,Steering Large Language Models using Conceptors: Improving Addition-Based Activation Engineering
+S1204,0,retain previous exclusion,EC5_NoSecurityOrSafety,Style Vectors for Steering Generative Large Language Model
+S1205,0,retain previous exclusion,EC5_NoSecurityOrSafety,Style Vectors for Steering Generative Large Language Models
+S1206,0,retain previous exclusion,EC5_NoSecurityOrSafety,TAIA: Large Language Models are Out-of-Distribution Data Learners
+S1208,0,retain previous exclusion,EC4_NoActivationMech,Traceability Measurement Analysis of Sustained Internet-Wide Scanners via Darknet
+S1209,0,retain previous exclusion,EC5_NoSecurityOrSafety,Tradeoffs Between Alignment and Helpfulness in Language Models with Steering Methods
+S1210,1,retain previous exclusion,EC4_NoActivationMech,Trojan Activation Attack: Red-Teaming Large Language Models using Steering Vectors for Safety-Alignment
+S1211,0,retain previous exclusion,EC5_NoSecurityOrSafety,TruthX: Alleviating Hallucinations by Editing Large Language Models in Truthful Space
+S1212,0,retain previous exclusion,EC5_NoSecurityOrSafety,Understanding Multimodal LLMs: the Mechanistic Interpretability of Llava in Visual Question Answering
+S1213,1,retain previous exclusion,EC3_OutOfScope_Domain,Unmasking the Veiled: A Comprehensive Analysis of Android Evasive Malware
+S1214,0,retain previous exclusion,EC3_OutOfScope_Domain,Using Degeneracy in the Loss Landscape for Mechanistic Interpretability
+S1215,1,retain previous exclusion,EC4_NoActivationMech,Using Optimized Artificial Intelligence Techniques to Prevent Cyber Security with the Internet of Things
+S1216,1,retain previous exclusion,EC4_NoActivationMech,Vulnerability detection using BERT based LLM model with transparency obligation practice towards trustworthy AI
+S1217,0,retain previous exclusion,EC4_NoActivationMech,A Duo Autoencoder-SVM based Approach for Secure Performance Monitoring of Industrial Conveyor Belt System
+S1218,1,retain previous exclusion,EC4_NoActivationMech,A natural language processing approach to Malware classification
+S1219,0,retain previous exclusion,EC3_OutOfScope_Domain,A Priori Knowledge Based Ground Moving Target Indication Technique Applied to Distributed Spaceborne SAR System
+S1220,0,retain previous exclusion,EC3_OutOfScope_Domain,A robust beamforming for MIMO radar against virtual array steering vector mismatch
+S1221,0,retain previous exclusion,EC3_OutOfScope_Domain,A Toy Model of Universality: Reverse Engineering How Networks Learn Group Operations
+S1222,0,retain previous exclusion,EC3_OutOfScope_Domain,Abnormal Dynamic Recognition of Space Targets From ISAR Image Sequences With SSAE-LSTM Network
+S1223,0,retain previous exclusion,EC4_NoActivationMech,About sterile females contamination and residual fertility in a mosquito control program using the Sterile Insect Technique. Impact on Dengue control
+S1224,0,retain previous exclusion,EC4_NoActivationMech,Adversarial Attacks on Code Models with Discriminative Graph Patterns
+S1225,0,retain previous exclusion,EC4_NoActivationMech,AI Safety Subproblems for Software Engineering Researchers
+S1226,0,retain previous exclusion,EC3_OutOfScope_Domain,An Algorithm Enhancing Line Spectrum in Frequency Domain Based on Stacked Sparse Autoencoder
+S1227,0,retain previous exclusion,EC4_NoActivationMech,An Autonomous Deployment Mechanism for AI Security Services
+S1228,0,retain previous exclusion,EC3_OutOfScope_Domain,An Improved Deep Sparse Autoencoder Driven Network Intrusion Detection System (IDSAE-NIDS)
+S1229,0,retain previous exclusion,EC3_OutOfScope_Domain,An improved slope-based adaptive control vector parameterization method for dynamic programming
+S1230,1,retain previous exclusion,EC4_NoActivationMech,An Improvised Machine Learning Model KNN for Malware Detection and Classification
+S1231,0,retain previous exclusion,EC3_OutOfScope_Domain,Analytical Quasi-Optimal Algorithm for the Programmed Control of the Angular Motion of a Spacecraft
+S1232,1,retain previous exclusion,EC3_OutOfScope_Domain,Anomaly based malware threat detection on Linux Systems
+S1233,0,retain previous exclusion,EC4_NoActivationMech,Attention Lens: A Tool for Mechanistically Interpreting the Attention Head Information Retrieval Mechanism
+S1234,0,retain previous exclusion,EC3_OutOfScope_Domain,Bayesian Optimization with Stacked Sparse Autoencoder based Cryptocurrency Price Prediction Model
+S1235,0,retain previous exclusion,EC4_NoActivationMech,Containerized cloud-based honeypot deception for tracking attackers
+S1236,0,retain previous exclusion,EC3_OutOfScope_Domain,Control of a Hybrid Electric Vehicle using Control Vector Parameterization and Reinforcement Learning
+S1237,1,retain previous exclusion,EC2_SecondaryOrSurvey,Cyber Security Threats and Countermeasures using Machine and Deep Learning Approaches: A Survey
+S1238,0,retain previous exclusion,EC4_NoActivationMech,DCNFIS: Deep Convolutional Neuro-Fuzzy Inference System
+S1239,0,retain previous exclusion,EC4_NoActivationMech,Decoy Processes With Optimal Performance Fingerprints
+S1240,1,retain previous exclusion,EC4_NoActivationMech,Deep Forest and Pruned Syntax Tree-Based Classification Method for Java Code Vulnerability
+S1241,1,retain previous exclusion,EC3_OutOfScope_Domain,Deep Learning and Metaheuristics based Cyber Threat Detection in Internet of Things Enabled Smart City Environment
+S1242,1,retain previous exclusion,EC4_NoActivationMech,DEEP LEARNING APPROACHES FOR IDENTIFYING CYBER ATTACKS IN DATA SCIENCE
+S1243,0,retain previous exclusion,EC4_NoActivationMech,Deep Learning Techniques for Web-Based Attack Detection in Industry 5.0: A Novel Approach
+S1244,0,retain previous exclusion,EC4_NoActivationMech,Detecting Network Transmission Anomalies using Autoencoders-SVM Neural Network on Multi-class NSL-KDD Dataset
+S1245,0,retain previous exclusion,EC3_OutOfScope_Domain,"Effectiveness and safety of new umbilical paramedian semilunaris approach for transverse abdominis plane block: a prospective, single-arm, observational, evaluation study"
+S1246,0,retain previous exclusion,EC2_SecondaryOrSurvey,Effectiveness of the Aedes aegypti Mosquito Vector Control Program in Southeast Asia – A Systematic Review
+S1247,0,retain previous exclusion,EC4_NoActivationMech,Efficient intrusion detection toward IoT networks using cloud–edge collaboration
+S1248,1,retain previous exclusion,EC4_NoActivationMech,End to End Botnet Security in WSN
+S1249,0,retain previous exclusion,EC4_NoActivationMech,Evading Provenance-Based ML Detectors with Adversarial System Actions
+S1250,0,retain previous exclusion,EC3_OutOfScope_Domain,Exploiting Remote Sensing Imagery for Vehicle Detection and Classification Using an Artificial Intelligence Technique
+S1251,0,retain previous exclusion,EC2_SecondaryOrSurvey,Graph Mining for Cybersecurity: A Survey
+S1252,0,retain previous exclusion,EC4_NoActivationMech,Hardening Honeypots for Industrial Control Systems
+S1253,0,retain previous exclusion,EC4_NoActivationMech,HCCS 2023 TOC
+S1254,1,retain previous exclusion,EC4_NoActivationMech,Incorporating Signal Awareness in Source Code Modeling: An Application to Vulnerability Detection
+S1256,0,retain previous exclusion,EC5_NoSecurityOrSafety,Interpretability in the Wild: a Circuit for Indirect Object Identification in GPT-2 small
+S1257,0,retain previous exclusion,EC4_NoActivationMech,IoT empowered smart cybersecurity framework for intrusion detection in internet of drones
+S1258,1,retain previous exclusion,EC3_OutOfScope_Domain,Isolated attosecond pulse generation from the interaction of intense laser pulse with solid density plasma
+S1259,0,retain previous exclusion,EC3_OutOfScope_Domain,Joint Sparse Autoencoder Based Massive MIMO CSI Feedback
+S1260,1,retain previous exclusion,EC3_OutOfScope_Domain,Learning Silhouettes with Group Sparse Autoencoders
+S1261,0,retain previous exclusion,EC3_OutOfScope_Domain,Mainbeam Deceptive Jammer Suppression With Joint Element-Pulse Phase Coding
+S1262,0,retain previous exclusion,EC3_OutOfScope_Domain,Optimized machine learning enabled intrusion detection 2 system for internet of medical things
+S1263,1,retain previous exclusion,EC2_SecondaryOrSurvey,Programming Language Vulnerability Detection and Interpretability with Language Models
+S1264,0,retain previous exclusion,EC3_OutOfScope_Domain,Progress measures for grokking via mechanistic interpretability
+S1266,1,retain previous exclusion,EC3_OutOfScope_Domain,Robust Contrastive Language-Image Pretraining against Data Poisoning and Backdoor Attacks
+S1267,0,retain previous exclusion,EC3_OutOfScope_Domain,Secure Transmission Fairness in IRS-assisted Cell-free Network
+S1268,0,retain previous exclusion,EC3_OutOfScope_Domain,Self-adaptive Teaching-learning-based Optimizer with Improved RBF and Sparse Autoencoder for Complex Optimization Problems
+S1269,0,retain previous exclusion,EC3_OutOfScope_Domain,Self-adaptive teaching-learning-based optimizer with improved RBF and sparse autoencoder for high-dimensional problems
+S1270,1,retain previous exclusion,EC4_NoActivationMech,Self-Supervised Latent Representations of Network Flows and Application to Darknet Traffic Classification
+S1271,0,retain previous exclusion,EC3_OutOfScope_Domain,Single-Cut Far-Field Pattern Determination of Polarized Linear Antenna Array via Quasi-Far-Field Mathematical Absorber Reflection Suppression
+S1272,1,retain previous exclusion,EC4_NoActivationMech,Social Vulnerability to Pesticide Exposure in Children from an Agricultural Community in Mexico
+S1273,0,retain previous exclusion,EC3_OutOfScope_Domain,SSAE‐KPLS: A quality‐related process monitoring via integrating stacked sparse autoencoder with kernel partial least squares
+S1275,0,retain previous exclusion,EC4_NoActivationMech,Sum Codes with a Series of Weight Permutations between Data Vectors for Technical Diagnostic Systems
+S1276,0,retain previous exclusion,EC5_NoSecurityOrSafety,Towards Automated Circuit Discovery for Mechanistic Interpretability
+S1277,0,retain previous exclusion,EC5_NoSecurityOrSafety,Towards Vision-Language Mechanistic Interpretability: A Causal Tracing Tool for BLIP
+S1278,1,retain previous exclusion,EC4_NoActivationMech,VDoTR: Vulnerability detection based on tensor representation of comprehensive code graphs
+S1279,1,retain previous exclusion,EC4_NoActivationMech,VIGILANT: Vulnerability Detection Tool Against Fault-Injection Attacks for Locking Techniques
+S1280,0,retain previous exclusion,EC3_OutOfScope_Domain,Web-S4AE: a semi-supervised stacked sparse autoencoder model for web robot detection
+S1281,1,retain previous exclusion,EC3_OutOfScope_Domain,A blockchain-orchestrated deep learning approach for secure data transmission in IoT-enabled healthcare system
+S1282,1,retain previous exclusion,EC4_NoActivationMech,A Comparative Analysis of Tree-Based Algorithms in Malware Detection
+S1283,0,retain previous exclusion,EC3_OutOfScope_Domain,A deep learning based malicious module identification using stacked sparse autoencoder network for VLSI circuit reliability
+S1284,0,retain previous exclusion,EC3_OutOfScope_Domain,A Hybrid Detection System for DDoS Attacks Based on Deep Sparse Autoencoder and Light Gradient Boost Machine
+S1285,1,retain previous exclusion,EC4_NoActivationMech,A Near Real-Time Scheme for Collecting and Analyzing IoT Malware Artifacts at Scale
+S1286,1,retain previous exclusion,EC4_NoActivationMech,A reflective XSS vulnerability detection method based on fuzzing test
+S1287,1,retain previous exclusion,EC2_SecondaryOrSurvey,A Survey Of Packet Analysis For Network Forensics
+S1288,1,retain previous exclusion,EC4_NoActivationMech,APMWMM: Approach to Probe Malware on Windows Machine using Machine Learning
+S1289,0,retain previous exclusion,EC3_OutOfScope_Domain,Blind beamforming-based strong interference suppression in underwater acoustic direct-sequence code-division multiple-access systems
+S1290,1,retain previous exclusion,EC3_OutOfScope_Domain,Blockchain and Deep Learning Empowered Secure Data Sharing Framework for Softwarized UAVs
+S1291,0,retain previous exclusion,EC3_OutOfScope_Domain,Broad Graph Convolutional Neural Network and Its Application in Hyperspectral Image Classification
+S1292,0,retain previous exclusion,EC4_NoActivationMech,Challenges of Controlling Vector and Vector-borne Diseases at the Flood Disaster of Khuzestan Province in 2019 According to the Experts of Health Center
+S1293,0,retain previous exclusion,EC4_NoActivationMech,Cyber Threat Detection Using Machine Learning Algorithms on Heterogeneous MiniVHS-22 Dataset
+S1294,1,retain previous exclusion,EC3_OutOfScope_Domain,Deep fake detection using a sparse auto encoder with a graph capsule dual graph CNN
+S1295,0,retain previous exclusion,EC3_OutOfScope_Domain,Development of hardware and software support of computer-integrated technology of complex of secondary condensation of ammonia production
+S1296,0,retain previous exclusion,EC3_OutOfScope_Domain,Discriminative Sparse Autoencoder for Gearbox Fault Diagnosis Toward Complex Vibration Signals
+S1297,0,retain previous exclusion,EC3_OutOfScope_Domain,DS2AN: Deep stacked sparse autoencoder for secure and fast authentication in HetNets
+S1298,1,retain previous exclusion,EC4_NoActivationMech,Egg Density in Ovitrap and Effect of Temephos (ABATE) on Vulnerability of Aedes aegypti Mosquito Larvae in Rajabasa Raya Village Bandar Lampung City
+S1299,0,retain previous exclusion,EC4_NoActivationMech,Ensembling Sparse Autoencoders for Network Covert Channel Detection in IoT Ecosystems
+S1300,0,retain previous exclusion,EC3_OutOfScope_Domain,Experimental Results on Direct Position Determination by Exploiting the Multipath Environment
+S1301,0,retain previous exclusion,EC3_OutOfScope_Domain,Exploiting Markov Random Field Sparsity for Wideband Channel Estimation in Massive MIMO Systems
+S1302,0,retain previous exclusion,EC4_NoActivationMech,Features of Error Detection by Berger Codes in Built-in Control Schemes Embodied by Boolean Complement Method
+S1303,0,retain previous exclusion,EC3_OutOfScope_Domain,Grid-Based IRS Phase Mapping Method for Space-Time Line Coded Systems
+S1304,0,retain previous exclusion,EC3_OutOfScope_Domain,Handling partially labeled network data: A semi-supervised approach using stacked sparse autoencoder
+S1305,0,retain previous exclusion,EC4_NoActivationMech,HARDENING WINDOWS-BASED HONEYPOTS TO PROTECT COLLECTED DATA
+S1306,0,retain previous exclusion,EC3_OutOfScope_Domain,IMPLEMENTASI METODE CIPP PADA EVALUASI PROGRAM PENGENDALIAN VEKTOR DI RUMAH SAKIT UNTUK MENURUNKAN RISIKO PENULARAN PENYAKIT: Studi di Rumah sakit Royal Surabaya Tahun 2020
+S1307,0,retain previous exclusion,EC4_NoActivationMech,Instrumentation Blueprints: Towards Combining Several Android Instrumentation Tools
+S1308,1,retain previous exclusion,EC4_NoActivationMech,Intelligent IDS: Venus Fly-Trap Optimization with Honeypot Approach for Intrusion Detection and Prevention
+S1309,1,retain previous exclusion,EC4_NoActivationMech,Intrusion Detection Method Based on SMOTE Transformation for Smart Grid Cybersecurity
+S1310,0,retain previous exclusion,EC3_OutOfScope_Domain,Intrusion Detection Method Based on Stacked Sparse Autoencoder and Sliced GRU for Connected Healthcare Systems
+S1311,1,retain previous exclusion,EC4_NoActivationMech,IoTCID: A Dynamic Detection Technology for Command Injection Vulnerabilities in IoT Devices
+S1312,0,retain previous exclusion,EC3_OutOfScope_Domain,Learning Sparse Latent Graph Representations for Anomaly Detection in Multivariate Time Series
+S1313,1,retain previous exclusion,EC4_NoActivationMech,MalNet: a binary-centric network-level profiling of IoT malware
+S1314,1,retain previous exclusion,EC4_NoActivationMech,MALWARE CLASSIFICATION OF DECOMPILED WINDOWS EXECUTABLES USING TRANSFER LEARNING TECHNIQUES
+S1315,0,retain previous exclusion,EC3_OutOfScope_Domain,Mobile Mental Health Apps: Alternative Intervention or Intrusion?
+S1316,1,retain previous exclusion,EC4_NoActivationMech,On Efficient and Secure Code-based Masking: A Pragmatic Evaluation
+S1317,0,retain previous exclusion,EC3_OutOfScope_Domain,Optimal Deep Stacked Sparse Autoencoder Based Osteosarcoma Detection and Classification Model
+S1318,0,retain previous exclusion,EC4_NoActivationMech,Optimal trajectory-tracking control for underactuated AUV with unknown disturbances via single critic network based adaptive dynamic programming
+S1319,0,retain previous exclusion,EC3_OutOfScope_Domain,Pareto Solution of Autocatalytic Esterification in Semi-batch Reactor Using Control Vector Parameterization (CVP) and ε-Constraint
+S1320,0,retain previous exclusion,EC4_NoActivationMech,RASCv2: Enabling Remote Access to Side-Channels for Mission Critical and IoT Systems
+S1321,1,retain previous exclusion,EC4_NoActivationMech,Review of Botnet Attack Detection in SDN-Enabled IoT Using Machine Learning
+S1322,0,retain previous exclusion,EC3_OutOfScope_Domain,Robust Adaptive Beamforming Maximizing the Worst-Case SINR Over Distributional Uncertainty Sets for Random INC Matrix And Signal Steering Vector
+S1323,0,retain previous exclusion,EC3_OutOfScope_Domain,Robust Detection in Homogeneous Environments
+S1324,0,retain previous exclusion,EC3_OutOfScope_Domain,Robust Detection in Partially Homogeneous Environments
+S1325,0,retain previous exclusion,EC3_OutOfScope_Domain,Secure Embedded Information Radar and Communication Co-design: Ultrawideband FDA Beamspace Approach
+S1326,1,retain previous exclusion,EC4_NoActivationMech,SelfAPR: Self-supervised Program Repair with Test Execution Diagnostics
+S1327,1,retain previous exclusion,EC4_NoActivationMech,Smart contract vulnerability detection based on variant LSTM
+S1328,0,retain previous exclusion,EC4_NoActivationMech,Source Direction Finding and Direct Localization Exploiting UAV Array With Unknown Gain-Phase Errors
+S1329,0,retain previous exclusion,EC3_OutOfScope_Domain,Steering vector correction in MVDR beamformer for speech enhancement
+S1330,0,retain previous exclusion,EC3_OutOfScope_Domain,Target detection with persymmetric subspace models for steering vector mismatches in MIMO radars
+S1331,0,retain previous exclusion,EC4_NoActivationMech,TickTock: Detecting Microphone Status in Laptops Leveraging Electromagnetic Leakage of Clock Signals
+S1332,0,retain previous exclusion,EC4_NoActivationMech,ULTRA: Ultimate Rootkit Detection over the Air
+S1333,0,retain previous exclusion,EC3_OutOfScope_Domain,Ultrasonographic and radiographic findings of the kidneys in six dogs and one cat with ethylene glycol intoxication
+S1334,0,retain previous exclusion,EC3_OutOfScope_Domain,Uncorrelated Sparse Autoencoder With Long Short-Term Memory for State-of-Charge Estimations in Lithium-Ion Battery Cells
+S1335,0,retain previous exclusion,EC4_NoActivationMech,VHS-22 – A Very Heterogeneous Set of Network Traffic Data for Threat Detection
+S1336,0,retain previous exclusion,EC4_NoActivationMech,A Hybrid Approach for Network Intrusion Detection
+S1337,0,retain previous exclusion,EC4_NoActivationMech,A mechanistically interpretable model of the retinal neural code for natural scenes with multiscale adaptive dynamics
+S1338,0,retain previous exclusion,EC3_OutOfScope_Domain,Application of the second-order optimization methods to the stochastic programming problems with probability function
+S1339,0,retain previous exclusion,EC3_OutOfScope_Domain,"ASD-SAENet: A Sparse Autoencoder, and Deep-Neural Network Model for Detecting Autism Spectrum Disorder (ASD) Using fMRI Data"
+S1340,0,retain previous exclusion,EC4_NoActivationMech,"Automatic detection of phishing pages with event-based request processing, deep-hybrid feature extraction and light gradient boosted machine model"
+S1341,0,retain previous exclusion,EC3_OutOfScope_Domain,Composite Code Sparse Autoencoders for First Stage Retrieval
+S1342,0,retain previous exclusion,EC3_OutOfScope_Domain,Deep Learning Based Stacked Sparse Autoencoder for PAPR Reduction in OFDM Systems
+S1343,0,retain previous exclusion,EC3_OutOfScope_Domain,Deep propensity network using a sparse autoencoder for estimation of treatment effects
+S1344,0,retain previous exclusion,EC4_NoActivationMech,Domain adaptation for Windows advanced persistent threat detection
+S1345,0,retain previous exclusion,EC3_OutOfScope_Domain,Doppler Ambiguity Resolution Algorithm for Forward-looking Airborne Weather Radar Based on Azimuth Digital Beamforming
+S1346,0,retain previous exclusion,EC4_NoActivationMech,Effectiveness of Paired Next Generation Firewalls in Securing Industrial Automation and Control Systems
+S1347,0,retain previous exclusion,EC4_NoActivationMech,Implementasi Metode K-Medoids Untuk Masalah Intrusion Detection System Menggunakan Bahasa Pemrograman Matlab
+S1348,0,retain previous exclusion,EC3_OutOfScope_Domain,"Long Non-Coding RNA, Small Nucleolar RNA Host Gene 5, Inhibits the Oxidized Low-Density Lipoprotein Induced Vascular Endothelial Cell Injury by Targeting miR-26a-5p"
+S1349,0,retain previous exclusion,EC4_NoActivationMech,"Media, Sovereignty, and Cybersecurity"
+S1350,1,retain previous exclusion,EC4_NoActivationMech,Morpheus II: A RISC-V Security Extension for Protecting Vulnerable Software and Hardware
+S1351,0,retain previous exclusion,EC3_OutOfScope_Domain,Nested Tail-Biting Convolutional Codes Construction for Short Packet Communications
+S1352,0,retain previous exclusion,EC3_OutOfScope_Domain,Network intrusion detection using sparse autoencoder with swish-PReLU activation Model
+S1353,0,retain previous exclusion,EC3_OutOfScope_Domain,Null Broadening Robust Beamforming Based on Decomposition and Iterative Second-order Cone Programming
+S1354,0,retain previous exclusion,EC3_OutOfScope_Domain,On the convergence of group-sparse autoencoders
+S1355,0,retain previous exclusion,EC3_OutOfScope_Domain,Passive Radar STAP Detection and DoA Estimation Under Antenna Calibration Errors
+S1356,0,retain previous exclusion,EC3_OutOfScope_Domain,Predicting miRNA-Disease Associations through Deep Sparse Autoencoder
+S1357,1,retain previous exclusion,EC4_NoActivationMech,Probing AndroVul dataset for studies on Android malware classification
+S1358,1,retain previous exclusion,EC4_NoActivationMech,Probing model signal-awareness via prediction-preserving input minimization
+S1359,1,retain previous exclusion,EC4_NoActivationMech,Q-learning and LSTM based deep active learning strategy for malware defense in industrial IoT applications
+S1360,0,retain previous exclusion,EC3_OutOfScope_Domain,Rebuttal to “Comments on ‘Fixed Region Beamforming Using Frequency Diverse Subarray for Secure MmWave Wireless Communications”’
+S1361,0,retain previous exclusion,EC3_OutOfScope_Domain,Robust beamforming for non-circular signals in uniform linear arrays with unknown mutual coupling
+S1362,0,retain previous exclusion,EC3_OutOfScope_Domain,Robust Capon Beamforming via Refining Steering Vector Based on Fractional Semidefinite Relaxation
+S1363,0,retain previous exclusion,EC4_NoActivationMech,Robust Review on Privacy and Security Issues in Present Day Attacks of Data Mining
+S1364,0,retain previous exclusion,EC2_SecondaryOrSurvey,"Shadow Warfare: Cyberwar Policy in the United States, Russia and China"
+S1365,0,retain previous exclusion,EC4_NoActivationMech,Software-Defined Vector Processing on Manycore Fabrics
+S1366,0,retain previous exclusion,EC4_NoActivationMech,SP2F: A secured privacy-preserving framework for smart agricultural Unmanned Aerial Vehicles
+S1367,0,retain previous exclusion,EC3_OutOfScope_Domain,Sparse Autoencoder for Sparse Code Multiple Access
+S1368,0,retain previous exclusion,EC3_OutOfScope_Domain,Speech Enhancement using K-Sparse Autoencoder Techniques
+S1369,1,retain previous exclusion,EC3_OutOfScope_Domain,SSAE - DeepCNN Model for Network Intrusion Detection
+S1370,0,retain previous exclusion,EC3_OutOfScope_Domain,Stacked Sparse Autoencoder for Audio Object Coding
+S1371,0,retain previous exclusion,EC3_OutOfScope_Domain,SYNTHESIS OF FULLY SELF-CHECKED SCHEMES BUILT-IN CONTROL BASED ON POLYNOMIAL CODES FOR COMBINATION LOGIC DEVICES
+S1372,0,retain previous exclusion,EC4_NoActivationMech,"THE CHARACTERISTICS OF ERROR DETECTION BY CODES WITH THE SUMMATION OF SINGLE INFORMATION BITS IN THE RING OF RESIDUES, ACCORDING TO A GIVEN MODULUS ARE ANALYZED, WHICH ARE MANIFESTED IN THE SYNTHESIS OF BUILT-IN CONTROL CIRCUITS USING THE BOOLEAN COMPLEMENT METHOD"
+S1373,1,retain previous exclusion,EC4_NoActivationMech,Towards a systematic description of the field using bibliometric analysis: malware evolution
+S1374,0,retain previous exclusion,EC3_OutOfScope_Domain,Towards robust and understandable fault detection and diagnosis using denoising sparse autoencoder and smooth integrated gradients
+S1375,0,retain previous exclusion,EC3_OutOfScope_Domain,Underdetermined DOA estimation exploiting the higher‐order cumulants of harmonic steering vector with time‐modulated arrays
+S1376,1,retain previous exclusion,EC4_NoActivationMech,User Behavior Analysis with RNN and Graph Neural Networks
+S1377,0,retain previous exclusion,EC4_NoActivationMech,A Laboratory for Hands-on Cyber Threat Hunting Education
+S1378,0,retain previous exclusion,EC4_NoActivationMech,A Static Approach for Access Control with an Application-Derived Intrusion System
+S1379,0,retain previous exclusion,EC4_NoActivationMech,An Efficient Automatic Intrusion Detection in Cloud Using Optimized Fuzzy Inference System
+S1380,0,retain previous exclusion,EC4_NoActivationMech,Anatomy of a Software Supply Chain Attack.
+S1381,0,retain previous exclusion,EC4_NoActivationMech,Critical Review on Privacy and Security Issues in Data Mining
+S1382,1,retain previous exclusion,EC3_OutOfScope_Domain,DecIED: Scalable k-Anonymous Deception for IEC61850-Compliant Smart Grid Systems
+S1383,1,retain previous exclusion,EC4_NoActivationMech,Deep Learning in Malware Identification and Classification
+S1384,0,retain previous exclusion,EC3_OutOfScope_Domain,Fast Determination of Single-Cut Far-Field Pattern of Base Station Antenna at a Quasi-Far-Field Distance
+S1385,1,retain previous exclusion,EC4_NoActivationMech,Malware Guard Extension: abusing Intel SGX to conceal cache attacks
+S1386,1,retain previous exclusion,EC4_NoActivationMech,Scarecrow: Deactivating Evasive Malware via Its Own Evasive Logic
+S1387,1,retain previous exclusion,EC4_NoActivationMech,SEDMDroid: An Enhanced Stacking Ensemble Framework for Android Malware Detection
+S1388,1,retain previous exclusion,EC4_NoActivationMech,The First Step Towards Modeling Unbreakable Malware
+SB002,1,retain previous exclusion,EC4_NoActivationMech,Securing Code Understanding: Detecting Natural Backdoor Vulnerability in Code Language Models

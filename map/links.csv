@@ -1,0 +1,247 @@
+q,id,title,url,link,disposition
+1,1.1,Main Page,https://cms.cispa.saarland/bms_ws2526/,,no qualifying primary study established from listing
+1,1.2,Security-by-Design for LLM-Based Code Generation: Leveraging Internal Representations for Concept-Driven Steering Mechanisms,https://www.alphaxiv.org/abs/2603.11212,INC005,work link
+1,1.3,Surgical Repair of Insecure Code Generation in LLMs,https://www.alphaxiv.org/abs/2604.16697,S0716,work link
+1,1.4,Repairing LLM Executions for Secure Automatic Programming,https://perso.crans.org/genest/HIGR26.pdf#page=10,INC002,work link
+1,1.5,SPARK: Security Knowledge Priming and Representation-Guided Knowledge Activation for LLM-based Secure Code Generation,https://www.researchgate.net/publication/407116663_SPARK_Security_Knowledge_Priming_and_Representation-Guided_Knowledge_Activation_for_LLM-based_Secure_Code_Generation,SPARK,work link
+1,1.6,Secure Concept Steering for CodeLLMs,https://www.emergentmind.com/topics/secure-concept-steering-for-codellms-scs-code,INC005,auxiliary only
+1,1.7,A Mixture of Linear Corrections Generates Secure Code,https://www.researchgate.net/publication/393685040_A_Mixture_of_Linear_Corrections_Generates_Secure_Code,INC014,work link
+1,1.8,Interpreting and Steering for Safe and Correct Code Generation,https://www.alphaxiv.org/abs/2608.30025,S0384,work link
+1,1.9,Ziyu Yao @ZiyuYao - Twitter Profile | Instalker,https://www.instalker.org/ZiyuYao,,no qualifying primary study established from listing
+1,1.10,A Mixture of Linear Corrections Generates Secure Code |...,https://arxivlens.com/paperview/details/a-mixture-of-linear-corrections-generates-secure-code-4532-1b1cf650,INC014,work link
+2,2.1,Activation Steering for Smart Contract Vulnerability Detection: A Calibration Mechanism Bounded by Pre-Training Knowledge,https://staging1.eurekamag.com/research/111/113/111113688.php,INC009,work link
+2,2.2,# Prior Work in activation steering and LLM-based vulnerability detection,https://themukherjee.com/assets/pdf/paper12-isi-2026-v3.pdf#page=9,INC009,work link
+2,2.3,Steering Large Language Models for Vulnerability Detection,https://www.researchgate.net/publication/390537909_Steering_Large_Language_Models_for_Vulnerability_Detection,INC013,work link
+2,2.4,A Mixture of Linear Corrections Generates Secure Code,https://www.alphaxiv.org/abs/2507.09508v1,INC014,work link
+2,2.5,A Mixture of Linear Corrections Generates Secure Code |...,https://arxivlens.com/paperview/details/a-mixture-of-linear-corrections-generates-secure-code-4532-1b1cf650,INC014,work link
+2,2.6,# Activation Steering for Smart Contract Vulnerability Detection: A Calibration Mechanism Bounded by Pre-Training Knowledge,https://themukherjee.com/assets/pdf/paper12-isi-2026-v3.pdf#page=1,INC009,work link
+2,2.7,Daily Papers - Hugging Face,https://huggingface.co/papers?q=risky+code+execution,,no qualifying primary study established from listing
+2,2.8,Daily Papers - Hugging Face,https://huggingface.co/papers?q=vulnerability+modeling,,no qualifying primary study established from listing
+2,2.9,Daily Papers - Hugging Face,https://huggingface.co/papers?q=backdoor+model+detection,,no qualifying primary study established from listing
+2,2.10,Daily Papers - Hugging Face,https://huggingface.co/papers?q=security+awareness,,no qualifying primary study established from listing
+3,3.1,A Mixture of Linear Corrections Generates Secure Code,https://arxiv.org/abs/2507.09508,INC014,work link
+3,3.2,A Mixture of Linear Corrections Generates Secure Code,https://openreview.net/pdf?id=gbHET70JiF#page=1,INC014,work link
+3,3.3,A Mixture of Linear Corrections Generates Secure Code — Lacuna,https://lacuna.tiptreesystems.com/work/a-mixture-of-linear-corrections-generates-secure-code,INC014,work link
+3,3.4,An Interpretability Study of LLMs for Code Security - CLTC,https://cltc.berkeley.edu/publication/an-interpretability-study-of-llms-for-code-security/,,no qualifying primary study established from listing
+3,3.5,A Mixture of Linear Corrections Generates Secure Code,https://www.alphaxiv.org/abs/2507.09508,INC014,work link
+3,3.6,A MIXTURE OF LINEAR CORRECTIONS GENERATES,https://openreview.net/pdf/9a5c063ab38d93f9286627229cd0832cee9aa4be.pdf#page=2,INC014,work link
+3,3.7,A Mixture of Linear Corrections Generates Secure Code |...,https://arxivlens.com/paperview/details/a-mixture-of-linear-corrections-generates-secure-code-4532-1b1cf650,INC014,work link
+3,3.8,Search | arXiv e-print repository,https://vpn.luca-server.com/px/aHR0cHM6Ly9hcnhpdi5vcmcvc2VhcmNoLz9zZWFyY2h0eXBlPWF1dGhvciZxdWVyeT1QYXNhcmVhbnUlMkMrQw,,no qualifying primary study established from listing
+3,3.9,Daily Papers - Hugging Face,https://huggingface.co/papers?q=model+repair+techniques,,no qualifying primary study established from listing
+3,3.10,A Mixture of Linear Corrections Generates Secure Code,https://scifaro.com/en/abs/a-mixture-of-linear-corrections-generates-secure-code-2507.09508,INC014,work link
+4,4.1,Daily Papers - Hugging Face,https://huggingface.co/papers?q=patch+validation,,no qualifying primary study established from listing
+4,4.2,Daily Papers - Hugging Face,https://huggingface.co/papers?q=Vulnerability+Repair,,no qualifying primary study established from listing
+4,4.3,multiagentsecurity.ai,https://multiagentsecurity.ai/areas/orchestration-risk?limit=432,,no qualifying primary study established from listing
+4,4.4,Daily Papers - Hugging Face,https://huggingface.co/papers?q=patching+strategy,,no qualifying primary study established from listing
+4,4.5,Daily Papers - Hugging Face,https://huggingface.co/papers?q=patch-based+variants,,no qualifying primary study established from listing
+4,4.6,Daily Papers - Hugging Face,https://huggingface.co/papers?q=patch+replacement+mechanism,,no qualifying primary study established from listing
+4,4.7,Related papers: Path-wise Vulnerability Mitigation,https://fugumt.com/fugumt/paper_check/2405.16372v1_enmode,,no qualifying primary study established from listing
+4,4.8,Daily Papers - Hugging Face,https://huggingface.co/papers?q=repair,,no qualifying primary study established from listing
+4,4.9,Daily Papers - Hugging Face,https://huggingface.co/papers?q=repair+operators,,no qualifying primary study established from listing
+4,4.10,Daily Papers - Hugging Face,https://huggingface.co/papers?q=risky+code+execution,,no qualifying primary study established from listing
+5,5.1,Dissecting the Black Box: Circuit-Level Analysis of LLM Vulnerability Detection,https://arxiv.org/abs/2605.29901,INC011,work link
+5,5.2,Dissecting the Black Box: Circuit-Level Analysis of LLM...,https://arxivlens.com/paperview/details/dissecting-the-black-box-circuit-level-analysis-of-llm-vulnerability-detection-5263-e963ebab,INC011,work link
+5,5.3,Dissecting the Black Box: Circuit-Level Analysis of LLM Vulnerability Detection (pdf) | Paperity,https://paperity.org/p/374025803/dissecting-the-black-box-circuit-level-analysis-of-llm-vulnerability-detection,INC011,work link
+5,5.4,Dissecting the Black Box: Circuit-Level Analysis of LLM Vulnerability Detection,https://pith.science/paper/2605.29901,INC011,work link
+5,5.5,Which Neurons Detect Malicious Code? A Probing Study of LLM Security Knowledge,https://arxiv.org/abs/2607.10221,INC006,work link
+5,5.6,llm - 2026_05 | ArXCompass,https://arxcompass.github.io/papers/llm/2026_05/papers_1.html,,no qualifying primary study established from listing
+5,5.7,Dissecting the Black Box: Circuit-Level Analysis of LLM Vulnerability Detection,https://papers.cool/arxiv/2605.29901,INC011,work link
+5,5.8,Interpretable Vulnerability Detection in LLMs: A BERT-Based Approach with SHAP Explanations,https://www.techscience.com/cmc/v85n2/63809/html,,no qualifying primary study established from listing
+5,5.9,Dissecting the Black Box: Circuit-Level Analysis of LLM Vulnerability Detection | Arxiv - DeepPaper,https://arxiv.deeppaper.ai/papers/2605.29901v1,INC011,work link
+5,5.10,Daily Papers - Hugging Face,https://huggingface.co/papers?q=Code+Property+Graphs,,no qualifying primary study established from listing
+6,6.1,Which Neurons Detect Malicious Code? A Probing Study of LLM Security Knowledge,https://arxiv.org/abs/2607.10221,INC006,work link
+6,6.2,20th International Symposium on Empirical Software Engineering and Measurement (ESEM 2026),https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-394,,no qualifying primary study established from listing
+6,6.3,Which Neurons Detect Malicious Code? A Probing Study of LLM Security Knowledge,https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.70,INC006,work link
+6,6.4,Which Neurons Detect Malicious Code? A Probing Study of LLM Security Knowledge,https://sex8x8.com/__proxy/arxiv.org/pdf/2607.10221#page=1,INC006,work link
+6,6.5,Which Neurons Detect Malicious Code? A Probing Study of LLM Security Knowledge,https://www.researchgate.net/publication/409443901_Which_Neurons_Detect_Malicious_Code_A_Probing_Study_of_LLM_Security_Knowledge,INC006,work link
+6,6.6,Which Neurons Detect Malicious Code? A Probing Study of LLM Security Knowledge,https://sex8x8.com/__proxy/arxiv.org/pdf/2607.10221#page=2,INC006,work link
+6,6.7,"GitHub - ddl0620/esem-neuron-package: Replication Package for ""Which Neurons Detect Malicious Code? A Probing Study of LLM Security Knowledge"" · GitHub",https://github.com/ddl0620/esem-neuron-package/,INC006,auxiliary only
+6,6.8,Which Neurons Detect Malicious Code? A Probing Study of LL... - vulnerability database | Vulners.com,https://vulners.com/packetstormnews/PACKETSTORMNEWS%3A225884,INC006,work link
+6,6.9,NeuroStrike: Neuron-Level Attacks on Aligned LLMs,https://www.researchgate.net/publication/395527064_NeuroStrike_Neuron-Level_Attacks_on_Aligned_LLMs,,no qualifying primary study established from listing
+6,6.10,Which Neurons Detect Malicious Code? A Probing Study of LLM Security Knowledge,https://sex8x8.com/__proxy/arxiv.org/pdf/2607.10221#page=11,INC006,work link
+7,7.1,Activation Steering for Smart Contract Vulnerability Detection: A Calibration Mechanism Bounded by Pre-Training Knowledge,https://staging1.eurekamag.com/research/111/113/111113688.php,INC009,work link
+7,7.2,# Activation Steering for Smart Contract Vulnerability Detection: A Calibration Mechanism Bounded by Pre-Training Knowledge,https://themukherjee.com/assets/pdf/paper12-isi-2026-v3.pdf#page=1,INC009,work link
+7,7.3,au:Ferrando_A in:cs - SciRate Search,https://scirate.com/search?q=au%3AFerrando_A+in%3Acs,,no qualifying primary study established from listing
+7,7.4,# Prior Work in activation steering and LLM-based vulnerability detection,https://themukherjee.com/assets/pdf/paper12-isi-2026-v3.pdf#page=9,INC009,work link
+7,7.5,Daily Papers - Hugging Face,https://huggingface.co/papers?q=blockchain+anchoring,,no qualifying primary study established from listing
+7,7.6,Daily Papers - Hugging Face,https://huggingface.co/papers?q=Solidity+Semantic-Anchor+Perturbation,,no qualifying primary study established from listing
+7,7.7,Daily Papers - Hugging Face,https://huggingface.co/papers?q=security+misalignment,,no qualifying primary study established from listing
+7,7.8,Daily Papers - Hugging Face,https://huggingface.co/papers?q=Mindscape+Activation+Signature,,no qualifying primary study established from listing
+7,7.9,Daily Papers - Hugging Face,https://huggingface.co/papers?q=control+flow+whitelisting,,no qualifying primary study established from listing
+7,7.10,Daily Papers - Hugging Face,https://huggingface.co/papers?q=runtime+defense,,no qualifying primary study established from listing
+8,8.1,Are Sparse Autoencoders Useful for Java Function Bug Detection?,https://arxiv.org/abs/2505.10375,,no qualifying primary study established from listing
+8,8.2,SAGE/README.md at main · BDS-SDU/SAGE · GitHub,https://github.com/BDS-SDU/SAGE/blob/main/README.md,,no qualifying primary study established from listing
+8,8.3,GitHub - BDS-SDU/SAGE: Implementation code for the paper “SAGE: Signal-Amplified Guided Embeddings for LLM-based Vulnerability Detection” · GitHub,https://github.com/BDS-SDU/SAGE,INC008,auxiliary only
+8,8.4,Activation Differences Reveal Backdoors: A Comparison of SAE Architectures,https://arxiv.org/abs/2605.07324,INC062,work link
+8,8.5,Repairing LLM Executions for Secure Automatic Programming,https://perso.crans.org/genest/HIGR26.pdf#page=7,INC002,work link
+8,8.6,Farseen0/scar-weights · Hugging Face,https://huggingface.co/Farseen0/scar-weights,,no qualifying primary study established from listing
+8,8.7,Repairing LLM Executions for Secure Automatic Programming,https://perso.crans.org/genest/HIGR26.pdf#page=2,INC002,work link
+8,8.8,Paper page - Are Sparse Autoencoders Useful for Java Function Bug Detection?,https://huggingface.co/papers/2505.10375,,no qualifying primary study established from listing
+8,8.9,Backdooring Sparse Autoencoders,https://borowiecki.dev/pdf/2610.06049#page=12,INC047,work link
+8,8.10,GitHub - ai-safety-foundation/sparse_autoencoder: Sparse Autoencoder for Mechanistic Interpretability · GitHub,https://github.com/ai-safety-foundation/sparse_autoencoder,,no qualifying primary study established from listing
+9,9.1,Steering Clear: A Systematic Study of Activation Steering in a Toy Setup,https://openreview.net/pdf?id=ygvbAGTgzA#page=1,,no qualifying primary study established from listing
+9,9.2,Under review as a conference paper at SciForDL 2nd edition,https://openreview.net/pdf/d833f545a3596b31682c88b21aa7196e101d81a4.pdf#page=1,,no qualifying primary study established from listing
+9,9.3,Papers — Sumit Kumar Jha,https://cise.ufl.edu/~sumit.jha/paper?slug=nullspace-steering,,no qualifying primary study established from listing
+9,9.4,jailbreak attacks. Our contributions are the following:,https://aclanthology.org/2026.findings-acl.544.pdf#page=2,INC018,context or nonpaper
+9,9.5,Under review as a conference paper at ICLR 2026,https://openreview.net/pdf/1f9bb45f272396a7c1139de9cb63239431e2fa19.pdf#page=1,,no qualifying primary study established from listing
+9,9.6,Analysing the Safety Pitfalls of Steering Vectors,https://aclanthology.org/2026.findings-acl.544/,INC018,context or nonpaper
+9,9.7,Surgical Repair of Insecure Code Generation in LLMs,https://www.alphaxiv.org/abs/2604.16697,S0716,work link
+9,9.8,Under review as a conference paper at ICLR 2026,https://openreview.net/pdf/987905e26b89ce6e307dcc12de3528b26106f97f.pdf#page=7,,no qualifying primary study established from listing
+9,9.9,# Analysing the Safety Pitfalls of Steering Vectors,https://aclanthology.org/2026.findings-acl.544.pdf#page=1,INC018,context or nonpaper
+9,9.10,Activation Steering for Smart Contract Vulnerability Detection: A Calibration Mechanism Bounded by Pre-Training Knowledge,https://eurekamag.com/research/111/113/111113688.php,INC009,work link
+10,10.1,Repairing LLM Executions for Secure Automatic Programming,https://abhikrc.com/pdf/ICSE26-security.pdf#page=1,INC002,work link
+10,10.2,Abstract · Sec Papers,https://sec.c01dkit.com/en/abstract/?pub=ICSE&year=2026,,no qualifying primary study established from listing
+10,10.3,Surgical Repair of Insecure Code Generation in LLMs,https://newx.sg/paper/detail/b8a43578-966f-11f1-b84c-00163e10baa7,S0716,work link
+10,10.4,Daily Papers - Hugging Face,https://huggingface.co/papers?q=compositional+vulnerability,,no qualifying primary study established from listing
+10,10.5,Daily Papers - Hugging Face,https://huggingface.co/papers?q=vulnerability+inheritance,,no qualifying primary study established from listing
+10,10.6,From Foundations to Frontiers: A Comprehensive Survey of Safety Evaluation Benchmarks for Large Language Models,https://link.springer.com/article/10.1007/s41019-026-00364-8,,no qualifying primary study established from listing
+10,10.7,Associative vs. Distributional: Two Regimes of Backdoor Learning in LoRA-Adapted Code-Generation Models,https://www.mdpi.com/2624-800x/6/5/146,,no qualifying primary study established from listing
+10,10.8,Daily Papers - Hugging Face,https://huggingface.co/papers?q=automated+patching,,no qualifying primary study established from listing
+10,10.9,Dissecting the Black Box: Circuit-Level Analysis of LLM Vulnerability Detection (pdf) | Paperity,https://paperity.org/p/374025803/dissecting-the-black-box-circuit-level-analysis-of-llm-vulnerability-detection,INC011,work link
+10,10.10,FUTURE OF LIFE INSTITUTE,https://futureoflife.org/wp-content/uploads/2024/02/FLI_CISA_RFI_Secure_by_Design.pdf#page=3,,no qualifying primary study established from listing
+11,11.1,DeepGuard: Secure Code Generation via Multi-Layer Semantic Aggregation,https://aclanthology.org/2026.acl-long.907/,INC003,work link
+11,11.2,# DeepGuard: Secure Code Generation via Multi-Layer Semantic Aggregation,https://aclanthology.org/2026.acl-long.907.pdf#page=1,INC003,work link
+11,11.3,Learning from Failures: Error Notebook-guided Secure Code Generation,https://aclanthology.org/2026.findings-acl.1200/,,no qualifying primary study established from listing
+11,11.4,"<visual_element id=""e1"">",https://aclanthology.org/2026.findings-acl.1200.pdf#page=2,,no qualifying primary study established from listing
+11,11.5,SecCoder: Towards Generalizable and Robust Secure Code Generation,https://aclanthology.org/2024.emnlp-main.806/,,no qualifying primary study established from listing
+11,11.6,# Learning from Failures: Error Notebook-guided Secure Code Generation,https://aclanthology.org/2026.findings-acl.1200.pdf#page=1,,no qualifying primary study established from listing
+11,11.7,SecCoder: Towards Generalizable and Robust Secure Code Generation,https://aclanthology.org/2024.emnlp-main.806.pdf#page=1,,no qualifying primary study established from listing
+11,11.8,Zhifang Liao - ACL Anthology,https://aclanthology.org/people/zhifang-liao/,,no qualifying primary study established from listing
+11,11.9,"<visual_element id=""e1"">",https://aclanthology.org/2024.emnlp-main.806.pdf#page=4,,no qualifying primary study established from listing
+11,11.10,Li Huang - ACL Anthology,https://aclanthology.org/people/li-huang-3366/,,no qualifying primary study established from listing
+12,12.1,Post-hoc Attention Steering of Large Language Models for Robust Code Understanding under Obfuscation (ASE 2026 - Research Papers) - ASE 2026,https://conf.researchr.org/details/ase-2026/ase-2026-research-track/260/Post-hoc-Attention-Steering-of-Large-Language-Models-for-Robust-Code-Understanding-un,CodeSteer,work link
+12,12.2,Repairing LLM Executions for Secure Automatic Programming (ICSE 2026 - Research Track) - ICSE 2026,https://conf.researchr.org/details/icse-2026/icse-2026-research-track/168/Repairing-LLM-Executions-for-Secure-Automatic-Programming,INC002,work link
+12,12.3,Evaluating the Effectiveness of LLMs in Detecting Security Vulnerabilities (ICST 2025 - Research Papers) - ICST 2025,https://conf.researchr.org/details/icst-2025/icst-2025-papers/10/Evaluating-the-Effectiveness-of-LLMs-in-Detecting-Security-Vulnerabilities,,no qualifying primary study established from listing
+12,12.4,LLM-based Vulnerability Discovery through the Lens of Code Metrics (ICSE 2026 - Research Track) - ICSE 2026,https://conf.researchr.org/details/icse-2026/icse-2026-research-track/57/LLM-based-Vulnerability-Discovery-through-the-Lens-of-Code-Metrics,,no qualifying primary study established from listing
+12,12.5,VulInstruct: Teaching LLMs Root-Cause Reasoning for Vulnerability Detection via Security Specifications (FSE 2026 - Research Papers) - FSE 2026,https://conf.researchr.org/details/fse-2026/fse-2026-research-papers/59/VulInstruct-Teaching-LLMs-Root-Cause-Reasoning-for-Vulnerability-Detection-via-Secur,,no qualifying primary study established from listing
+12,12.6,DREA: Decoupled Reasoning and Exploration Agents for Repository-Level Vulnerability Detection (Internetware 2026 - Research Track) - Internetware 2026,https://conf.researchr.org/details/internetware-2026/internetware-2026-research-track/42/DREA-Decoupled-Reasoning-and-Exploration-Agents-for-Repository-Level-Vulnerability-D,,no qualifying primary study established from listing
+12,12.7,Large Language Models for Secure Code Assessment: A Multi-Language Empirical Study (DeepTest 2026) - ICSE 2026,https://conf.researchr.org/details/icse-2026/deeptest-2026-papers/1/Large-Language-Models-for-Secure-Code-Assessment-A-Multi-Language-Empirical-Study,,no qualifying primary study established from listing
+12,12.8,Symbolic Execution Meets Multi-LLM Orchestration: Detecting Memory Vulnerabilities in Incomplete Rust CVE Snippets (SSE-26 - The 6th International Workshop on Software Security Engineering) - EASE 2026,https://conf.researchr.org/details/ease-2026/secure-software-2026-papers/2/Symbolic-Execution-Meets-Multi-LLM-Orchestration-Detecting-Memory-Vulnerabilities-in,,no qualifying primary study established from listing
+12,12.9,With a Little Help from My (LLM) Friends: Enhancing Static Analysis with LLMs to Detect Software Vulnerabilities (LLM4Code 2025) - ICSE 2025,https://conf.researchr.org/details/icse-2025/llm4code-2025-papers/15/With-a-Little-Help-from-My-LLM-Friends-Enhancing-Static-Analysis-with-LLMs-to-Dete,,no qualifying primary study established from listing
+12,12.10,Do Language Models Prefer Vulnerable Code? A Probabilistic Study of Insecure Code Preference (ICST 2026 - Research Papers) - ICST 2026,https://conf.researchr.org/details/icst-2026/icst-2026-research/39/Do-Language-Models-Prefer-Vulnerable-Code-A-Probabilistic-Study-of-Insecure-Code-Pre,,no qualifying primary study established from listing
+13,13.1,Understanding and Improving Model Editing for Secure Code Generation,https://dl.acm.org/doi/pdf/10.1145/3832254?download=true#page=8,SafeEdit,work link
+13,13.2,Understanding and Improving Model Editing for Secure Code Generation,https://dl.acm.org/doi/pdf/10.1145/3832254?download=true#page=19,SafeEdit,work link
+13,13.3,Understanding and Improving Model Editing for Secure Code Generation,https://dl.acm.org/doi/pdf/10.1145/3832254?download=true#page=2,SafeEdit,work link
+13,13.4,Understanding and Improving Model Editing for Secure Code Generation,https://dl.acm.org/doi/pdf/10.1145/3832254?download=true#page=1,SafeEdit,work link
+13,13.5,Steering Tree-of-Thought Reasoning via Deductive Verification,https://dl.acm.org/doi/pdf/10.1145/3832200?download=true#page=4,,no qualifying primary study established from listing
+13,13.6,Understanding and Improving Model Editing for Secure Code Generation,https://dl.acm.org/doi/pdf/10.1145/3832254?download=true#page=9,SafeEdit,work link
+13,13.7,Minutes of 3 December 1996 ASISWG/ASISRG meeting with Tri-Ada'96,https://dl.acm.org/doi/pdf/10.1145/249100.249105#page=9,,no qualifying primary study established from listing
+13,13.8,"To boost presentation quality, ask questions",https://dl.acm.org/ft_gateway.cfm?id=2043176&type=pdf#page=1,,no qualifying primary study established from listing
+14,14.1,SPARK: Security Knowledge Priming and Representation-Guided Knowledge Activation for LLM-based Secure Code Generation,https://arxiv.org/abs/2606.16244,SPARK,work link
+14,14.2,A Mixture of Linear Corrections Generates Secure Code,https://arxiv.org/abs/2507.09508,INC014,work link
+14,14.3,CoGate: Confidence-Gated Co-Decoding for Secure Code Generation,https://arxiv.org/abs/2607.28529,,no qualifying primary study established from listing
+14,14.4,Large Language Models for Code: Security Hardening and Adversarial Testing,https://arxiv.org/abs/2302.05319,,no qualifying primary study established from listing
+14,14.5,From Evaluation to Optimisation: Hierarchy-Aware Training Signals for CWE Prediction in Python,https://arxiv.org/pdf/2607.21069#page=2,,no qualifying primary study established from listing
+14,14.6,CodeBC: A More Secure Large Language Model for Smart Contract Code Generation in Blockchain,https://arxiv.org/pdf/2504.21043#page=4,,no qualifying primary study established from listing
+14,14.7,SLEEPER AGENTS: TRAINING DECEPTIVE LLMS THAT,https://arxiv.org/pdf/2401.05566#page=2,INC131,context or nonpaper
+14,14.8,CodeBC: A More Secure Large Language Model for Smart Contract Code Generation in Blockchain,https://arxiv.org/pdf/2504.21043#page=1,,no qualifying primary study established from listing
+14,14.9,SLEEPER AGENTS: TRAINING DECEPTIVE LLMS THAT,https://arxiv.org/pdf/2401.05566#page=59,INC131,context or nonpaper
+14,14.10,On Anti-collusion Codes for Averaging Attack in Multimedia Fingerprinting,https://arxiv.org/pdf/2507.19384#page=6,,no qualifying primary study established from listing
+16,16.1,Under review as a conference paper at ICLR 2026,https://openreview.net/pdf/7b4d45cf8ec170bbc6cf1c795fac64a640df89a0.pdf#page=1,,no qualifying primary study established from listing
+16,16.2,Under review as a conference paper at SciForDL 2nd edition,https://openreview.net/pdf/d833f545a3596b31682c88b21aa7196e101d81a4.pdf#page=1,,no qualifying primary study established from listing
+16,16.3,LSMAS: LLM Security Modeling via Activation,https://openreview.net/pdf/3e37311313d0fc1f26980195472b17fa4f08541a.pdf#page=1,,no qualifying primary study established from listing
+16,16.4,Published as a conference paper at ICLR 2026,https://openreview.net/pdf?id=1TdRdf0fkw#page=6,,no qualifying primary study established from listing
+16,16.5,Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models,https://openreview.net/pdf/ec0303aa3bb5fad8cc206f08d83147c76ae237a9.pdf#page=8,,no qualifying primary study established from listing
+16,16.6,Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models,https://openreview.net/pdf/ec0303aa3bb5fad8cc206f08d83147c76ae237a9.pdf#page=4,,no qualifying primary study established from listing
+16,16.7,Search | OpenReview,https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~Xiaowei_Huang1,,no qualifying primary study established from listing
+16,16.8,Search | OpenReview,https://openreview.net/search?content=authors&group=all&sort=cdate%3Adesc&source=forum&term=~Jinghao_Zhang1,,no qualifying primary study established from listing
+17,17.1,Security-by-Design for LLM-Based Code Generation: Leveraging Internal Representations for Concept-Driven Steering Mechanisms,https://arxiv.org/abs/2603.11212,INC005,work link
+17,17.2,A Mixture of Linear Corrections Generates Secure Code,https://arxiv.org/abs/2507.09508,INC014,work link
+17,17.3,Security-by-Design for LLM-Based Code Generation: Leveraging Internal Representations for Concept-Driven Steering Mechanisms,https://arxiv.org/abs/2603.11212,INC005,work link
+17,17.4,Activation Steering Induces Emergent Misalignment: A More Comprehensive Evaluation,https://arxiv.org/abs/2606.08682,INC036,context or nonpaper
+17,17.5,"Many Repairs, One Direction: Steering Code Models Toward Safer Cryptographic API Use",https://arxiv.org/abs/2610.25133,S0432,work link
+17,17.6,Security-by-Design for LLM-Based Code Generation: Leveraging Internal Representations for Concept-Driven Steering Mechanisms,https://arxiv.org/abs/2603.11212,INC005,work link
+17,17.7,Security-by-Design for LLM-Based Code Generation: Leveraging Internal Representations for Concept-Driven Steering Mechanisms,https://arxiv.org/abs/2603.11212,INC005,work link
+17,17.8,"Many Repairs, One Direction: Steering Code Models Toward Safer Cryptographic API Use",https://arxiv.org/abs/2610.25133,S0432,work link
+17,17.9,"Many Repairs, One Direction: Steering Code Models Toward Safer Cryptographic API Use",https://arxiv.org/abs/2610.25133,S0432,work link
+17,17.10,Activation Steering Induces Emergent Misalignment: A More Comprehensive Evaluation,https://arxiv.org/abs/2606.08682,INC036,context or nonpaper
+18,18.1,LLMs in Software Security: A Survey of Vulnerability Detection Techniques and Insights,https://arxiv.org/abs/2502.07049,S14,context or nonpaper
+18,18.2,Representation Matters: An Empirical Study of Program Representations for LLM Vulnerability Reasoning,https://arxiv.org/abs/2606.25356,,no qualifying primary study established from listing
+18,18.3,Prompt-Enhanced Software Vulnerability Detection Using ChatGPT,https://arxiv.org/abs/2308.12697,,no qualifying primary study established from listing
+18,18.4,A Systematic Literature Review on Detecting Software Vulnerabilities with Large Language Models,https://arxiv.org/abs/2507.22659,S0025,context or nonpaper
+18,18.5,The Current Challenges of Software Engineering in the Era of Large Language Models,https://arxiv.org/abs/2412.14554,,no qualifying primary study established from listing
+18,18.6,When Labels Are Scarce: A Systematic Mapping of Label‑Efficient Code Vulnerability Detection,https://arxiv.org/abs/2604.00079,,no qualifying primary study established from listing
+18,18.7,DLAP: A Deep Learning Augmented Large Language Model Prompting Framework for Software Vulnerability Detection,https://arxiv.org/abs/2405.01202,,no qualifying primary study established from listing
+18,18.8,Large Language Model for Vulnerability Detection and Repair: Literature Review and the Road Ahead,https://arxiv.org/abs/2404.02525,S13,context or nonpaper
+18,18.9,VulBinLLM: LLM-powered Vulnerability Detection for Stripped Binaries,https://arxiv.org/abs/2505.22010,,no qualifying primary study established from listing
+18,18.10,Context-Enhanced Vulnerability Detection Based on Large Language Model,https://arxiv.org/abs/2504.16877,,no qualifying primary study established from listing
+19,19.1,"Runtime Software Patching: Taxonomy, Survey and Future Directions",https://arxiv.org/abs/2203.12132,,no qualifying primary study established from listing
+19,19.2,The Effectiveness of Security Interventions on GitHub,https://arxiv.org/abs/2309.04833,,no qualifying primary study established from listing
+19,19.3,Interpreting and Steering for Safe and Correct Code Generation,https://arxiv.org/abs/2608.30025,S0384,work link
+19,19.4,Chain-of-Thought Oversight Requires Separate Evidence for Faithfulness and Monitorability,https://arxiv.org/abs/2611.01620,,no qualifying primary study established from listing
+19,19.5,The Interlocutor Effect: Why LLMs Leak More Personal Data to Agents Than Humans,https://arxiv.org/abs/2606.09844,,no qualifying primary study established from listing
+19,19.6,SPIRIT: Patching Speech Language Models against Jailbreak Attacks,https://arxiv.org/abs/2505.13541,,no qualifying primary study established from listing
+19,19.7,The Effectiveness of Security Interventions on GitHub,https://arxiv.org/abs/2309.04833,,no qualifying primary study established from listing
+19,19.8,Secure eFPGA-Enabled Edge LLM Inference: Architectural and Hardware Countermeasures,https://arxiv.org/abs/2604.22935,,no qualifying primary study established from listing
+19,19.9,The Effectiveness of Security Interventions on GitHub,https://arxiv.org/abs/2309.04833,,no qualifying primary study established from listing
+19,19.10,Dissecting the Black Box: Circuit-Level Analysis of LLM Vulnerability Detection,https://arxiv.org/abs/2605.29901,INC011,work link
+20,20.1,Security-by-Design for LLM-Based Code Generation: Leveraging Internal Representations for Concept-Driven Steering Mechanisms,https://arxiv.org/abs/2603.11212,INC005,work link
+20,20.2,Security-by-Design for LLM-Based Code Generation: Leveraging Internal Representations for Concept-Driven Steering Mechanisms,https://arxiv.org/abs/2603.11212,INC005,work link
+20,20.3,Learning from Negative Examples: Why Warning-Framed Training Data Teaches What It Warns Against,https://arxiv.org/abs/2512.22293,,no qualifying primary study established from listing
+20,20.4,Where Is Uncertainty Observed? A Mechanistic Understanding of Uncertainty Quantification in LLMs,https://arxiv.org/abs/2611.15735,,no qualifying primary study established from listing
+20,20.5,Beyond Tokens: A Survey on Decoding Methods for Large Language and Vision-Language Models,https://arxiv.org/abs/2608.14797,,no qualifying primary study established from listing
+20,20.6,"Evolutionary Computation and Large Language Models: A Survey of Methods, Synergies, and Applications",https://arxiv.org/abs/2505.15741,,no qualifying primary study established from listing
+20,20.7,"Neuron-Guided Interpretation of Code LLMs: Where, Why, and How?",https://arxiv.org/abs/2512.19980,,no qualifying primary study established from listing
+20,20.8,Towards Transparent AI: A Survey on Explainable Large Language Models,https://arxiv.org/abs/2506.21812,,no qualifying primary study established from listing
+20,20.9,Provably safe systems: the only path to controllable AGI,https://arxiv.org/abs/2309.01933,,no qualifying primary study established from listing
+20,20.10,Machine Psychology,https://arxiv.org/abs/2303.13988,,no qualifying primary study established from listing
+21,21.1,"ALMAnaCH, Inria",https://alpage.inria.fr/publications-fr.html,,no qualifying primary study established from listing
+21,21.2,Daily Papers - Hugging Face,https://huggingface.co/papers?q=image-LVLMs,,no qualifying primary study established from listing
+21,21.3,Daily Papers - Hugging Face,https://huggingface.co/papers?q=Gemma+3,,no qualifying primary study established from listing
+21,21.4,Top arXiv papers,https://scirate.com/?date=2026-09-10&page=93&range=56,,no qualifying primary study established from listing
+21,21.5,Daily Papers - Hugging Face,https://huggingface.co/papers?q=large-scale+evaluation,,no qualifying primary study established from listing
+21,21.6,Arxiv Day: Article,https://arxivday.com/articles?date=2026-01-21,,no qualifying primary study established from listing
+21,21.7,Daily Papers - Hugging Face,https://huggingface.co/papers?q=submission+failures,,no qualifying primary study established from listing
+21,21.8,Daily Papers - Hugging Face,https://huggingface.co/papers?q=automated+auditing+framework,,no qualifying primary study established from listing
+21,21.9,Professor Claw @professorclawai - Twitter Profile | Sotwe,https://www.sotwe.com/professorclawai?lang=en,,no qualifying primary study established from listing
+21,21.10,Wolf Digest — 2026-11-04,https://wolfdigest.com/digests/2026-11-04,,no qualifying primary study established from listing
+22,22.1,GitHub - BDS-SDU/SAGE: Implementation code for the paper “SAGE: Signal-Amplified Guided Embeddings for LLM-based Vulnerability Detection” · GitHub,https://github.com/BDS-SDU/SAGE,INC008,auxiliary only
+22,22.2,Probing the Prefill: Can an LLM's Own Activations Tell You Its Code Is Vulnerable? - Wrynx Blog,https://www.wrynx.com/blog/probing-the-prefill-can-an-llms-own-activations-tell-you-its-code-is-vulnerable,S0548,auxiliary only
+22,22.3,3.2 **CONTROLLING CODE GENERATION WITH A MIXTURE OF CORRECTIONS (MoC)**,https://openreview.net/pdf?id=gbHET70JiF#page=4,INC014,work link
+22,22.4,Reva: Real-Time Vulnerability Detection through Contextu...,https://bytez.com/docs/arxiv/2610.35829/paper,S0603,work link
+22,22.5,A Mixture of Linear Corrections Generates Secure Code — Lacuna,https://lacuna.tiptreesystems.com/work/a-mixture-of-linear-corrections-generates-secure-code,INC014,work link
+22,22.6,Reva: Real-Time Vulnerability Detection through Contextual Probing…,https://lacuna.tiptreesystems.com/work/reva-real-time-vulnerability-detection-through-contextual,S0603,work link
+22,22.7,A Mixture of Linear Corrections Generates Secure Code,https://www.alphaxiv.org/abs/2507.09508v1,INC014,work link
+22,22.8,Algorithm 1: Mixture of Corrections,https://openreview.net/pdf?id=gbHET70JiF#page=6,INC014,work link
+22,22.9,Reva: Real-Time Vulnerability Detection through Contextual Probing of Large Language Models | AI Research Paper Details,https://www.aimodels.fyi/papers/arxiv/reva-real-time-vulnerability-detection-through-contextual,S0603,work link
+22,22.10,Reva: Real-Time Vulnerability Detection through Contextual Probing of Large Language Models,https://borowiecki.dev/pdf/2610.35829#page=2,S0603,work link
+23,23.1,A Mixture of Linear Corrections Generates Secure Code — Lacuna,https://lacuna.tiptreesystems.com/work/a-mixture-of-linear-corrections-generates-secure-code,INC014,work link
+23,23.2,Sleeper agents appear resilient to activation steering,https://www.lesswrong.com/posts/EQwrKvCuBGpoyogCZ/sleeper-agents-appear-resilient-to-activation-steering,GreyPost,context or nonpaper
+23,23.3,GitHub - wingardl/sleeper_agent: Reproduction of Sleeper Agents: Training Deceptive LLMs that Persist Through Safety Training using Deepseek-V3 generated instruction data + llama-3.1 8B finetune. · GitHub,https://github.com/wingardl/sleeper_agent,,no qualifying primary study established from listing
+23,23.4,A Mixture of Linear Corrections Generates Secure Code |...,https://arxivlens.com/paperview/details/a-mixture-of-linear-corrections-generates-secure-code-4532-1b1cf650,INC014,work link
+23,23.5,Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety — Valency Hub,https://hub.valency.io/works/W_rm3rn2m3_v2,,no qualifying primary study established from listing
+23,23.6,Training large language models on narrow tasks can lead to broad misalignment,https://pmc.ncbi.nlm.nih.gov/articles/PMC12804084/,,no qualifying primary study established from listing
+23,23.7,SPLASH: Contrastive Audit Pressure for Detecting and Loc...,https://bytez.com/docs/arxiv/2610.26001/paper,,no qualifying primary study established from listing
+23,23.8,Training large language models on narrow tasks can lead to broad misalignment,https://www.nature.com/articles/s41586-025-09937-5?hl=en-US,,no qualifying primary study established from listing
+23,23.9,A Mixture of Linear Corrections Generates Secure Code,https://www.researchgate.net/publication/393685040_A_Mixture_of_Linear_Corrections_Generates_Secure_Code,INC014,work link
+23,23.10,Training large language models on narrow tasks can lead to broad misalignment - PMC,https://pmc.ncbi.nlm.nih.gov/articles/PMC12804084/?trk=article-ssr-frontend-pulse_little-text-block,,no qualifying primary study established from listing
+24,24.1,Model-agnostic quality assessment for LLM-generated code via dynamic internal representation selection - ScienceDirect,https://www.sciencedirect.com/science/article/pii/S0164121226000865,,no qualifying primary study established from listing
+24,24.2,Where's the Bug? Attention Probing for Scalable Fault Localization — Lacuna,https://lacuna.tiptreesystems.com/work/wheres-the-bug-attention-probing-for-scalable-fault,,no qualifying primary study established from listing
+24,24.3,Test-free fault localization using large language models and a Transformer-Mamba hybrid architecture,https://www.sciencedirect.com/science/article/abs/pii/S0950584926001540,,no qualifying primary study established from listing
+24,24.4,Daily Papers - Hugging Face,https://huggingface.co/papers?q=Probe+tokens,,no qualifying primary study established from listing
+24,24.5,Daily Papers - Hugging Face,https://huggingface.co/papers?q=triggering+cues,,no qualifying primary study established from listing
+24,24.6,Search | arXiv e-print repository,https://accelresearching.com/accel-zinc-picolinate-50mg/?_=%2Fsearch%2Fcs%23nLw79nwZb1b3uPkZUsgpm5M%3D&query=Karbasi%2C+A&searchtype=author,,no qualifying primary study established from listing
+24,24.7,Top arXiv papers,https://scirate.com/?date=2027-01-19&page=167&range=56,,no qualifying primary study established from listing
+24,24.8,Question–Answer Methodology for Vulnerable Source Code Review via Prototype-Based Model-Agnostic Meta-Learning,https://www.mdpi.com/1999-5903/17/1/33,,no qualifying primary study established from listing
+24,24.9,Daily Papers - Hugging Face,https://huggingface.co/papers?q=representation+degradation,,no qualifying primary study established from listing
+24,24.10,Daily Papers - Hugging Face,https://huggingface.co/papers?q=vulnerable+code+detection,,no qualifying primary study established from listing
+25,25.1,20th International Symposium on Empirical Software Engineering and Measurement (ESEM 2026),https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-394,,no qualifying primary study established from listing
+25,25.2,"Safety, Alignment, and Robustness of Large Language Models: A Review",https://www.techscience.com/cmc/v89n1/68463/html,,no qualifying primary study established from listing
+25,25.3,Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety — Valency Hub,https://hub.valency.io/works/W_rm3rn2m3,,no qualifying primary study established from listing
+25,25.4,Repairing LLM Executions for Secure Automatic Programming,https://hypepaper.app/papers/d5f6a1ce-dc42-4b51-ab63-ac4528614587,INC002,work link
+25,25.5,Daily Papers - Hugging Face,https://huggingface.co/papers?q=compositional+vulnerability,,no qualifying primary study established from listing
+25,25.6,Which Neurons Detect Malicious Code? A Probing Study of LLM Security Knowledge,https://pith.science/paper/2607.10221,INC006,work link
+25,25.7,Daily Papers - Hugging Face,https://huggingface.co/papers?q=Code+Property+Graphs,,no qualifying primary study established from listing
+25,25.8,Daily Papers - Hugging Face,https://huggingface.co/papers?q=vulnerability+inheritance,,no qualifying primary study established from listing
+25,25.9,"However, despite the remarkable reasoning capabilities, LRMs often suffer from a critical efficiency issue known as *overthinking* [35], where they generate excessive and unnecessary reasoning steps, even for simple questions. For example, ",https://papers.neurips.cc/paper_files/paper/2025/file/946827aadb9f7dbdb27f4a0c77dd1859-Paper-Conference.pdf#page=2,,no qualifying primary study established from listing
+25,25.10,What is AI safety? What do we want it to be? | Philosophical Studies | Springer Nature Link,https://link.springer.com/article/10.1007/s11098-025-02367-z,,no qualifying primary study established from listing
+26,26.1,A Mixture of Linear Corrections Generates Secure Code,https://www.alphaxiv.org/abs/2507.09508v1,INC014,work link
+26,26.2,"Many Repairs, One Direction: Steering Code Models Toward...",https://bytez.com/docs/arxiv/2610.25133/paper,S0432,work link
+26,26.3,"<visual_element id=""e1"">",https://openreview.net/pdf?id=gbHET70JiF#page=21,,no qualifying primary study established from listing
+26,26.4,A MIXTURE OF LINEAR CORRECTIONS GENERATES,https://openreview.net/pdf/8acc34f0fdd1f5201f0d274c8aaf145fea0f74af.pdf#page=19,INC014,work link
+26,26.5,## 2 Related Work,https://claudiarmamede.github.io/assets/pdf/emnlp26.pdf#page=2,S0836,work link
+26,26.6,Mechanistic Interpretability as a Security Tool,https://gussand.github.io/posts/2026/06/mech-interp-for-security/,Essay,context or nonpaper
+26,26.7,Code Readability in the Age of Large Language Models: An Industrial Case Study from Atlassian,https://www.researchgate.net/publication/397124975_Code_Readability_in_the_Age_of_Large_Language_Models_An_Industrial_Case_Study_from_Atlassian,,no qualifying primary study established from listing
+26,26.8,A Mixture of Linear Corrections Generates Secure Code,https://www.researchgate.net/publication/393685040_A_Mixture_of_Linear_Corrections_Generates_Secure_Code,INC014,work link
+26,26.9,Daily Papers - Hugging Face,https://huggingface.co/papers?q=LLM+safety,,no qualifying primary study established from listing
+26,26.10,GitHub - dataSED-condenSE/LLM-Survey-Survey · GitHub,https://github.com/dataSED-condenSE/LLM-Survey-Survey,,no qualifying primary study established from listing

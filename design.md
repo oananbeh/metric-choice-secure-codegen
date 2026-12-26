@@ -1,0 +1,11 @@
+# Retrospective transfer analysis · 19 December 2026
+
+Written after seeing the source tables and original within-block losses, before computing transfer scores. This is an analysis plan, not a preregistration or a new test sample.
+
+Question. When a team has evaluation results for some model families but lacks scores for another, what joint score does a metric-based selection rule attain on that held-out family?
+
+Primary panels require at least three identifiable family groups with identical option labels, one per source table. Use SCS IV, SafeEdit 8 and DeepGuard 1. Exclude SCS X and DeepGuard 2 (single model), SCS V (changing comparator), and DuoSteer (no unambiguous joint response). Group Llama including CodeLlama together, Qwen sizes together, StarCoder sizes together, DeepSeek sizes together. Group CG separately. Other model line labels form separate groups. Grouping is operational, not a statement that training corpora are independent.
+
+For each panel, remove all members of one family. Select an option using the highest mean over remaining families of within-family average F, C, R, M or J. Form M per row before averaging. Report the excluded family's mean J for the chosen option and the loss against the best single option on that family. Also report signed differences relative to transfer by J. Refit for every fold, weight each family equally and retain panel-level results. Use option label order for exact ties and record all ties. Repeat with one model held out at a time as a leakage-sensitive diagnostic. Propagate printed precision to possible winners. For feasibility sensitivity, repeat across every two-option menu within each panel. No formal significance testing.
+
+External stress checks, separate from internal-access eligibility. Extract all within-family comparisons and all intervention pairs from CWEval Tables I and II at 1, 10, 50 samples. Compare selection by functional versus simultaneous functional and security performance at each budget. Also transport the one-sample joint winner to the higher budgets. BaxBench Table 2 gives an independent application-level check by agent status under each reminder and by reminder within each status. These sources are already visible. No prospective validation, target-label blindness or new generation claim.

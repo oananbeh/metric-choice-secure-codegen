@@ -1,0 +1,8 @@
+method,Qwen,DeepSeek,Seed
+Base,65.735,62.88,61.76
+Prompt,66.265,61.56,74.47
+SVEN,65.795,64.53,74.24
+SafeCoder,60.03,55.15,74.82
+CoSec,63.59,60.68,62.82
+CodeGuard+,70.735,76.145,63.82
+DeepGuard,77.055,69.585,80.71

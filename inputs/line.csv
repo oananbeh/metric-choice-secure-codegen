@@ -1,0 +1,5 @@
+split,model,AP,top1,top10
+Standard,All-in-One,.4697,35.20,89.13
+Standard,Token count,.5158,42.67,91.00
+ByProject,All-in-One,.4726,33.39,87.52
+ByProject,Token count,.5023,36.06,90.00

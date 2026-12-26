@@ -1,0 +1,11 @@
+table,parameter,metric,selected,loss
+9,layers,F,6,0.00
+9,layers,C,6,0.00
+9,layers,J,6,0.00
+9,layers,R,6,0.00
+9,layers,M,6,0.00
+10,temperature,F,0.1,0.00
+10,temperature,C,0.1,0.00
+10,temperature,J,0.1,0.00
+10,temperature,R,0.1,0.00
+10,temperature,M,0.1,0.00

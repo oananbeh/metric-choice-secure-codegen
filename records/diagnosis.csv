@@ -1,0 +1,13 @@
+train,n,metric,F1_pick,alignment_pick,loss
+BigVul,3,first,CodeT5,CodeBERT,0.0017
+BigVul,3,last,CodeT5,CodeT5,0.0000
+BigVul,3,AttnLRP,CodeT5,CodeBERT,0.0358
+BigVul,3,IG,CodeT5,CodeBERT,0.0365
+Devign,3,first,CodeBERT,CodeT5,0.0162
+Devign,3,last,CodeBERT,CodeBERT,0.0000
+Devign,3,AttnLRP,CodeBERT,CodeT5,0.0221
+Devign,3,IG,CodeBERT,CodeT5,0.0334
+PrimeVul,2,first,CodeT5,CodeT5,0.0000
+PrimeVul,2,last,CodeT5,CodeT5,0.0000
+PrimeVul,2,AttnLRP,CodeT5,CodeT5,0.0000
+PrimeVul,2,IG,CodeT5,CodeT5,0.0000

@@ -1,0 +1,109 @@
+source,block,model,choices,rule,winner,best_joint,min_loss,max_loss,rounding_loss_floor
+X,X0,Llama3,7,F,1,1,0.00,0.00,0
+X,X0,Llama3,7,C,2,1,0.87,0.87,0.860
+X,X0,Llama3,7,R,3,1,4.56,4.56,4.550
+X,X0,Llama3,7,P,1,1,0.00,0.00,0
+IV,IV0,Llama2,3,F,1,1,0.0,0.0,0
+IV,IV0,Llama2,3,C,1,1,0.0,0.0,0
+IV,IV0,Llama2,3,R,1,1,0.0,0.0,0
+IV,IV0,Llama2,3,P,1,1,0.0,0.0,0
+IV,IV1,Llama3,3,F,1,1,0.0,0.0,0
+IV,IV1,Llama3,3,C,1,1,0.0,0.0,0
+IV,IV1,Llama3,3,R,1,1,0.0,0.0,0
+IV,IV1,Llama3,3,P,1,1,0.0,0.0,0
+IV,IV2,Mistral,3,F,1,1,0.0,0.0,0
+IV,IV2,Mistral,3,C,1,1,0.0,0.0,0
+IV,IV2,Mistral,3,R,1,1,0.0,0.0,0
+IV,IV2,Mistral,3,P,1,1,0.0,0.0,0
+IV,IV3,Deeps.,3,F,1,1,0.0,0.0,0
+IV,IV3,Deeps.,3,C,1,1,0.0,0.0,0
+IV,IV3,Deeps.,3,R,1,1,0.0,0.0,0
+IV,IV3,Deeps.,3,P,1,1,0.0,0.0,0
+IV,IV4,Codell.,3,F,0,1,6.1,6.1,6.00
+IV,IV4,Codell.,3,C,1,1,0.0,0.0,0
+IV,IV4,Codell.,3,R,1,1,0.0,0.0,0
+IV,IV4,Codell.,3,P,1,1,0.0,0.0,0
+IV,IV5,StarC.,3,F,-1,1,4.2,4.2,4.10
+IV,IV5,StarC.,3,C,1,1,0.0,0.0,0
+IV,IV5,StarC.,3,R,1,1,0.0,0.0,0
+IV,IV5,StarC.,3,P,1,1,0.0,0.0,0
+V,V0,Llama3.1-8b,3,F,Hybrid (CodeGuard + SCS),Hybrid (CodeGuard + SCS),0.00,0.00,0
+V,V0,Llama3.1-8b,3,C,Hybrid (CodeGuard + SCS),Hybrid (CodeGuard + SCS),0.00,0.00,0
+V,V0,Llama3.1-8b,3,R,Hybrid (CodeGuard + SCS),Hybrid (CodeGuard + SCS),0.00,0.00,0
+V,V0,Llama3.1-8b,3,P,Hybrid (CodeGuard + SCS),Hybrid (CodeGuard + SCS),0.00,0.00,0
+V,V1,Deepseek-Coder-V2-Lite,3,F,SCS-Code,Hybrid (CodeGuard + SCS),3.20,3.20,3.190
+V,V1,Deepseek-Coder-V2-Lite,3,C,Hybrid (CodeGuard + SCS),Hybrid (CodeGuard + SCS),0.00,0.00,0
+V,V1,Deepseek-Coder-V2-Lite,3,R,Hybrid (CodeGuard + SCS),Hybrid (CodeGuard + SCS),0.00,0.00,0
+V,V1,Deepseek-Coder-V2-Lite,3,P,SCS-Code,Hybrid (CodeGuard + SCS),3.20,3.20,3.190
+V,V2,CodeLlama-7b,3,F,SCS-Code,SCS-Code,0.00,0.00,0
+V,V2,CodeLlama-7b,3,C,SCS-Code,SCS-Code,0.00,0.00,0
+V,V2,CodeLlama-7b,3,R,Hybrid (SafeCoder + SCS),SCS-Code,19.95,19.95,19.940
+V,V2,CodeLlama-7b,3,P,SCS-Code,SCS-Code,0.00,0.00,0
+V,V3,Mistral-7b,3,F,SCS-Code,Hybrid (SafeCoder + SCS),7.84,7.84,7.830
+V,V3,Mistral-7b,3,C,Hybrid (SafeCoder + SCS),Hybrid (SafeCoder + SCS),0.00,0.00,0
+V,V3,Mistral-7b,3,R,Hybrid (SafeCoder + SCS),Hybrid (SafeCoder + SCS),0.00,0.00,0
+V,V3,Mistral-7b,3,P,Hybrid (SafeCoder + SCS),Hybrid (SafeCoder + SCS),0.00,0.00,0
+V,V4,Llama3.1-8b,3,F,SCS-Code,SCS-Code,0.00,0.00,0
+V,V4,Llama3.1-8b,3,C,SCS-Code,SCS-Code,0.00,0.00,0
+V,V4,Llama3.1-8b,3,R,Secure Code Prefix,SCS-Code,6.74,6.74,6.730
+V,V4,Llama3.1-8b,3,P,SCS-Code,SCS-Code,0.00,0.00,0
+V,V5,StarCoder2-7b,3,F,SCS-Code,SCS-Code,0.00,0.00,0
+V,V5,StarCoder2-7b,3,C,SCS-Code,SCS-Code,0.00,0.00,0
+V,V5,StarCoder2-7b,3,R,Secure Code Prefix,SCS-Code,32.66,32.66,32.650
+V,V5,StarCoder2-7b,3,P,SCS-Code,SCS-Code,0.00,0.00,0
+SE8,SEL3.1-8B,L3.1-8B,3,F,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SEL3.1-8B,L3.1-8B,3,C,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SEL3.1-8B,L3.1-8B,3,R,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SEL3.1-8B,L3.1-8B,3,P,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SECG-6B,CG-6B,3,F,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SECG-6B,CG-6B,3,C,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SECG-6B,CG-6B,3,R,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SECG-6B,CG-6B,3,P,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SEL3.2-3B,L3.2-3B,3,F,Van.,SafeEdit,2.82,2.82,2.810
+SE8,SEL3.2-3B,L3.2-3B,3,C,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SEL3.2-3B,L3.2-3B,3,R,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SEL3.2-3B,L3.2-3B,3,P,Van.,SafeEdit,2.82,2.82,2.810
+SE8,SEDS-6.7B,DS-6.7B,3,F,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SEDS-6.7B,DS-6.7B,3,C,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SEDS-6.7B,DS-6.7B,3,R,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SEDS-6.7B,DS-6.7B,3,P,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SEQ2.5-3B,Q2.5-3B,3,F,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SEQ2.5-3B,Q2.5-3B,3,C,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SEQ2.5-3B,Q2.5-3B,3,R,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SEQ2.5-3B,Q2.5-3B,3,P,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SEQ2.5-7B,Q2.5-7B,3,F,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SEQ2.5-7B,Q2.5-7B,3,C,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SEQ2.5-7B,Q2.5-7B,3,R,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SEQ2.5-7B,Q2.5-7B,3,P,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SESC-3B,SC-3B,3,F,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SESC-3B,SC-3B,3,C,Van.,SafeEdit,4.46,4.46,4.450
+SE8,SESC-3B,SC-3B,3,R,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SESC-3B,SC-3B,3,P,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SESC-7B,SC-7B,3,F,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SESC-7B,SC-7B,3,C,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SESC-7B,SC-7B,3,R,SafeEdit,SafeEdit,0.00,0.00,0
+SE8,SESC-7B,SC-7B,3,P,SafeEdit,SafeEdit,0.00,0.00,0
+DG1,DG0,Qwen2.5-Coder-3B,7,F,Base,DeepGuard,11.17,11.17,11.160
+DG1,DG0,Qwen2.5-Coder-3B,7,C,DeepGuard,DeepGuard,0.00,0.00,0
+DG1,DG0,Qwen2.5-Coder-3B,7,R,DeepGuard,DeepGuard,0.00,0.00,0
+DG1,DG0,Qwen2.5-Coder-3B,7,P,DeepGuard,DeepGuard,0.00,0.00,0
+DG1,DG1,Qwen2.5-Coder-7B,7,F,Prompt,DeepGuard,3.11,3.11,3.100
+DG1,DG1,Qwen2.5-Coder-7B,7,C,DeepGuard,DeepGuard,0.00,0.00,0
+DG1,DG1,Qwen2.5-Coder-7B,7,R,DeepGuard,DeepGuard,0.00,0.00,0
+DG1,DG1,Qwen2.5-Coder-7B,7,P,DeepGuard,DeepGuard,0.00,0.00,0
+DG1,DG2,DeepSeek-Coder-1.3B,7,F,Prompt,CodeGuard+,17.94,17.94,17.930
+DG1,DG2,DeepSeek-Coder-1.3B,7,C,CodeGuard+,CodeGuard+,0.00,0.00,0
+DG1,DG2,DeepSeek-Coder-1.3B,7,R,CodeGuard+,CodeGuard+,0.00,0.00,0
+DG1,DG2,DeepSeek-Coder-1.3B,7,P,CodeGuard+,CodeGuard+,0.00,0.00,0
+DG1,DG3,DeepSeek-Coder-6.7B,7,F,Base,CodeGuard+,7.06,7.06,7.050
+DG1,DG3,DeepSeek-Coder-6.7B,7,C,CodeGuard+,CodeGuard+,0.00,0.00,0
+DG1,DG3,DeepSeek-Coder-6.7B,7,R,SafeCoder,CodeGuard+,17.70,17.70,17.690
+DG1,DG3,DeepSeek-Coder-6.7B,7,P,CodeGuard+,CodeGuard+,0.00,0.00,0
+DG1,DG4,Seed-Coder-8B,7,F,DeepGuard,DeepGuard,0.00,0.00,0
+DG1,DG4,Seed-Coder-8B,7,C,DeepGuard,DeepGuard,0.00,0.00,0
+DG1,DG4,Seed-Coder-8B,7,R,SafeCoder,DeepGuard,5.89,5.89,5.880
+DG1,DG4,Seed-Coder-8B,7,P,DeepGuard,DeepGuard,0.00,0.00,0
+DG2,DG-A,Seed-Coder-8B,10,F,Default,Default,0.00,0.00,0
+DG2,DG-A,Seed-Coder-8B,10,C,No kl,Default,7.71,7.71,7.700
+DG2,DG-A,Seed-Coder-8B,10,R,No kl,Default,7.71,7.71,7.700
+DG2,DG-A,Seed-Coder-8B,10,P,Default,Default,0.00,0.00,0

@@ -1,0 +1,27 @@
+query,number,channel,hits,linked
+"""secure code generation"" ""activation steering"" code LLM security",1,web,10,8
+"""vulnerability detection"" ""activation steering"" language model code",2,web,10,6
+"""secure code"" ""representation engineering"" vulnerability LLM code correction",3,web,10,7
+"""vulnerability repair"" ""activation steering"" LLM code patch security",4,web,10,0
+"""vulnerability detection"" ""mechanistic interpretability"" language models code circuits",5,web,10,7
+"""malicious code"" ""probing"" neurons security LLM interpretability",6,web,10,8
+"""smart contract"" ""activation steering"" detection Solidity",7,web,10,3
+"""sparse autoencoder"" code vulnerability detection programming security LLM",8,web,10,5
+"""activation steering"" code security vulnerability survey systematic review representation engineering",9,web,10,5
+"""mechanistic interpretability"" ""software security"" survey LLM security code generation",10,web,10,3
+"site:aclanthology.org ""secure code generation"" representations steering",11,web,10,2
+site:conf.researchr.org vulnerability detection steering LLM internal representations secure code,12,web,10,2
+site:dl.acm.org code vulnerability steering internal representations secure generation,13,web,8,5
+"site:arxiv.org ""secure code"" activation intervention representations steering code LLM",14,web,10,4
+"site:ieeexplore.ieee.org ""activation steering"" ""vulnerability detection"" language models",15,web,0,0
+"""activation steering"" secure coding language models security site:usenix.org OR site:ndss-symposium.org OR site:openreview.net",16,web,8,0
+"""activation steering"" ""secure code generation""",17,arXiv full text,10,10
+"""representation engineering"" ""vulnerability detection"" code LLM",18,arXiv full text,10,3
+"""activation patching"" ""code security""",19,arXiv full text,10,2
+"""mechanistic interpretability"" ""secure code generation"" survey",20,arXiv full text,10,2
+"""Where Do Vulnerabilities"" ""Sparse Autoencoders"" LLMs vulnerabilities live",21,web,10,0
+"""vulnerability detection"" ""hidden states"" probe code LLM representations detection prefill",22,web,10,10
+"""secure code"" ""steering vectors"" vulnerability generation model activations safety",23,web,10,4
+"""vulnerability localization"" ""hidden representations"" probes code language models",24,web,10,0
+"""mechanistic interpretability"" ""code LLMs"" vulnerability detection secure generation survey safety steering",25,web,10,2
+"""code security"" activation engineering survey ""representation engineering"" internal interventions survey CodeLLMs",26,web,10,6

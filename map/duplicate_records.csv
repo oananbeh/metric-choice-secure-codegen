@@ -1,0 +1,212 @@
+dup_raw_id,kept_raw_id,kept_study_id,match_reason,source_db,query_id,doi,arxiv_id,title,year
+RAW-1231,RAW-0256,S1078,exact_doi,OpenAlex,OA-TIAB-07,10.3390/bdcc9080193,,Survey on the Role of Mechanistic Interpretability in Generative AI,2025
+RAW-0603,RAW-0219,S0213,exact_doi,OpenAlex,OA-TIAB-04,10.1007/s43681-026-01480-x,,Cyberlens: taxonomy-mapped sparse autoencoders for cybersecurity interpretability of open-weight language models,2026
+RAW-1455,RAW-1359,S0588,exact_doi,OpenAlex,OA-FT-02,10.1145/3744916.3773210,,Repairing LLM Executions for Secure Automatic Programming,2026
+RAW-1412,RAW-0468,S0846,exact_doi,OpenAlex,OA-FT-01,10.4230/lipics.esem.2026.70,2607.10221,Which Neurons Detect Malicious Code? A Probing Study of LLM Security Knowledge,2026
+RAW-1472,RAW-0468,S0846,exact_doi,OpenAlex,OA-FT-02,10.4230/lipics.esem.2026.70,2607.10221,Which Neurons Detect Malicious Code? A Probing Study of LLM Security Knowledge,2026
+RAW-1278,RAW-1118,S0418,exact_doi,OpenAlex,OA-TIAB-08,10.1007/978-3-032-39882-6_39,,LLM-Lobotomy: A Representation Engineering Framework for LLM Behavioral Steering,2026
+RAW-0922,RAW-0054,S0881,exact_doi,OpenAlex,OA-TIAB-06,10.48550/arxiv.2509.00373,2509.00373,Activation Steering Meets Preference Optimization: Defense Against Jailbreaks in Vision Language Models,2025
+RAW-0936,RAW-0648,S0013,exact_doi,OpenAlex,OA-TIAB-06,10.1145/3770855.3818109,,A Geometric Information Bottleneck for Activation Steering,2026
+RAW-1144,RAW-1014,S0740,exact_doi,OpenAlex,OA-TIAB-07,10.18653/v1/2026.trustnlp-main.51,2606.22686,The Geometry of Refusal: Linear Instability in Safety-Aligned LLMs,2026
+RAW-1006,RAW-0184,S0073,exact_doi,OpenAlex,OA-TIAB-06,10.48550/arxiv.2506.07022,2506.07022,AlphaSteer: Learning Refusal Steering with Principled Null-Space Constraint,2026
+RAW-0970,RAW-0181,S1070,exact_doi,OpenAlex,OA-TIAB-06,10.1109/cvpr52734.2025.02787,2411.16721,Steering Away from Harm: An Adaptive Approach to Defending Vision Language Model Against Jailbreaks,2025
+RAW-1326,RAW-1159,S1183,exact_doi,OpenAlex,OA-TIAB-08,10.52202/079017-3152,2406.04331,PaCE: Parsimonious Concept Engineering for Large Language Models,2024
+RAW-1272,RAW-0039,S0966,exact_doi,OpenAlex,OA-TIAB-08,10.48550/arxiv.2504.19483,2504.19483,Improving Reasoning Performance in Large Language Models via Representation Engineering,2025
+RAW-1366,RAW-0486,S0638,exact_doi,OpenAlex,OA-FT-01,10.1109/eurosp68448.2026.00049,2603.11212,Security-by-Design for LLM-Based Code Generation: Leveraging Internal Representations for Concept-Driven Steering Mechanisms,2026
+RAW-1500,RAW-0486,S0638,exact_doi,OpenAlex,OA-FT-02,10.1109/eurosp68448.2026.00049,2603.11212,Security-by-Design for LLM-Based Code Generation: Leveraging Internal Representations for Concept-Driven Steering Mechanisms,2026
+RAW-1457,RAW-1415,S0628,exact_doi,OpenAlex,OA-FT-02,10.1145/3832141,2604.19031,SAGE: Signal-Amplified Guided Embeddings for Vulnerability Detection,2026
+RAW-0765,RAW-0192,S0689,exact_doi,OpenAlex,OA-TIAB-04,10.18653/2026.emnlp-main.2508,2609.06289,Steering Geometry: Validating Human Value Geometry in LLM Steering Space,2026
+RAW-1459,RAW-0291,S0704,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2603.03031,2603.03031,Step-Level Sparse Autoencoder for Reasoning Process Interpretation,2026
+RAW-0954,RAW-0805,S0173,exact_doi,OpenAlex,OA-TIAB-06,10.18653/v1/2026.acl-long.1206,2604.12359,Compiling Activation Steering into Weights via Null-Space Constraints for Stealthy Backdoors,2026
+RAW-1276,RAW-0224,S0456,exact_doi,OpenAlex,OA-TIAB-08,10.23919/date69613.2026.11539088,2601.13015,MeltRTL: Multi-Expert LLMs with Inference-time Intervention for RTL Code Generation,2026
+RAW-1306,RAW-0301,S0694,exact_doi,OpenAlex,OA-TIAB-08,10.18653/v1/2026.eacl-long.268,2602.06256,Steering Safely or Off a Cliff? Rethinking Specificity and Robustness in Inference-Time Interventions,2026
+RAW-0929,RAW-0008,S0043,exact_doi,OpenAlex,OA-TIAB-06,10.48550/arxiv.2510.04309,2510.04309,Activation Steering with a Feedback Controller,2026
+RAW-1138,RAW-0095,S0128,exact_doi,OpenAlex,OA-TIAB-07,10.18653/2026.findings-emnlp.1776,2608.30319,Beyond Token-Level Guidance: Inference-Time Alignment of Specialized LLMs via Cross-Family Representation Steering,2026
+RAW-1379,RAW-0095,S0128,exact_doi,OpenAlex,OA-FT-01,10.18653/2026.findings-emnlp.1776,2608.30319,Beyond Token-Level Guidance: Inference-Time Alignment of Specialized LLMs via Cross-Family Representation Steering,2026
+RAW-0702,RAW-0084,S0422,exact_doi,OpenAlex,OA-TIAB-04,10.48550/arxiv.2604.19018,2604.19018,Local Linearity of LLMs Enables Activation Steering via Model-Based Linear Optimal Control,2026
+RAW-1509,RAW-1363,S0384,exact_doi,OpenAlex,OA-FT-02,10.18653/2026.emnlp-main.923,2608.30025,Interpreting and Steering for Safe and Correct Code Generation,2026
+RAW-1474,RAW-1397,S0796,exact_doi,OpenAlex,OA-FT-02,10.18653/v1/2026.acl-long.1402,2605.00842,Understanding Emergent Misalignment via Feature Superposition Geometry,2026
+RAW-1267,RAW-1111,S1119,exact_doi,OpenAlex,OA-TIAB-08,10.18653/v1/2024.acl-long.572,2312.15997,Aligning Large Language Models with Human Preferences through Representation Engineering,2024
+RAW-0878,RAW-0013,S0701,exact_doi,OpenAlex,OA-TIAB-05,10.18653/2026.findings-emnlp.2040,2606.05958,Steering Vectors are an Adversarial Attack Surface,2026
+RAW-1013,RAW-0013,S0701,exact_doi,OpenAlex,OA-TIAB-06,10.18653/2026.findings-emnlp.2040,2606.05958,Steering Vectors are an Adversarial Attack Surface,2026
+RAW-1560,RAW-0524,S1251,exact_doi,OpenAlex,OA-FT-02,10.1145/3610228,2304.00485,Graph Mining for Cybersecurity: A Survey,2023
+RAW-1001,RAW-0848,S0745,exact_doi,OpenAlex,OA-TIAB-06,10.18653/2026.emnlp-main.1553,,The Persona-Switch Jailbreak Backdoor in LLMs: From Payload Retrieval to Trigger-Gated Persona-State Selection,2026
+RAW-1330,RAW-1134,S0981,exact_doi,OpenAlex,OA-TIAB-08,10.1609/aaai.v39i26.34937,2406.08124,LEGEND: Leveraging Representation Engineering to Annotate Safety Margin for Preference Datasets,2025
+RAW-0663,RAW-0393,S1284,exact_doi,OpenAlex,OA-TIAB-04,10.1142/s021964922250071x,,A Hybrid Detection System for DDoS Attacks Based on Deep Sparse Autoencoder and Light Gradient Boost Machine,2022
+RAW-0999,RAW-0187,S0364,exact_doi,OpenAlex,OA-TIAB-06,10.1145/3797136,,InDe-LLM: Defending against Jailbreak Attacks in LLM-Powered Systems via Intention Disentangling,2026
+RAW-1263,RAW-0248,S1200,exact_doi,OpenAlex,OA-TIAB-08,10.1609/aaai.v38i19.30160,2312.15033,Sparsity-Guided Holistic Explanation for LLMs with Interpretable Inference-Time Intervention,2024
+RAW-1117,RAW-1051,S1034,exact_doi,OpenAlex,OA-TIAB-07,10.18653/v1/2025.acl-long.1173,,Representation Bending for Large Language Model Safety,2025
+RAW-1520,RAW-1388,S0693,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2507.16795,2507.16795,Steering Out-of-Distribution Generalization with Concept Ablation Fine-Tuning,2026
+RAW-1063,RAW-0185,S0585,exact_doi,OpenAlex,OA-TIAB-06,10.63317/2zypcp2r538o,2512.16602,Refusal Steering: Fine-grained Control over LLM Refusal Behaviour for Sensitive Topics,2026
+RAW-1147,RAW-1026,S1084,exact_doi,OpenAlex,OA-TIAB-07,10.48550/arxiv.2502.17420,2502.17420,The Geometry of Refusal in Large Language Models: Concept Cones and Representational Independence,2025
+RAW-1321,RAW-1026,S1084,exact_doi,OpenAlex,OA-TIAB-08,10.48550/arxiv.2502.17420,2502.17420,The Geometry of Refusal in Large Language Models: Concept Cones and Representational Independence,2025
+RAW-1016,RAW-0006,S0081,exact_doi,OpenAlex,OA-TIAB-06,10.18653/v1/2026.findings-acl.544,2603.24543,Analysing the Safety Pitfalls of Steering Vectors,2026
+RAW-1466,RAW-1367,S0524,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2506.19823,2506.19823,Persona Features Control Emergent Misalignment,2026
+RAW-1189,RAW-0855,S0113,exact_doi,OpenAlex,OA-TIAB-07,10.18653/2026.aacl-long.74,2609.05794,Bait-and-Recover: Poisoning Internal Refusal Signals to Defend LLMs against White-Box Editing Jailbreaks,2026
+RAW-0614,RAW-0254,S0766,exact_doi,OpenAlex,OA-TIAB-04,10.18653/v1/2026.findings-acl.1298,2604.18756,Towards Understanding the Robustness of Sparse Autoencoders,2026
+RAW-1106,RAW-0072,S1116,exact_doi,OpenAlex,OA-TIAB-07,10.52202/079017-4010,2404.13752,Adversarial Representation Engineering: A General Model Editing Framework for Large Language Models,2024
+RAW-1280,RAW-0072,S1116,exact_doi,OpenAlex,OA-TIAB-08,10.52202/079017-4010,2404.13752,Adversarial Representation Engineering: A General Model Editing Framework for Large Language Models,2024
+RAW-1293,RAW-0101,S1096,exact_doi,OpenAlex,OA-TIAB-08,10.18653/v1/2025.acl-long.339,,Unlocking General Long Chain-of-Thought Reasoning Capabilities of Large Language Models via Representation Engineering,2025
+RAW-1543,RAW-1419,S0129,exact_doi,OpenAlex,OA-FT-02,10.1145/3820356.3820357,2608.14797,Beyond Tokens: A Survey on Decoding Methods for Large Language and Vision-Language Models,2026
+RAW-0611,RAW-0226,S0988,exact_doi,OpenAlex,OA-TIAB-04,10.1109/icmi65310.2025.11141214,,Malware Detection in Internet of Things Devices Through the Utilization of Deep Sparse Autoencoders and Signal Processing Methods,2025
+RAW-1356,RAW-1131,S0965,exact_doi,OpenAlex,OA-TIAB-08,10.18653/v1/2025.emnlp-main.1430,2506.11938,Improving Large Language Model Safety with Contrastive Representation Learning,2025
+RAW-0860,RAW-0763,S0296,exact_doi,OpenAlex,OA-TIAB-05,10.4018/979-8-3373-8252-4.ch011,,Explainable and Transparent AI Architectures,2026
+RAW-0164,RAW-0160,S1231,normalized_title,OpenAlex,OA-TIAB-01,10.31857/s0002338823030101,,Analytical Quasi-Optimal Algorithm for the Programmed Control of the Angular Motion of a Spacecraft,2023
+RAW-1325,RAW-0092,S0405,normalized_title,OpenAlex,OA-TIAB-08,,,Latent Fact-Checking: Detecting Misinformation Through Activation Engineering,2026
+RAW-0691,RAW-0518,S0742,normalized_title,OpenAlex,OA-TIAB-04,,,The Hidden Geometry of Safety: Mapping Latent Safety Representations and Real-Time Activation Steering in Large Language Models,2026
+RAW-0088,RAW-0092,S0405,normalized_title,OpenAlex,OA-TIAB-01,10.1007/978-3-032-39882-6_44,2608.06417,Latent Fact-Checking: Detecting Misinformation Through Activation Engineering,2026
+RAW-0629,RAW-0303,S1352,exact_doi,OpenAlex,OA-TIAB-04,10.1007/s12652-021-03077-0,,Network intrusion detection using sparse autoencoder with swish-PReLU activation Model,2021
+RAW-0632,RAW-0294,S0280,exact_doi,OpenAlex,OA-TIAB-04,10.1007/s10586-026-06018-8,,Enhanced android adware detection using optimized catboost and sparse autoencoder,2026
+RAW-0862,RAW-0797,S1366,exact_doi,OpenAlex,OA-TIAB-05,10.1016/j.comnet.2021.107819,,SP2F: A secured privacy-preserving framework for smart agricultural Unmanned Aerial Vehicles,2021
+RAW-0980,RAW-0068,S0776,exact_doi,OpenAlex,OA-TIAB-06,10.1007/978-3-032-38410-2_19,,TransAegis: Cross-Lingual Representation Steering-Based Low Resource Language Jailbreak Defense,2026
+RAW-1125,RAW-0068,S0776,exact_doi,OpenAlex,OA-TIAB-07,10.1007/978-3-032-38410-2_19,,TransAegis: Cross-Lingual Representation Steering-Based Low Resource Language Jailbreak Defense,2026
+RAW-1312,RAW-0380,S0295,exact_doi,OpenAlex,OA-TIAB-08,10.1007/978-981-92-2862-1_14,,EvidITI: Enhancing RAG Robustness Through Inference-Time Intervention on Evidence-Seeking Attention Heads,2026
+RAW-1323,RAW-0092,S0405,normalized_title,OpenAlex,OA-TIAB-08,10.1007/978-3-032-39882-6_44,2608.06417,Latent Fact-Checking: Detecting Misinformation Through Activation Engineering,2026
+RAW-1101,RAW-0905,S0440,exact_doi,OpenAlex,OA-TIAB-06,10.5281/zenodo.24061948,,Mechanistic and Behavioral Failure Modes in AI Alignment: SPLADE/DeBERTa Bypass via H2M Collusion and Semasiographic Evasion,2026
+RAW-1095,NONE_INVALID_TITLE,,empty_or_invalid_title,OpenAlex,OA-TIAB-06,10.5281/zenodo.20502622,,大语言模型中表征几何的对立:常规推理的线性主轴与安全对齐的碎片化结构,2026
+RAW-1352,RAW-1164,S0288,exact_doi,OpenAlex,OA-TIAB-08,10.5282/edoc.37584,,Evaluating and mitigating misalignment in language models,2026
+RAW-1583,RAW-0475,S0517,exact_doi,OpenAlex,OA-FT-02,10.5281/zenodo.19223165,,Orthogonal Probing and LLM Auditing: An Empirical Study of Changing Audit Questions,2026
+RAW-1000,RAW-0827,S0581,exact_doi,OpenAlex,OA-TIAB-06,10.20944/preprints202607.0139.v1,,"Refusal as a Broken Symmetry: Mechanistic Interpretability of Output-Policy Capture Across Jailbreak, Hypnosis, and Vaśīkaraṇa",2026
+RAW-0643,RAW-0400,S0873,exact_doi,OpenAlex,OA-TIAB-04,10.58532/nbennurfcs10n1,,A HYBRIDINTELLIGENT DEEP LEARNING APPROACH BASED ON DENOISING SPARSE AUTOENCODER FOR MALICIOUS URL DETECTION,2025
+RAW-0819,RAW-0615,S0382,exact_doi,OpenAlex,OA-TIAB-05,10.62311/nesx/rb7jy-978-81-689790-3-1,,"Interpretable Agentic Intelligence and Adversarial Prompt Security: Tool-Use Governance, Sparse Autoencoders and Cyber-Resilient AI Systems",2026
+RAW-0689,RAW-0253,S0060,exact_doi,OpenAlex,OA-TIAB-04,10.62311/nesx/rb5jy-978-81-689653-4-8,,Agentic AI TRiSM with Sparse-Autoencoder Interpretability for Secure Tool-Use Policy Learning and Indirect Prompt-Injection Defence,2026
+RAW-0804,RAW-0253,S0060,exact_doi,OpenAlex,OA-TIAB-05,10.62311/nesx/rb5jy-978-81-689653-4-8,,Agentic AI TRiSM with Sparse-Autoencoder Interpretability for Secure Tool-Use Policy Learning and Indirect Prompt-Injection Defence,2026
+RAW-1462,RAW-0391,S0792,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2611.08438,2611.08438,Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety,2026
+RAW-0877,RAW-0149,S0816,exact_doi,OpenAlex,OA-TIAB-05,10.48550/arxiv.2603.06588,2603.06588,vLLM Hook v1: A Plug-in for Programming Model Internals on vLLM,2026
+RAW-0692,RAW-0060,S0647,exact_doi,OpenAlex,OA-TIAB-04,10.48550/arxiv.2608.23873,2608.23873,Semantic Overlays: Mitigating Prompt Injection with Annotations Beyond Tokens and Steering Vectors,2026
+RAW-0983,RAW-0124,S0322,exact_doi,OpenAlex,OA-TIAB-06,10.48550/arxiv.2604.23130,2604.23130,From Concept-Aligned Tokens to Vulnerable Features: Mechanistic Localization of Jailbreaks,2026
+RAW-0897,RAW-0147,S0862,exact_doi,OpenAlex,OA-TIAB-05,10.48550/arxiv.2604.03870,2604.03870,Your Agent is More Brittle Than You Think: Uncovering Indirect Injection Vulnerabilities in Agentic LLMs,2026
+RAW-1186,RAW-0147,S0862,exact_doi,OpenAlex,OA-TIAB-07,10.48550/arxiv.2604.03870,2604.03870,Your Agent is More Brittle Than You Think: Uncovering Indirect Injection Vulnerabilities in Agentic LLMs,2026
+RAW-1463,RAW-0366,S0451,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2607.07903,2607.07903,Mechanistic Interpretability of LLM Jailbreaks via Internal Attribution Graphs,2026
+RAW-0810,RAW-0075,S0687,exact_doi,OpenAlex,OA-TIAB-05,10.48550/arxiv.2610.35043,2610.35043,"Steering for Safety, Hijacking for Profit: Trojan Threats in the LLM Activation Steering Supply Chain",2026
+RAW-1460,RAW-0321,S0621,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2611.29936,2611.29936,SAEPO: Sparse-Autoencoder-Guided Credit Assignment for Policy Optimization,2026
+RAW-1594,RAW-1358,S0041,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2606.08682,2606.08682,Activation Steering Induces Emergent Misalignment: Steering Vector Construction and Comprehensive Evaluation,2026
+RAW-1083,NONE_INVALID_TITLE,,empty_or_invalid_title,OpenAlex,OA-TIAB-06,10.5281/zenodo.20119518,,"Τοπολογική Μηχανική της Πολυτονικής Ευθυγράμμισης: Διανυσματική Ακύρωση, Ηθική Δρομολόγηση και Σημασιολογική Ανοσία σε Αρχιτεκτονικές MoE.",2026
+RAW-1304,RAW-1116,S0831,exact_doi,OpenAlex,OA-TIAB-08,10.48550/arxiv.2609.34771,2609.34771,When Do Model Internals Help? Exploring the Role of Representation Engineering in LLM Safety,2026
+RAW-0971,RAW-0707,S0320,exact_doi,OpenAlex,OA-TIAB-06,10.25781/kaust-4w76r,,From Abliteration to Fortification: Controlling Safety Behaviors in Language Models via Fine-tuning and Static Interventions,2026
+RAW-1162,RAW-0884,S0024,exact_doi,OpenAlex,OA-TIAB-07,10.48550/arxiv.2605.20266,2605.20266,"A Survey of Large Audio Language Models: Generalization, Trustworthiness, and Outlook",2026
+RAW-0833,RAW-0828,S0155,normalized_title,OpenAlex,OA-TIAB-05,10.48448/n912-sa78,,Clean-Label Physical Backdoor Attacks with Data Distillation,2026
+RAW-1465,RAW-0255,S0328,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2611.28153,2611.28153,From Observation to Explanation: Mechanistic Interpretability of LLM-Generated Code for Principled Repair,2026
+RAW-1527,RAW-0148,S0821,exact_doi,OpenAlex,OA-FT-02,10.20944/preprints202611.2644.v1,,Weight-Space Programming with Large Language Models: A Survey,2026
+RAW-1541,RAW-1390,S0032,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2605.17413,2605.17413,Ablating Safety: Mechanisms for Removing Alignment in Language Models for Security Applications,2026
+RAW-0991,RAW-0728,S0305,exact_doi,OpenAlex,OA-TIAB-06,10.1145/3843782.3844661,,Fairness Guardrails for Autonomous Agents: A Trustworthiness-by-Design Vision from Social Cybersecurity,2026
+RAW-0942,RAW-0021,S0679,exact_doi,OpenAlex,OA-TIAB-06,10.48550/arxiv.2602.09870,2602.09870,Steer2Edit: From Activation Steering to Component-Level Editing,2026
+RAW-1230,RAW-0021,S0679,exact_doi,OpenAlex,OA-TIAB-07,10.48550/arxiv.2602.09870,2602.09870,Steer2Edit: From Activation Steering to Component-Level Editing,2026
+RAW-1017,RAW-1015,S0549,normalized_title,OpenAlex,OA-TIAB-06,10.48448/x5hh-1n30,,Probing the Safety Robustness of LLMs in Latent Space,2026
+RAW-0641,RAW-0335,S0080,exact_doi,OpenAlex,OA-TIAB-04,10.21203/rs.3.rs-8908567/v1,,An Intelligent Stacked Autoencoder Framework for Android Malware Detection: Static Analysis Empowering Cybersecurity,2026
+RAW-1181,RAW-0186,S0717,exact_doi,OpenAlex,OA-TIAB-07,10.21203/rs.3.rs-9912990/v1,,Surgical Weight Injection for Capability-Targeted Editing of Aligned Large Language Models,2026
+RAW-1425,RAW-0186,S0717,exact_doi,OpenAlex,OA-FT-01,10.21203/rs.3.rs-9912990/v1,,Surgical Weight Injection for Capability-Targeted Editing of Aligned Large Language Models,2026
+RAW-1071,RAW-1069,S0512,normalized_title,OpenAlex,OA-TIAB-06,10.48550/arxiv.2607.08883,2607.08883,Optimizing Against Safety Representations: Activation-Guided Adversarial Suffixes and the Geometry of Refusal,2026
+RAW-1191,RAW-0871,S0729,exact_doi,OpenAlex,OA-TIAB-07,10.5281/zenodo.22995853,,"The Adversarial Frontier of Agentic AI: OS-Level Threats, Byzantine Amplification, and Latent Space Interventions (Vol-II)",2026
+RAW-1194,RAW-0870,S0059,exact_doi,OpenAlex,OA-TIAB-07,10.5281/zenodo.22992489,,Agentic AI Threats and Security Vol 2,2026
+RAW-0943,RAW-0386,S0810,exact_doi,OpenAlex,OA-TIAB-06,10.48550/arxiv.2607.01859,2607.01859,Using Mechanistic Interpretability to Attack the Multilingual Gap in Safety Alignment,2026
+RAW-0634,RAW-0619,S1001,normalized_title,OpenAlex,OA-TIAB-04,10.48448/xtcc-8n05,,Model Unlearning via Sparse Autoencoder Subspace Guided Projections,2025
+RAW-0651,RAW-0756,S0316,exact_arxiv_id,OpenAlex,OA-TIAB-04,10.48550/arxiv.2610.04283,2610.04283,First-Order Steering: Translating Weight Adaptation into Activation Steering,2026
+RAW-1350,RAW-0099,S0945,exact_doi,OpenAlex,OA-TIAB-08,10.48550/arxiv.2508.11272,2508.11272,Enhancing Supervised Composed Image Retrieval via Reasoning-Augmented Representation Engineering,2025
+RAW-0808,RAW-0805,S0173,normalized_title,OpenAlex,OA-TIAB-05,10.48448/28n2-7977,,Compiling Activation Steering into Weights via Null-Space Constraints for Stealthy Backdoors,2026
+RAW-0964,RAW-0805,S0173,normalized_title,OpenAlex,OA-TIAB-06,10.48448/28n2-7977,,Compiling Activation Steering into Weights via Null-Space Constraints for Stealthy Backdoors,2026
+RAW-1450,RAW-0201,S0991,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2510.02917,2510.02917,Mechanistic Interpretability of Code Correctness in LLMs via Sparse Autoencoders,2025
+RAW-0951,RAW-0002,S0859,exact_doi,OpenAlex,OA-TIAB-06,10.18653/2026.findings-aacl.240,2601.08441,YaPO: Learnable Sparse Activation Steering Vectors for Domain Adaptation,2026
+RAW-0801,RAW-0041,S0194,exact_doi,OpenAlex,OA-TIAB-05,10.48550/arxiv.2609.36570,2609.36570,CounterSteer: Suppressing Indirect Prompt Injection with Activation Steering,2026
+RAW-1337,RAW-1157,S1209,exact_doi,OpenAlex,OA-TIAB-08,10.48550/arxiv.2401.16332,2401.16332,Tradeoffs Between Alignment and Helpfulness in Language Models with Steering Methods,2024
+RAW-0699,RAW-0083,S0076,exact_doi,OpenAlex,OA-TIAB-04,10.48550/arxiv.2603.10080,2603.10080,Amnesia: Adversarial Semantic Layer Specific Activation Steering in Large Language Models,2026
+RAW-0957,RAW-0083,S0076,exact_doi,OpenAlex,OA-TIAB-06,10.48550/arxiv.2603.10080,2603.10080,Amnesia: Adversarial Semantic Layer Specific Activation Steering in Large Language Models,2026
+RAW-0328,RAW-0301,S0694,normalized_title,OpenAlex,OA-TIAB-02,10.48448/cgc9-qm05,,Steering Safely or Off a Cliff? Rethinking Specificity and Robustness in Inference-Time Interventions,2026
+RAW-1311,RAW-0301,S0694,normalized_title,OpenAlex,OA-TIAB-08,10.48448/cgc9-qm05,,Steering Safely or Off a Cliff? Rethinking Specificity and Robustness in Inference-Time Interventions,2026
+RAW-1087,RAW-1073,S0655,normalized_title,OpenAlex,OA-TIAB-06,10.48448/t9aq-j125,,Silenced Biases: The Dark Side LLMs Learned to Refuse,2026
+RAW-1160,RAW-1156,S0578,normalized_title,OpenAlex,OA-TIAB-07,10.48448/s6zc-q184,,Reducing the Scope of Language Models,2026
+RAW-0996,RAW-0070,S0726,exact_doi,OpenAlex,OA-TIAB-06,10.5281/zenodo.19355057,,TEL-OS v3.0: Inference-Time Jailbreak Defense via Spherical Representation Steering,2026
+RAW-1130,RAW-0070,S0726,exact_doi,OpenAlex,OA-TIAB-07,10.5281/zenodo.19355057,,TEL-OS v3.0: Inference-Time Jailbreak Defense via Spherical Representation Steering,2026
+RAW-0189,RAW-0188,S0245,normalized_title,OpenAlex,OA-TIAB-01,10.48448/wfrg-hx85,,DFKI-MLT at SemEval-2026 TASK 7: Steering Multilingual Models Towards Cultural Knowledge,2026
+RAW-1506,RAW-1378,S0432,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2610.25133,2610.25133,"Many Repairs, One Direction: Steering Code Models Toward Safer Cryptographic API Use",2026
+RAW-0696,RAW-0058,S0329,exact_doi,OpenAlex,OA-TIAB-04,10.52202/087202-0791,2604.01476,From Rebound to Remedy: Understanding and Mitigating Reward Hacking via Representation Engineering,2026
+RAW-1340,RAW-0058,S0329,exact_doi,OpenAlex,OA-TIAB-08,10.52202/087202-0791,2604.01476,From Rebound to Remedy: Understanding and Mitigating Reward Hacking via Representation Engineering,2026
+RAW-1180,RAW-0869,S0197,exact_doi,OpenAlex,OA-TIAB-07,10.5281/zenodo.20934112,,CPOS-H as a Layered Pre-LLM Execution Gate,2026
+RAW-0987,RAW-0370,S0441,exact_doi,OpenAlex,OA-TIAB-06,10.5281/zenodo.25091928,,Mechanistic Auditing of LLM Jailbreak Vulnerabilities: Isolating Refusal and Bypass Subspaces via Activation Patching and Steering Tensors,2026
+RAW-0915,RAW-0017,S1154,exact_doi,OpenAlex,OA-TIAB-06,10.48550/arxiv.2411.02631,2411.02631,Extracting Unlearned Information from LLMs with Activation Steering,2024
+RAW-0091,RAW-1328,S1080,normalized_title,OpenAlex,OA-TIAB-01,10.48448/4ncf-2s23,,Temporal Alignment of Time Sensitive Facts with Activation Engineering,2025
+RAW-1331,RAW-1328,S1080,normalized_title,OpenAlex,OA-TIAB-08,10.48448/4ncf-2s23,,Temporal Alignment of Time Sensitive Facts with Activation Engineering,2025
+RAW-0356,RAW-0332,S0222,normalized_title,OpenAlex,OA-TIAB-02,10.48448/hqp3-8z15,,Deciphering Cultural Representations in Large Language Models via Sparse Autoencoders,2026
+RAW-1077,RAW-1067,S0911,normalized_title,OpenAlex,OA-TIAB-06,10.48448/sdb0-0h72,,Breaking Bad Tokens: Detoxification of LLMs Using Sparse Autoencoders,2025
+RAW-0415,RAW-0413,S0230,normalized_title,OpenAlex,OA-TIAB-03,10.48448/7aen-ce97,,DeepGuard: Secure Code Generation via Multi-Layer Semantic Aggregation,2026
+RAW-0057,RAW-0053,S0547,normalized_title,OpenAlex,OA-TIAB-01,10.48448/34xh-9s51,,Probing Bias Formation in Medical LLMs through Activation Steering,2026
+RAW-1045,RAW-1044,S0241,normalized_title,OpenAlex,OA-TIAB-06,10.48448/qhbs-1r89,,Detecting What Queries Seek: Steering LLM Safety with FFN Output Activation Monitoring,2026
+RAW-1078,RAW-0837,S0653,exact_doi,OpenAlex,OA-TIAB-06,10.48550/arxiv.2606.07963,2606.07963,Shared Latent Structures Enable Unified Backdoor Detection and Mitigation in LLMs,2026
+RAW-0750,RAW-0150,S0165,exact_doi,OpenAlex,OA-TIAB-04,10.48550/arxiv.2609.39902,2609.39902,CodeMimicry: Exploiting Safety Generalization Lag in Large Language Models via Structured Code Completion,2026
+RAW-1010,RAW-0150,S0165,exact_doi,OpenAlex,OA-TIAB-06,10.48550/arxiv.2609.39902,2609.39902,CodeMimicry: Exploiting Safety Generalization Lag in Large Language Models via Structured Code Completion,2026
+RAW-1050,RAW-0198,S0134,exact_doi,OpenAlex,OA-TIAB-06,10.48550/arxiv.2604.20945,2604.20945,Breaking Bad: Interpretability-Based Safety Audits of State-of-the-Art LLMs,2026
+RAW-1149,RAW-0198,S0134,exact_doi,OpenAlex,OA-TIAB-07,10.48550/arxiv.2604.20945,2604.20945,Breaking Bad: Interpretability-Based Safety Audits of State-of-the-Art LLMs,2026
+RAW-1297,RAW-1284,S0803,normalized_title,OpenAlex,OA-TIAB-08,10.48448/wrdz-pz02,,Unlocking Multilingual Reasoning Capability of LLMs and LVLMs through Representation Engineering,2026
+RAW-0830,RAW-0116,S1155,exact_doi,OpenAlex,OA-TIAB-05,10.48550/arxiv.2407.04108,2407.04108,Future Events as Backdoor Triggers: Investigating Temporal Vulnerabilities in LLMs,2024
+RAW-1115,RAW-0089,S0783,exact_doi,OpenAlex,OA-TIAB-07,10.48550/arxiv.2601.03300,2601.03300,TRYLOCK: Defense-in-Depth Against LLM Jailbreaks via Layered Preference and Representation Engineering,2026
+RAW-1301,RAW-0089,S0783,exact_doi,OpenAlex,OA-TIAB-08,10.48550/arxiv.2601.03300,2601.03300,TRYLOCK: Defense-in-Depth Against LLM Jailbreaks via Layered Preference and Representation Engineering,2026
+RAW-0854,RAW-0853,S1020,normalized_title,OpenAlex,OA-TIAB-05,10.48448/vv55-ma97,,Pre-training CLIP against Data Poisoning with Optimal Transport-based Matching and Alignment,2025
+RAW-0916,RAW-0055,S0686,exact_doi,OpenAlex,OA-TIAB-06,10.48550/arxiv.2602.04896,2602.04896,Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models,2026
+RAW-0948,RAW-0715,S0488,exact_doi,OpenAlex,OA-TIAB-06,10.48550/arxiv.2607.02714,2607.02714,Not All Refusals Are Equal: How Safety Alignment Fails Cybersecurity at Scale,2026
+RAW-1129,RAW-0098,S0492,exact_doi,OpenAlex,OA-TIAB-07,10.48550/arxiv.2612.27167,2612.27167,Object-side Representation Engineering: Social Representations and their Function in Large Language Models,2026
+RAW-1292,RAW-0098,S0492,exact_doi,OpenAlex,OA-TIAB-08,10.48550/arxiv.2612.27167,2612.27167,Object-side Representation Engineering: Social Representations and their Function in Large Language Models,2026
+RAW-1461,RAW-1382,S0251,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2605.29901,2605.29901,Dissecting the Black Box: Circuit-Level Analysis of LLM Vulnerability Detection,2026
+RAW-1179,RAW-1172,S0554,normalized_title,OpenAlex,OA-TIAB-07,10.48448/3chn-gq79,,Psychological Steering in LLMs: An Evaluation of Effectiveness and Trustworthiness,2026
+RAW-1324,RAW-1315,S1061,normalized_title,OpenAlex,OA-TIAB-08,10.48448/gv5p-0k43,,SHARP: Steering Hallucination in LVLMs via Representation Engineering,2025
+RAW-0920,RAW-0917,S0534,normalized_title,OpenAlex,OA-TIAB-06,10.48448/4tkx-p078,,PII Jailbreaking in LLMs via Activation Steering Reveals Personal Information Leakage,2026
+RAW-0272,RAW-0227,S1043,normalized_title,OpenAlex,OA-TIAB-02,10.48448/bq17-sx63,,Route Sparse Autoencoder to Interpret Large Language Models,2025
+RAW-1041,RAW-1034,S0123,normalized_title,OpenAlex,OA-TIAB-06,10.48448/t5ha-jp93,,"Beyond I’m Sorry, I Can’t: Dissecting Large-Language-Model Refusal",2026
+RAW-0108,RAW-0105,S1322,normalized_title,OpenAlex,OA-TIAB-01,10.48550/arxiv.2110.08444,2110.08444,Robust Adaptive Beamforming Maximizing the Worst-Case SINR over Distributional Uncertainty Sets for Random INC Matrix and Signal Steering Vector,2021
+RAW-0811,RAW-0268,S1048,exact_doi,OpenAlex,OA-TIAB-05,10.48550/arxiv.2507.00665,2507.00665,SAFER: Probing Safety in Reward Models with Sparse Autoencoder,2025
+RAW-1142,RAW-0944,S1207,exact_doi,OpenAlex,OA-TIAB-07,10.48550/arxiv.2410.01174,2410.01174,Towards Inference-time Category-wise Safety Steering for Large Language Models,2024
+RAW-1351,RAW-0944,S1207,exact_doi,OpenAlex,OA-TIAB-08,10.48550/arxiv.2410.01174,2410.01174,Towards Inference-time Category-wise Safety Steering for Large Language Models,2024
+RAW-1464,RAW-0678,S0509,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2612.16837,2612.16837,Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design,2026
+RAW-1476,RAW-1393,S0257,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2610.24118,2610.24118,Do LMs Know What Variables Do? Interpreting Code Representations via Variable Roles,2026
+RAW-0087,RAW-0069,S0144,normalized_title,OpenAlex,OA-TIAB-01,10.48448/2z48-b617,,Can Activation Steering Generalize Across Languages? A Study on Syllogistic Reasoning in Language Models,2026
+RAW-1369,RAW-0489,S0036,exact_doi,OpenAlex,OA-FT-01,10.48550/arxiv.2606.20225,2606.20225,Actionable Activation Directions for Detecting and Mitigating Emergent Misalignment Across Language Model Families,2026
+RAW-1302,RAW-1300,S0221,normalized_title,OpenAlex,OA-TIAB-08,10.48448/7mns-m279,,Debiasing Reward Models via Causally Motivated Inference-Time Intervention,2026
+RAW-0959,RAW-0939,S0885,normalized_title,OpenAlex,OA-TIAB-06,10.48448/pr7n-vs24,,AdaSteer: Your Aligned LLM is Inherently an Adaptive Jailbreak Defender,2025
+RAW-1126,RAW-1121,S0623,normalized_title,OpenAlex,OA-TIAB-07,10.48448/p2w8-ra16,,SafeConstellations: Mitigating Over-Refusals in LLMs Through Task-Aware Representation Steering,2026
+RAW-0806,RAW-0222,S0112,exact_doi,OpenAlex,OA-TIAB-05,10.48550/arxiv.2610.06049,2610.06049,Backdooring Sparse Autoencoders,2026
+RAW-1454,RAW-0222,S0112,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2610.06049,2610.06049,Backdooring Sparse Autoencoders,2026
+RAW-0671,RAW-0394,S0152,exact_doi,OpenAlex,OA-TIAB-04,10.48550/arxiv.2608.27504,2608.27504,Circuit Discovery Helps Detect LLM Jailbreaking: A Mechanistic Interpretability Study,2026
+RAW-0012,RAW-0006,S0081,normalized_title,OpenAlex,OA-TIAB-01,10.48448/wqym-5z84,,Analysing the Safety Pitfalls of Steering Vectors,2026
+RAW-1020,RAW-0006,S0081,normalized_title,OpenAlex,OA-TIAB-06,10.48448/wqym-5z84,,Analysing the Safety Pitfalls of Steering Vectors,2026
+RAW-1217,RAW-0022,S0874,exact_doi,OpenAlex,OA-TIAB-07,10.48550/arxiv.2507.09508,2507.09508,A Mixture of Linear Corrections Generates Secure Code,2025
+RAW-1360,RAW-0022,S0874,exact_doi,OpenAlex,OA-FT-01,10.48550/arxiv.2507.09508,2507.09508,A Mixture of Linear Corrections Generates Secure Code,2025
+RAW-0986,RAW-0981,S0075,normalized_title,OpenAlex,OA-TIAB-06,10.48448/tpma-4a68,,Always Refuse: Steering LLMs Against Jailbreaks with Contrastive Activations (Student Abstract),2026
+RAW-1285,RAW-0079,S0944,exact_doi,OpenAlex,OA-TIAB-08,10.63337/term.2025.43286,,Enhancing Reasoning in LLMs through Contrastive Estimation and Representation Engineering,2025
+RAW-1108,RAW-0025,S1190,exact_doi,OpenAlex,OA-TIAB-07,10.48550/arxiv.2401.06824,2401.06824,Revisiting Jailbreaking for Large Language Models: A Representation Engineering Perspective,2024
+RAW-1265,RAW-0025,S1190,exact_doi,OpenAlex,OA-TIAB-08,10.48550/arxiv.2401.06824,2401.06824,Revisiting Jailbreaking for Large Language Models: A Representation Engineering Perspective,2024
+RAW-0966,RAW-0960,S0072,normalized_title,OpenAlex,OA-TIAB-06,10.48448/kjkv-hn83,,AlignTree: Efficient Defense Against LLM Jailbreak Attacks,2026
+RAW-0934,RAW-0932,S0905,normalized_title,OpenAlex,OA-TIAB-06,10.48448/0t2w-3n89,,Beyond Surface Alignment: Rebuilding LLMs Safety Mechanism via Probabilistically Ablating Refusal Direction,2025
+RAW-1551,RAW-1387,S0033,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2608.18093,2608.18093,Abliteration Mitigation via Refusal Aliases,2026
+RAW-0967,RAW-0881,S0901,exact_doi,OpenAlex,OA-TIAB-06,10.18653/v1/2025.ijcnlp-tutorials.5,,"Beyond Guardrails: Advanced Safety for Large Language Models — Monolingual, Multilingual and Multimodal Frontiers",2025
+RAW-1413,RAW-0191,S0360,exact_doi,OpenAlex,OA-FT-01,10.48550/arxiv.2609.10123,2609.10123,"If It's Not Buggy, Don't Fix It: On the Dynamics of Iterative Bug-fixing with LLMs",2026
+RAW-0283,RAW-0307,S0448,normalized_title,OpenAlex,OA-TIAB-02,10.5281/zenodo.19836470,,Mechanistic Interpretability of Antibody Language Models Using SAEs,2026
+RAW-0320,RAW-0287,S0103,normalized_title,OpenAlex,OA-TIAB-02,10.48448/e33y-9z02,,AudioSAE: Towards Understanding of Audio-Processing Models with Sparse AutoEncoders,2026
+RAW-1357,RAW-1355,S0790,normalized_title,OpenAlex,OA-TIAB-08,10.48448/nc4j-fy46,,Uncovering Sentiment Analysis Circuit in Large Language Model,2026
+RAW-0979,RAW-0975,S0315,normalized_title,OpenAlex,OA-TIAB-06,10.48448/jyr3-9776,,FinHarmBench: Financial Jailbreak Benchmark and Unsupervised Safety Fine-Tuning via Refusal Steering Distillation,2026
+RAW-1298,RAW-0016,S0765,exact_doi,OpenAlex,OA-TIAB-08,10.48550/arxiv.2606.06214,2606.06214,Towards the Readability of LLM-Generated Codes through Multitask Representation Engineering,2026
+RAW-1510,RAW-1391,S0323,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2602.04735,2602.04735,From Data to Behavior: Predicting Unintended Model Behaviors Before Training,2026
+RAW-1291,RAW-0101,S1096,normalized_title,OpenAlex,OA-TIAB-08,10.48550/arxiv.2503.11314,2503.11314,Unlocking General Long Chain-of-Thought Reasoning Capabilities of Large Language Models via Representation Engineering,2025
+RAW-1428,RAW-0605,S0259,exact_doi,OpenAlex,OA-FT-01,10.5281/zenodo.24358967,,Does Abliteration Change the Effect of Cybersecurity Fine-Tuning?,2026
+RAW-1052,RAW-1048,S0272,normalized_title,OpenAlex,OA-TIAB-06,10.48448/gm88-sr87,,Embracing Anisotropy: Turning Massive Activations into Interpretable Control Knobs for Large Language Models,2026
+RAW-0430,RAW-0422,S1218,normalized_title,OpenAlex,OA-TIAB-03,10.31979/etd.x52u-c7nb,,A Natural Language Processing Approach to Malware Classification,2023
+RAW-1136,RAW-0043,S0876,exact_doi,OpenAlex,OA-TIAB-07,10.48550/arxiv.2507.02956,2507.02956,A Representation Engineering Perspective on the Effectiveness of Multi-Turn Jailbreaks,2025
+RAW-1317,RAW-0043,S0876,exact_doi,OpenAlex,OA-TIAB-08,10.48550/arxiv.2507.02956,2507.02956,A Representation Engineering Perspective on the Effectiveness of Multi-Turn Jailbreaks,2025
+RAW-1296,RAW-1128,S1265,exact_doi,OpenAlex,OA-TIAB-08,10.48550/arxiv.2310.01405,2310.01405,Representation Engineering: A Top-Down Approach to AI Transparency,2023
+RAW-1282,RAW-0052,S1202,exact_doi,OpenAlex,OA-TIAB-08,10.48550/arxiv.2410.16314,2410.16314,Steering Large Language Models using Conceptors: Improving Addition-Based Activation Engineering,2024
+RAW-0516,RAW-0509,S1364,normalized_title,OpenAlex,OA-TIAB-03,10.5040/9798216423164,,"Shadow Warfare: Cyberwar Policy in the United States, Russia and China",2021
+RAW-0845,RAW-0843,S0148,normalized_title,OpenAlex,OA-TIAB-05,10.48448/29kw-6615,,Causal Reward Adjustment: Mitigating Reward Hacking in External Reasoning via Backdoor Correction,2026
+RAW-1133,RAW-1131,S0965,normalized_title,OpenAlex,OA-TIAB-07,10.48448/kktr-et38,,Improving Large Language Model Safety with Contrastive Representation Learning,2025
+RAW-0336,RAW-0333,S0744,normalized_title,OpenAlex,OA-TIAB-02,10.48448/sqxv-7j83,,The Mechanics of Interference: Defusing Distractors in RAG via Sparse Autoencoder Interventions,2026
+RAW-1364,RAW-0014,S0716,exact_doi,OpenAlex,OA-FT-01,10.48550/arxiv.2604.16697,2604.16697,Surgical Repair of Insecure Code Generation in LLMs,2026
+RAW-1458,RAW-0014,S0716,exact_doi,OpenAlex,OA-FT-02,10.48550/arxiv.2604.16697,2604.16697,Surgical Repair of Insecure Code Generation in LLMs,2026
+RAW-0635,RAW-0342,S1233,exact_doi,OpenAlex,OA-TIAB-04,10.48550/arxiv.2310.16270,2310.16270,Attention Lens: A Tool for Mechanistically Interpreting the Attention Head Information Retrieval Mechanism,2023
+RAW-1269,RAW-1112,S1035,exact_doi,OpenAlex,OA-TIAB-08,10.48550/arxiv.2502.17601,2502.17601,Representation Engineering for Large-Language Models: Survey and Research Challenges,2025
+RAW-1333,RAW-0711,S0962,exact_doi,OpenAlex,OA-TIAB-08,10.48550/arxiv.2503.12722,2503.12722,Identifying Cooperative Personalities in Multi-agent Contexts through Personality Steering with Representation Engineering,2025
+RAW-1114,RAW-0081,S0410,exact_doi,OpenAlex,OA-TIAB-07,10.5281/zenodo.18359831,,Layer-Native Safety Clamping: Representation Engineering for Jailbreak-Resistant LLMs,2026
+RAW-1299,RAW-0081,S0410,exact_doi,OpenAlex,OA-TIAB-08,10.5281/zenodo.18359831,,Layer-Native Safety Clamping: Representation Engineering for Jailbreak-Resistant LLMs,2026
+RAW-0363,RAW-0383,S0449,normalized_title,OpenAlex,OA-TIAB-02,10.5281/zenodo.18012026,,Mechanistic Interpretability of Fine-Tuned Protein Language Models for Nanobody Thermostability Prediction,2025
+RAW-1295,RAW-1132,S0190,exact_doi,OpenAlex,OA-TIAB-08,10.2905/jrc.b09sy5g,,Conversational seeds for healthcare LLM auditing and contrast pairs for representation engineering,2026
+RAW-1238,RAW-0152,S0986,normalized_title,OpenAlex,OA-TIAB-07,,,"Lost in The Latent Space: Understanding, Auditing, and Evaluating Machine Learning Models for Code",2025
+RAW-1028,RAW-0779,S0397,normalized_title,OpenAlex,OA-TIAB-06,,,Kielimallien hakkerointi ehdollisella aktivaatio-ohjauksella,2026
+RAW-0290,RAW-0024,S0755,exact_doi,OpenAlex,OA-TIAB-02,10.13140/rg.2.2.15946.12486,,"The Verification Imperative: Mechanistic Interpretability, Activation Steering, National Security, and Strategic Vulnerabilities in Advanced AI Systems",2026
+RAW-0982,RAW-0637,S0841,exact_doi,OpenAlex,OA-TIAB-06,10.2139/ssrn.7447859,,"Where Does a VLM Refuse? Modality-entangled Safety Subspaces, Cross-Modal Abliteration, and Retained Offensive-cyber Capability",2026
+RAW-1140,RAW-0866,S0923,exact_doi,OpenAlex,OA-TIAB-07,10.2139/ssrn.5583050,2510.11837,Countermind: A Multi-Layered Security Architecture for Large Language Models,2025

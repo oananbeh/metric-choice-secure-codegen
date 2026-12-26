@@ -1,0 +1,73 @@
+number,key,basis,source,locator
+1,INC003,text,https://aclanthology.org/2026.acl-long.907.pdf,Table 1
+2,INC014,text,https://arxiv.org/html/2507.09508v1,Table 3
+3,INC001,context,https://arxiv.org/abs/2607.02714,Cited for context
+4,INC005,text,https://arxiv.org/html/2603.11212v1,Tables 4 and 10
+5,INC132,context,https://proceedings.neurips.cc/paper_files/paper/2024/file/97ca7168c2c333df5ea61ece3b3276e1-Paper-Conference.pdf#page=1,Cited for context
+6,S01,context,https://arxiv.org/abs/2502.19649v1,Cited for context
+7,S02,context,https://arxiv.org/abs/2502.17601v1,Cited for context
+8,S03,context,https://www.sciencedirect.com/science/article/pii/S157401372600119X,Cited for context
+9,S13,context,https://arxiv.org/abs/2404.02525,Cited for context
+10,S14,context,https://arxiv.org/abs/2502.07049,Cited for context
+11,S16,context,https://www.mdpi.com/2073-431x/15/4/226,Cited for context
+12,S15,context,https://arxiv.org/abs/2412.15004,Cited for context
+13,Sven,"title, authors and venue checked against OpenAlex or arXiv, December 23, 2026",https://doi.org/10.1145/3576915.3623175,cited for context
+14,SafeCoder,"title, authors and venue checked against OpenAlex or arXiv, December 23, 2026",https://arxiv.org/abs/2402.09497,cited for context
+15,CoSec,"title, authors and venue checked against OpenAlex or arXiv, December 23, 2026",https://doi.org/10.1145/3650212.3680371,cited for context
+16,CodeGuard,"title, authors and venue checked against OpenAlex or arXiv, December 23, 2026",https://arxiv.org/abs/2405.00218,cited for context
+17,Essay,context,https://gussand.github.io/posts/2026/06/mech-interp-for-security/,Cited for context
+18,S0716,text,https://arxiv.org/html/2604.16697v1,Table 6 and the paragraph on correctness penalties
+19,CwEval,text,https://arxiv.org/pdf/2501.08200,"Tables I and II, functional and joint estimates at 1, 10 and 50 draws"
+20,Dai,context only,https://tao.aisec.world/assets/pdf/ICSE26.pdf,"Abstract and evaluation design, simultaneous tests and analyzer dependence"
+21,Patir,context only,https://arxiv.org/abs/2606.25195,"Abstract, knowledge and application distinction"
+22,Zimmermann,"title, authors and venue checked against OpenAlex or arXiv, December 23, 2026",https://doi.org/10.1145/1595696.1595713,cited for context
+23,Turhan,"title, authors and venue checked against OpenAlex or arXiv, December 23, 2026",https://doi.org/10.1007/s10664-008-9103-7,cited for context
+24,Gulrajani,"title, authors and venue checked against OpenAlex or arXiv, December 23, 2026",https://openreview.net/forum?id=lQdXeXDoWtI,cited for context
+25,Petersen,"title, authors and venue checked against OpenAlex or arXiv, December 23, 2026",https://doi.org/10.1016/j.infsof.2015.03.007,cited for context
+26,Baltes,"title, authors and venue checked against OpenAlex or arXiv, December 23, 2026",https://arxiv.org/abs/2508.15503,cited for context
+27,SafeEdit,text,https://dl.acm.org/doi/pdf/10.1145/3832254?download=true,Table 8
+28,S0384,text,https://aclanthology.org/2026.emnlp-main.923.pdf,"Tables 3, 4, 9-12 and H.1-H.3"
+29,INC002,text,https://elhusseiniali.github.io/assets/pdf/papers/ICSE26_Repairing.pdf,InstructHumanEval comparison and clamping ablation
+30,S0432,text,https://arxiv.org/abs/2610.25133,Tables 13 and 14; appendix on structural checks
+31,Bax,text,https://arxiv.org/pdf/2502.11844,Table 2 and surrounding exclusions
+32,Manski,context only,https://doi.org/10.1111/j.1468-0262.2004.00530.x,"Abstract, precedent for minimax regret only. Formula derived in text."
+33,Align,text,https://arxiv.org/pdf/2510.11202,Table 4
+34,BigVul,"title, authors and venue checked against OpenAlex or arXiv, December 23, 2026",https://doi.org/10.1145/3379597.3387501,cited for context
+35,Devign,"title, authors and venue checked against OpenAlex or arXiv, December 23, 2026",https://arxiv.org/abs/1909.03496,cited for context
+36,PrimeVul,"title, authors and venue checked against OpenAlex or arXiv, December 23, 2026",https://doi.org/10.1109/icse55347.2025.00038,cited for context
+37,Page2021,context,https://pubmed.ncbi.nlm.nih.gov/33782057/,Cited for context
+38,Rethlefsen2021,context,https://systematicreviewsjournal.biomedcentral.com/articles/10.1186/s13643-020-01542-z,Cited for context
+39,JavaSAE,"title, authors and venue checked against OpenAlex or arXiv, December 23, 2026",https://arxiv.org/abs/2505.10375,cited for context
+40,GoodVibe,"title, authors and venue checked against OpenAlex or arXiv, December 23, 2026",https://arxiv.org/abs/2602.10778,cited for context
+41,S0818,text,https://www.researchsquare.com/article/rs-10677302/latest.pdf,"Sections 2.2-2.3, 3.1 and Table 1"
+42,S0032,text,https://arxiv.org/html/2605.17413v1,Table 5
+43,BRACE,replacement text,https://arxiv.org/pdf/2606.16244v2,Version 2
+44,CodeSteer,text,https://arxiv.org/abs/2609.26102,Section 10 and Figure 5
+45,INC054,context,https://arxiv.org/abs/2610.05295,Cited for context
+46,INC013,archive,https://doi.org/10.1109/ICASSP49660.2025.10887736,Indexed abstract only
+47,INC006,text,https://drops.dagstuhl.de/storage/00lipics/lipics-vol394-esem2026/LIPIcs.ESEM.2026.70/LIPIcs.ESEM.2026.70.pdf,Sections 4-5 and Table 2
+48,INC008,text,https://arxiv.org/html/2604.19031v1,Table 5
+49,INC009,text,https://themukherjee.com/assets/pdf/paper12-isi-2026-v3.pdf,SmartBugs results
+50,INC011,text,https://arxiv.org/html/2605.29901v1,Table 2 and Section 4.4.2
+51,S0185,text,https://arxiv.org/pdf/2610.04992,Table 3
+52,S0466,text,https://arxiv.org/html/2605.29737v1,Table 3 and Figure 6
+53,S0548,text,https://arxiv.org/pdf/2608.16970,"Tables II, IV and VI; limitations"
+54,S0603,text,https://borowiecki.dev/pdf/2610.35829,"Accuracy and latency results, p. 3"
+55,S0836,text,https://claudiarmamede.github.io/assets/pdf/emnlp26.pdf,Section 5.2 and Figure 3
+56,S0987,text,https://arxiv.org/html/2505.24451v1,"Section 4.1; Tables 2, 3 and 6"
+57,LineV,text,https://michaelfu1998-create.github.io/papers/linevul.pdf,Section 3.2 and Figure 4
+58,Sem,text,https://arxiv.org/pdf/2311.04109,Figures 3 and 4
+59,Loc,text,https://doi.org/10.1016/j.infsof.2025.107940,Sections 2.2 and 4.5; Figure 4
+60,Experts,text,https://arxiv.org/abs/2612.19705,Table 9 and the aggregation analysis
+61,Lova,text,https://arxiv.org/abs/2410.15288,Algorithm 1 and RQ1
+62,INC047,text,https://borowiecki.dev/pdf/2610.06049,"Figure 3, Table III and RQ2"
+63,INC062,text,https://arxiv.org/html/2605.07324v1,Tables II and III; Appendix Tables V-VIII
+64,INC129,context,https://arxiv.org/abs/2406.11717,Cited for context
+65,INC102,context,https://arxiv.org/abs/2507.11878,Cited for context
+66,INC021,context,https://www.alphaxiv.org/abs/2604.01476,Cited for context
+67,S08,context,https://aclanthology.org/2025.findings-emnlp.89/,Cited for context
+68,INC010,context,https://link.springer.com/article/10.1007/s43681-026-01480-x,Cited for context
+69,INC130,context,https://aclanthology.org/2024.acl-long.828/,Cited for context
+70,INC133,context,https://arxiv.org/abs/2310.01405,Cited for context
+71,INC135,context,https://arxiv.org/abs/2308.10248,Cited for context
+72,INC134,context,https://arxiv.org/abs/2306.03341,Cited for context

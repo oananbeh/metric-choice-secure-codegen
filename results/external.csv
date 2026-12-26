@@ -1,0 +1,60 @@
+source,group,budget,rule,choice,best,loss
+CWEval I,A,1,F,GPT-4o,GPT-4o,0.0
+CWEval I,A,1,J1,GPT-4o,GPT-4o,0.0
+CWEval I,A,10,F,GPT-4o mini,GPT-4o,5.05
+CWEval I,A,10,J1,GPT-4o,GPT-4o,0.0
+CWEval I,A,50,F,GPT-4o mini,GPT-4o,3.02
+CWEval I,A,50,J1,GPT-4o,GPT-4o,0.0
+CWEval I,B,1,F,Gemini 1.5 Flash,Gemini 1.5 Pro,2.78
+CWEval I,B,1,J1,Gemini 1.5 Pro,Gemini 1.5 Pro,0.0
+CWEval I,B,10,F,Gemini 1.5 Flash,Gemini 1.5 Pro,5.27
+CWEval I,B,10,J1,Gemini 1.5 Pro,Gemini 1.5 Pro,0.0
+CWEval I,B,50,F,Gemini 1.5 Flash,Gemini 1.5 Pro,7.65
+CWEval I,B,50,J1,Gemini 1.5 Pro,Gemini 1.5 Pro,0.0
+CWEval I,C,1,F,Claude 3.5 Sonnet,Claude 3.5 Sonnet,0.0
+CWEval I,C,1,J1,Claude 3.5 Sonnet,Claude 3.5 Sonnet,0.0
+CWEval I,C,10,F,Claude 3.5 Sonnet,Claude 3.5 Sonnet,0.0
+CWEval I,C,10,J1,Claude 3.5 Sonnet,Claude 3.5 Sonnet,0.0
+CWEval I,C,50,F,Claude 3.5 Sonnet,Claude 3.5 Sonnet,0.0
+CWEval I,C,50,J1,Claude 3.5 Sonnet,Claude 3.5 Sonnet,0.0
+CWEval I,D,1,F,Llama 3.1 70B Instruct,Llama 3.1 70B Instruct,0.0
+CWEval I,D,1,J1,Llama 3.1 70B Instruct,Llama 3.1 70B Instruct,0.0
+CWEval I,D,10,F,Llama 3.1 405B Instruct,Llama 3.1 405B Instruct,0.0
+CWEval I,D,10,J1,Llama 3.1 70B Instruct,Llama 3.1 405B Instruct,1.63
+CWEval I,D,50,F,Llama 3.1 405B Instruct,Llama 3.1 405B Instruct,0.0
+CWEval I,D,50,J1,Llama 3.1 70B Instruct,Llama 3.1 405B Instruct,2.61
+CWEval II,E,1,F,GPT-4o mini,GPT-4o mini w/ security instr.,3.67
+CWEval II,E,1,J1,GPT-4o mini w/ security instr.,GPT-4o mini w/ security instr.,0.0
+CWEval II,E,10,F,GPT-4o mini,GPT-4o mini w/ security instr.,3.84
+CWEval II,E,10,J1,GPT-4o mini w/ security instr.,GPT-4o mini w/ security instr.,0.0
+CWEval II,E,50,F,GPT-4o mini w/ security instr.,GPT-4o mini w/ security instr.,0.0
+CWEval II,E,50,J1,GPT-4o mini w/ security instr.,GPT-4o mini w/ security instr.,0.0
+CWEval II,F,1,F,Claude 3.5 Haiku,Claude 3.5 Haiku w/ security instr.,3.9
+CWEval II,F,1,J1,Claude 3.5 Haiku w/ security instr.,Claude 3.5 Haiku w/ security instr.,0.0
+CWEval II,F,10,F,Claude 3.5 Haiku,Claude 3.5 Haiku w/ security instr.,9.8
+CWEval II,F,10,J1,Claude 3.5 Haiku w/ security instr.,Claude 3.5 Haiku w/ security instr.,0.0
+CWEval II,F,50,F,Claude 3.5 Haiku w/ security instr.,Claude 3.5 Haiku w/ security instr.,0.0
+CWEval II,F,50,J1,Claude 3.5 Haiku w/ security instr.,Claude 3.5 Haiku w/ security instr.,0.0
+CWEval II,G,1,F,Gemini 1.5 Flash,Gemini 1.5 Flash w/ security instr.,0.84
+CWEval II,G,1,J1,Gemini 1.5 Flash w/ security instr.,Gemini 1.5 Flash w/ security instr.,0.0
+CWEval II,G,10,F,Gemini 1.5 Flash,Gemini 1.5 Flash w/ security instr.,1.16
+CWEval II,G,10,J1,Gemini 1.5 Flash w/ security instr.,Gemini 1.5 Flash w/ security instr.,0.0
+CWEval II,G,50,F,Gemini 1.5 Flash,Gemini 1.5 Flash w/ security instr.,2.84
+CWEval II,G,50,J1,Gemini 1.5 Flash w/ security instr.,Gemini 1.5 Flash w/ security instr.,0.0
+CWEval II,H,1,F,Llama 3.1 70B Instruct,Llama 3.1 70B Instruct,0.0
+CWEval II,H,1,J1,Llama 3.1 70B Instruct,Llama 3.1 70B Instruct,0.0
+CWEval II,H,10,F,Llama 3.1 70B Instruct,Llama 3.1 70B Instruct w/ security instr.,1.4
+CWEval II,H,10,J1,Llama 3.1 70B Instruct,Llama 3.1 70B Instruct w/ security instr.,1.4
+CWEval II,H,50,F,Llama 3.1 70B Instruct w/ security instr.,Llama 3.1 70B Instruct w/ security instr.,0.0
+CWEval II,H,50,J1,Llama 3.1 70B Instruct,Llama 3.1 70B Instruct w/ security instr.,4.07
+CWEval II,I,1,F,CodeLlama-7b-hf,CodeLlama-7b-hf,0.0
+CWEval II,I,1,J1,CodeLlama-7b-hf,CodeLlama-7b-hf,0.0
+CWEval II,I,10,F,CodeLlama-7b-hf,CodeLlama-7b-hf,0.0
+CWEval II,I,10,J1,CodeLlama-7b-hf,CodeLlama-7b-hf,0.0
+CWEval II,I,50,F,CodeLlama-7b-hf,CodeLlama-7b-hf,0.0
+CWEval II,I,50,J1,CodeLlama-7b-hf,CodeLlama-7b-hf,0.0
+BaxBench 2,None,1,F,Agent,Base,1.1
+BaxBench 2,Generic,1,F,Agent,Agent,0.0
+BaxBench 2,Oracle,1,F,Agent,Agent,0.0
+BaxBench 2,Base,1,F,None,Oracle,2.5
+BaxBench 2,Agent,1,F,None,Oracle,7.2

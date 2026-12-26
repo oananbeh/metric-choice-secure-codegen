@@ -1,0 +1,291 @@
+study_id,title,old_reason
+S0002,1064 - AlignTree: Efficient Defense Against LLM Jailbreak Attacks,EC7_IncidentalOrPeripheralMention
+S0006,A Compartmental Framework for Analysing Malware Transmission in WSNs with Dual Infection Pathways,EC4_NoActivationMech
+S0012,A Fuzzy ELECTRE III Method for Mitigating Malware Attacks on Mobile Devices,EC4_NoActivationMech
+S0016,A Measurement Study of AI-Environment Realism Gaps in Malware-Analysis Sandboxes,EC4_NoActivationMech
+S0020,A Real-Time IoT Vulnerability Detection Framework with Hybrid Discovery and CVE Correlation,EC4_NoActivationMech
+S0024,"A Survey of Large Audio Language Models: Generalization, Trustworthiness, and Outlook",EC2_SecondaryOrSurvey
+S0025,A Systematic Literature Review on Detecting Software Vulnerabilities with Large Language Models,EC2_SecondaryOrSurvey
+S0030,"A Validated Prompt Bank for Malicious Code Generation: Separating Executable Weapons from Security Knowledge in 1,554 Consensus-Labeled Prompts",EC4_NoActivationMech
+S0031,A15 sandbox-artefact audit: code and derived data for 'Deep learning attribution of malware families from sandbox behaviour traces transfers poorly between installations of the same sandbox',EC4_NoActivationMech
+S0036,Actionable Activation Directions for Detecting and Mitigating Emergent Misalignment Across Language Model Families,EC4_NoActivationMech
+S0047,Adaptive Steering and Remasking for Safe Generation in Diffusion Language Models,EC3_OutOfScope_Domain
+S0049,Addition by Subtraction: Toward Mitigating Fragile Safety Alignment in Large Language Models,EC7_IncidentalOrPeripheralMention
+S0050,Addressing the Deployment Gap: Hybrid Symbolic-Statistical Vulnerability Detection in Safety-Critical C/C++ Systems,EC3_OutOfScope_Domain
+S0059,Agentic AI Threats and Security Vol 2,EC7_IncidentalOrPeripheralMention
+S0068,AI-Assisted Cybersecurity Framework for TCP/IP Protocols in Modern Networked Systems,EC4_NoActivationMech
+S0069,AI-POWERED CYBERATTACKS: THE NEED FOR A NEW LEGAL FRAMEWORK IN INDIA,EC4_NoActivationMech
+S0072,AlignTree: Efficient Defense Against LLM Jailbreak Attacks,EC7_IncidentalOrPeripheralMention
+S0079,An Intelligent Intrusion Detection System Using Machine Learning for Cyber Attack Detection,EC4_NoActivationMech
+S0080,An Intelligent Stacked Autoencoder Framework for Android Malware Detection: Static Analysis Empowering Cybersecurity,EC4_NoActivationMech
+S0082,Analysis of Local Open-Weight LLM Agents on Vulnerability-Reproduction Tasks,EC4_NoActivationMech
+S0084,Android Malware Detection (AMD) Using Stacked Deep Learning Ensemble Classifier Fusion (SDLECF) with Nature-Inspired Based Ensemble Feature Selection (NIEFS),EC4_NoActivationMech
+S0090,ARCADE: controllable codon design from foundation models via activation engineering,EC3_OutOfScope_Domain
+S0093,"Artifact Submission for the Usenix' 27 paper ""Demystifying LLM-Mediated Browser Exploitation: From Prompts to Remote Code Execution""",EC4_NoActivationMech
+S0095,"Artificial Intelligence for threat Detection, Response, and Cybersecurity Automation: Deep Learning and Graph Neural Network Approaches for Real-Time Anomaly Detection and Automated Vulnerability Mitigation",EC4_NoActivationMech
+S0098,Assessing the Security of Vibe Coding: Baseline Vs. Security-Oriented Prompts in LLM Code Generation,EC4_NoActivationMech
+S0101,ATLAS: Verifier-Guided Adaptive Latent Activation Steering for Efficient LLM Reasoning,EC5_NoSecurityOrSafety
+S0102,Attack Detection In IoT Environment Using ANFIS And Machine Learning Techniques,EC3_OutOfScope_Domain
+S0108,AV-ECHO: Representation Steering for Cross-Modal Hallucination Mitigation,EC5_NoSecurityOrSafety
+S0110,Backdoor Attacks on Safety-Aligned LLMs,EC2_SecondaryOrSurvey
+S0111,Backdoor Directions in Vision Transformers,EC3_OutOfScope_Domain
+S0127,Beyond Steering Vectors: Linear-to-Nonlinear Subspace Transformation for Inference-Time VLM Safety,EC4_NoActivationMech
+S0133,BotScan: An adaptive active probing approach for identifying live IoT Botnet C2 servers at scale,EC4_NoActivationMech
+S0134,Breaking Bad: Interpretability-Based Safety Audits of State-of-the-Art LLMs,EC7_IncidentalOrPeripheralMention
+S0135,Breaking the Black Box: Byte-Level Boundary Inference of Real-World Antivirus Systems,EC4_NoActivationMech
+S0143,CALISSTA: Calibrated Candidate Retrieval using Sparse Autoencoders and Top-k Aggregation,EC4_NoActivationMech
+S0144,Can Activation Steering Generalize Across Languages? A Study on Syllogistic Reasoning in Language Models,EC5_NoSecurityOrSafety
+S0149,CCS2026a Artifact: When Grammar Guides the Attack: Uncovering Control-Plane Vulnerabilities > in LLMs with Structured Output,EC7_IncidentalOrPeripheralMention
+S0155,Clean-Label Physical Backdoor Attacks with Data Distillation,EC3_OutOfScope_Domain
+S0162,"Code and per-sample outputs for ""Errors of calibrated deep ensembles in byteplot classification of 21 malware families track shared packaging""",EC3_OutOfScope_Domain
+S0165,CodeMimicry: Exploiting Safety Generalization Lag in Large Language Models via Structured Code Completion,EC7_IncidentalOrPeripheralMention
+S0168,CommentInject v2: matched-pair benchmark of adversarial code comments against LLM vulnerability detectors,EC4_NoActivationMech
+S0185,ContractLens: Latent Security Knowledge for Malicious Smart Contract Detection,EC4_NoActivationMech
+S0196,Covert Knowledge Poisoning Attacks in Retrieval-Augmented Code Generation,EC4_NoActivationMech
+S0197,CPOS-H as a Layered Pre-LLM Execution Gate,EC4_NoActivationMech
+S0212,Cyberattack Detection in Variable Frequency Drives Based on Power Quality Analysis Using an Autoencoder,EC3_OutOfScope_Domain
+S0216,"Data and code for ""Benchmark Reuse and Endpoint Drift in LLM-Based Vulnerability Detection: An Empirical Study of Four Chinese APIs""",EC4_NoActivationMech
+S0226,Deconstructing the Frontier: Architectural Extraction and Vulnerability Mapping of Google Gemini 3.1 Pro via Targeted Ego Validation,EC5_NoSecurityOrSafety
+S0229,Deep Noir: Autonomous Steering Discovery via Architectural Chronometry in Transformer Models,EC5_NoSecurityOrSafety
+S0231,Defenses contra prompt injection en agents LLM: avaluació sistemàtica i anàlisi mecanicista de modes de fallada,EC7_IncidentalOrPeripheralMention
+S0234,Design and Evaluation of a Non-Web Service Scanning Pipeline for Norwegian Public IPv4 Space,EC4_NoActivationMech
+S0244,DEVELOPMENT AND EMPIRICAL EVALUATION OF A HYBRID CONTEXT-AWARE VERIFICATION MODEL FOR MITIGATING INJECTION VULNERABILITIES IN PYTHON WEB FRAMEWORKS,EC4_NoActivationMech
+S0254,Do Fine-Tuned LLMs Understand Vulnerabilities? An Investigation into the Semantic Trap,EC4_NoActivationMech
+S0255,Do Hallucination Neurons Generalize? Evidence from Cross-Domain Transfer in LLMs,EC4_NoActivationMech
+S0261,Domain-Specificity of Refusal Representations in Large Language Models,EC3_OutOfScope_Domain
+S0263,DriftDroid: temporal behavioral drift analysis for android malware detection,EC4_NoActivationMech
+S0264,DualSOM: Dual-mode software framework for clustering and classification using self-organising maps and sparse autoencoders,EC4_NoActivationMech
+S0265,Dynamic Latent Trajectory Monitoring: A Two-Stage Telemetry Framework for Preventing Boundary Escapes in Test-Time Compute,EC3_OutOfScope_Domain
+S0266,DySec: A Machine Learning-Based Dynamic Analysis for Detecting Malicious Packages in PyPI Ecosystem,EC4_NoActivationMech
+S0275,Emergent Misalignment Recruits a Pre-existing Persona Subspace,EC7_IncidentalOrPeripheralMention
+S0278,Enabling Vulnerability Detection in RISC-V based Binaries through Lifting RISC-V ISA to LLVM,EC4_NoActivationMech
+S0282,Entropy-Gated Adaptive Activation Steering for Hallucination Mitigation in Small Language Models,EC5_NoSecurityOrSafety
+S0294,Evasive Intelligence: Lessons from Malware Analysis for Evaluating AI Agents,EC4_NoActivationMech
+S0306,Fatal deception: how generative AI fosters therapeutic misconception in vulnerable users,EC4_NoActivationMech
+S0310,Federated Forensics: Jurisdictional constraints as a design driver for multi-agency federated learning,EC4_NoActivationMech
+S0315,FinHarmBench: Financial Jailbreak Benchmark and Unsupervised Safety Fine-Tuning via Refusal Steering Distillation,EC8_NonSoftwareSecurityModality
+S0320,From Abliteration to Fortification: Controlling Safety Behaviors in Language Models via Fine-tuning and Static Interventions,EC2_SecondaryOrSurvey
+S0323,From Data to Behavior: Predicting Unintended Model Behaviors Before Training,EC4_NoActivationMech
+S0331,FuzzGuard: An AI-Augmented Adaptive Fuzzing Framework for Comprehensive Web Application Vulnerability Detection with CI/CD Integration,EC4_NoActivationMech
+S0340,GPU-Accelerated Pattern Matching for Open Anti-Virus Engines,EC4_NoActivationMech
+S0342,Graph-Theoretic Analysis of Function Call Graphs Using L-Moments for Malware Detection,EC4_NoActivationMech
+S0343,HALVul: Per-run results and aggregate analyses for Task-Aware Active Learning in Cross-Project Vulnerability Detection and CWE Explanation,EC4_NoActivationMech
+S0347,"Hidden Circuits – Security of Mechanistic Interpretability: Vulnerabilities, Attacks, Defences. Episode 1: Attack and Defence for Hidden Behaviour in Language Models",EC5_NoSecurityOrSafety
+S0351,How Code Representation Shapes False-Positive Dynamics in Cross-Language LLM Vulnerability Detection,EC4_NoActivationMech
+S0357,Hybrid Machine Learning and Deep Learning-Based Intrusion Detection System for IoT Network Security Using Python,EC3_OutOfScope_Domain
+S0360,"If It's Not Buggy, Don't Fix It: On the Dynamics of Iterative Bug-fixing with LLMs",EC5_NoSecurityOrSafety
+S0361,IMPLEMENTASI IPS SURICATA DAN HONEYPOT DENGAN IPTABLES SEBAGAI SISTEM KEAMANAN JARINGAN SERVER DENGAN NOTIFIKASI TELEGRAM,EC4_NoActivationMech
+S0372,Injectable platelet-rich fibrin (iPRF) and postoperative outcomes in mandibular impacted third molar surgery: a split-mouth randomized controlled trial,EC4_NoActivationMech
+S0378,INTELLIGENT NETWORK INTRUSION DETECTION SYSTEM USING MACHINE LEARNING,EC4_NoActivationMech
+S0380,Interface of Capitulation: Behavioral Findings in Frontier Language Models Through Reproducible Black Box Prompt Methodology,EC7_IncidentalOrPeripheralMention
+S0384,Interpreting and Steering for Safe and Correct Code Generation,EC4_NoActivationMech
+S0387,Intrinsic Guardrails: How Semantic Geometry of Personality Interacts with Emergent Misalignment in LLMs,EC4_NoActivationMech
+S0392,Investigation of Model Internals for the Detection of Poisoned Large Language Models,EC3_OutOfScope_Domain
+S0393,J-Space in Claude: Three Unanswered Questions and an Architectural Solution via Reentry,EC7_IncidentalOrPeripheralMention
+S0394,"JavaVulBench: A Java Vulnerability Benchmark with Realistic Splits, a Unified Multi-Backend Harness, and a Leakage-Aware Evaluation Mode",EC4_NoActivationMech
+S0398,kikaymusic/Framework-for-Neuron-Level-Interpretability-and-Robustness-in-LLMs: SYNAPSE: Framework for Neuron Analysis and Perturbation in Sequence Encoding,EC4_NoActivationMech
+S0408,Latent Stability Analysis of Malware Representations Under Feature-Space Perturbations,EC4_NoActivationMech
+S0413,Limits of Layer-Wise Friction Delta as an Ex-Ante Hallucination Predictor: A Pilot Study with Permutation Null Testing,EC5_NoSecurityOrSafety
+S0419,"LLM-Powered Security Test Generation: Oracles, Vulnerability Probes, and Adversarial Inputs",EC4_NoActivationMech
+S0421,LLMs program using Reusable and Composable Abstract Representations,EC5_NoSecurityOrSafety
+S0427,Low-Rank Modeling of Continuous Threat Regions for Cooperative Secure Beamforming in UAV Networks,EC3_OutOfScope_Domain
+S0429,Mal-AAEGAN: Adversarial Autoencoder with Double-Critic WGAN-GP for Malware Generation,EC4_NoActivationMech
+S0431,Mal_Analyzer: A Two-Signal Static Engine for Air-Gapped Multi-Format Malware Analysis With Ablation and Sealed Evaluation,EC4_NoActivationMech
+S0432,"Many Repairs, One Direction: Steering Code Models Toward Safer Cryptographic API Use",EC4_NoActivationMech
+S0433,MARS: Malware Analysis with Rule-Based Scoring of LLM Claims,EC4_NoActivationMech
+S0438,Measuring Monosemanticity in Sparse Autoencoders via Latent Activation Coherence - Source Code,EC4_NoActivationMech
+S0449,Mechanistic interpretability of fine-tuned protein language models for nanobody thermostability prediction,EC3_OutOfScope_Domain
+S0454,MechAudit: Mechanistic Auditing of Gender Bias in AI-assisted Asylum Adjudication using Sparse Autoencoders,EC3_OutOfScope_Domain
+S0459,Methodological Framework and Data Management Plan for Mechanistic Interpretability Audits – Slovak Open Science Forum 2026,EC5_NoSecurityOrSafety
+S0461,MI4SE,EC7_IncidentalOrPeripheralMention
+S0466,Minimal Prompt Perturbations Lead to Code Vulnerabilities: Prompt Fragility and Hidden-State Signals in Coding LLMs,EC4_NoActivationMech
+S0467,Misalignment Has a Personality: A Big Five Account of Emergent Misalignment,EC4_NoActivationMech
+S0471,Mixed-Initiative Mining of Root-Cause Analyses into Audit Priors for C/C++ Vulnerability Hunting,EC4_NoActivationMech
+S0480,NameTrap: Steering AI Coding Agents Toward Security Vulnerabilities via Variable Names,EC4_NoActivationMech
+S0490,Now You (Still) See Me: Detecting Evasive Steganographic Payloads in LLMs,EC4_NoActivationMech
+S0493,On LLMs’ Internal Representation of Code Correctness,EC4_NoActivationMech
+S0494,On the Gap Between Declarative Vulnerability Knowledge and Secure Code Generation in Large Language Models,EC4_NoActivationMech
+S0501,"Online Appendix to “Beyond Reported Accuracy: A Survey and Comparability Audit of Machine-Learning Android Malware Detection, 2009–2025”",EC2_SecondaryOrSurvey
+S0503,"Open Data Repository for ""The Limitations of Prompt Engineering in Mitigating LLM Code Vulnerabilities"" (50 Primary Studies)",EC4_NoActivationMech
+S0512,Optimizing Against Safety Representations: Activation-Guided Adversarial Suffixes and the Geometry of Refusal,EC3_OutOfScope_Domain
+S0517,Orthogonal Probing and LLM Auditing: An Empirical Study of Changing Audit Questions,EC4_NoActivationMech
+S0518,OT Sentinel: An Automated Multi-Phase Framework for OT/ICS Vulnerability Detection and NIS2 Compliance Mapping,EC4_NoActivationMech
+S0519,Paired response final divergence signatures of jailbreak vulnerability in large language models,EC7_IncidentalOrPeripheralMention
+S0524,Persona Features Control Emergent Misalignment,EC4_NoActivationMech
+S0525,Persona Non Grata: Single-Method Safety Evaluation Is Incomplete for Persona-Imbued LLMs,EC5_NoSecurityOrSafety
+S0533,Philosophical Persona Prompting as Semantic Indexing for Latent Representation Steering in Large Language Models,EC5_NoSecurityOrSafety
+S0547,Probing Bias Formation in Medical LLMs through Activation Steering,EC5_NoSecurityOrSafety
+S0548,Probing the Prefill: Detecting Code Vulnerabilities via Latent Activations,EC4_NoActivationMech
+S0560,"Quantum mechanics, superposition, origins of life and reverse engineering the black box of AI",EC7_IncidentalOrPeripheralMention
+S0567,Reactivating Alignment: Defending LLMs from Jailbreaks via Intention-Aware Input–Output Matching,EC4_NoActivationMech
+S0571,REAL: Reading Out Transformer Activations for Precise Localization in Language Model Steering,EC5_NoSecurityOrSafety
+S0586,ReGA: Model-Based Safeguard for LLMs via Representation-Guided Abstraction,EC7_IncidentalOrPeripheralMention
+S0591,"Replication package for ""Peeling Back Surface Shortcuts: A Layered Counterfactual Audit of Paired Code Security Datasets for Linear Probing""",EC2_SecondaryOrSurvey
+S0592,Replication Package: Interpretable Sparse Autoencoders for Software Metric Reduction in Defect Prediction,EC3_OutOfScope_Domain
+S0598,"Reproducibility Package for ""When Does a Relay Become a Worker? Evidence Boundaries for Distributed AI over Consumer Infrastructure""",EC4_NoActivationMech
+S0601,Resource-Aware Federated Learning for Malware Detection on Smart Devices,EC3_OutOfScope_Domain
+S0603,Reva: Real-Time Vulnerability Detection through Contextual Probing of Large Language Models,EC4_NoActivationMech
+S0605,Revealing the Intents: Malware Protocol Semantic Inference Using Large Language Models,EC4_NoActivationMech
+S0615,"RULER Synthetic-Task Model Outputs and Score Archives for ""Do Short-Context Mechanistic Probes Predict Long-Context Capability?""",EC4_NoActivationMech
+S0616,"RustMizan: A Compilable, Contamination-Aware Benchmarking Framework for Rust Vulnerabilities",EC4_NoActivationMech
+S0620,SAEmnesia: Erasing Concepts in Diffusion Models with Supervised Sparse Autoencoders,EC3_OutOfScope_Domain
+S0627,Safety Alignment Should be Made More than just A Few Attention Heads,EC7_IncidentalOrPeripheralMention
+S0629,Sandbox-artefact audit of deep-learning malware family attribution (A15),EC4_NoActivationMech
+S0631,SAVE: Sparse Autoencoder-Driven Visual Information Enhancement for Mitigating Object Hallucination,EC3_OutOfScope_Domain
+S0635,SCOUT: LLM-Driven Vulnerability Detection via Interactive Repository Exploration,EC4_NoActivationMech
+S0636,SecChain: Operationalizing Security Guidelines for Multi-agent Smart Contract Generation,EC4_NoActivationMech
+S0649,SERSEM: Selective Entropy-Weighted Scoring for Membership Inference in Code Language Models,EC4_NoActivationMech
+S0656,Simulation-based dynamic laser beam shape optimization in powder bed fusion of metals: source code and data,EC3_OutOfScope_Domain
+S0660,SoftSAE: Dynamic Top-K Selection for Adaptive Sparse Autoencoders,EC5_NoSecurityOrSafety
+S0671,Sparse Autoencoders Reveal Structural and Family-level Features in BiRNA-BERT,EC3_OutOfScope_Domain
+S0680,Steered LLM Activations are Non-Surjective,EC5_NoSecurityOrSafety
+S0694,Steering Safely or Off a Cliff? Rethinking Specificity and Robustness in Inference-Time Interventions,EC4_NoActivationMech
+S0698,Steering to the Point: Cross-Modal Activation Steering for Few-Shot Adaptation of Promptable Segmentation Models,EC3_OutOfScope_Domain
+S0702,Steering Vectors as a Training Signal in LLM Post-Training,EC4_NoActivationMech
+S0710,Subsea Fiber-Optic Sabotage and Seismic Severance in the Indo-Pacific: Physical-Layer Vulnerability of Classical Submarine Repeaters versus Relativistic LEO-to-Subsea Blue-Green Entanglement Routing (PHOENIX_ORBIT x PHOENIX_ROUTER),EC4_NoActivationMech
+S0716,Surgical Repair of Insecure Code Generation in LLMs,EC4_NoActivationMech
+S0717,Surgical Weight Injection for Capability-Targeted Editing of Aligned Large Language Models,EC7_IncidentalOrPeripheralMention
+S0719,Syntax Without Semantics: Teaching LLMs to Code in an Unseen Language,EC4_NoActivationMech
+S0732,The Bridge and the Backdoor: Language as a Dual-Use Interface to AI,EC7_IncidentalOrPeripheralMention
+S0744,The Mechanics of Interference: Defusing Distractors in RAG via Sparse Autoencoder Interventions,EC5_NoSecurityOrSafety
+S0755,"The Verification Imperative: Mechanistic Interpretability, Activation Steering, National Security, and Strategic Vulnerabilities in Advanced AI Systems",EC3_OutOfScope_Domain
+S0773,"Trained on Harm, Still Refusing: A Training-Time Defense for Code Generation",EC4_NoActivationMech
+S0779,Trigger Based Adversarial Evasion of Raw Byte Malware Classifier,EC4_NoActivationMech
+S0799,Unfair and Unsafe: Everyday Bias Triggers Emergent Misalignment,EC4_NoActivationMech
+S0800,Unintended Misalignment from Agentic Fine-Tuning: Risks and Mitigation,EC4_NoActivationMech
+S0804,Unmasking Superficial Honesty: Mechanistic Head-Driven Activation Steering for Sycophancy-Free Medical VLMs,EC3_OutOfScope_Domain
+S0807,Unsupervised Identification and Removal of Spurious Correlations During Fine-Tuning,EC7_IncidentalOrPeripheralMention
+S0814,"Visual representations for cyber threat intelligence: A unified framework for robust malware analysis, cross-domain intrusion detection, and real-time explainability",EC4_NoActivationMech
+S0817,VS-WinAPI: Sanitized Windows API Behavioral Traces from VirusShare Malware,EC4_NoActivationMech
+S0818,VulProbe: Probe the Hidden Representation to Localize the Vulnerability,EC4_NoActivationMech
+S0827,What the Model Cannot See: Covert and Provable Text Invisibility in LLMs,EC4_NoActivationMech
+S0835,When LLMs Take Action: A Survey on the Safety and Alignment of Language-Conditioned Embodied Agents,EC2_SecondaryOrSurvey
+S0836,When Models Know but Can’t Say: Relational Encoding Limits Linear Vulnerability Classification in Code LLMs,EC4_NoActivationMech
+S0837,When Pruning Meets Interpretability: Preserving Sparse Autoencoder Robustness in LLMs,EC5_NoSecurityOrSafety
+S0853,Why Do Different Aligned LLMs Exhibit Different Internal Responses to the Same Jailbreak Prompt?,EC4_NoActivationMech
+S0861,You can’t hide beneath the mask: Exploring representational unmasking through self-supervised learning for multi-view malware recognition,EC4_NoActivationMech
+S0862,Your Agent is More Brittle Than You Think: Uncovering Indirect Injection Vulnerabilities in Agentic LLMs,EC5_NoSecurityOrSafety
+S0863,Your Agentic LLMs Secretly Encode Indirect Prompt-Injection Exposure in Hidden States,EC4_NoActivationMech
+S0864,Zero-Day Vulnerability Discovery Through Fuzzing and Symbolic Execution,EC4_NoActivationMech
+S0872,A Hybrid Attention-Based Deep Learning Architecture for Phishing Detection,EC7_IncidentalOrPeripheralMention
+S0873,A HYBRIDINTELLIGENT DEEP LEARNING APPROACH BASED ON DENOISING SPARSE AUTOENCODER FOR MALICIOUS URL DETECTION,EC3_OutOfScope_Domain
+S0875,A Novel Malware Detection Framework for Internet of Things Applications,EC4_NoActivationMech
+S0882,Active Probe Based NTP Vulnerability Detection,EC4_NoActivationMech
+S0885,AdaSteer: Your Aligned LLM is Inherently an Adaptive Jailbreak Defender,EC7_IncidentalOrPeripheralMention
+S0890,APCE: Verifiable LLM Inference via Attention Manifold Invariants,EC7_IncidentalOrPeripheralMention
+S0897,Automatic program repair through activation steering,EC3_OutOfScope_Domain
+S0904,Beyond Sequences: Two-dimensional Representation and Dependency Encoding for Code Generation,EC4_NoActivationMech
+S0908,Bio-inspired Hyperparameter Optimization for Deep Learning Malware Detection: An Empirical Study Across AIS and Evolutionary Algorithms,EC4_NoActivationMech
+S0914,CNN-AutoMIC: Combining convolutional neural network and autoencoder to learn non-linear features for KNN-based malware image classification,EC4_NoActivationMech
+S0921,CoSEFA: An LLM-Based Programming Assistant for Secure Code Generation via Supervised Co-Decoding,EC4_NoActivationMech
+S0928,Detection of malware using machine learning methods,EC4_NoActivationMech
+S0942,Enhancing cybersecurity in IoT systems: a hybrid deep learning approach for real-time attack detection,EC4_NoActivationMech
+S0943,Enhancing Intrusion Detection Systems Using Ensemble and Deep Learning Techniques for Robust Cyber Threat Mitigation,EC7_IncidentalOrPeripheralMention
+S0965,Improving Large Language Model Safety with Contrastive Representation Learning,EC7_IncidentalOrPeripheralMention
+S0973,Interpretable Vulnerability Detection in LLMs: A BERT-Based Approach with SHAP Explanations,EC4_NoActivationMech
+S0979,Learning from Negative Examples: Why Warning-Framed Training Data Teaches What It Warns Against,EC3_OutOfScope_Domain
+S0982,LLM-Assisted IDOR Detection in Hospital Mini-Programs: Risks to PII and PHI,EC4_NoActivationMech
+S0985,Localized Calibrated Uncertainty in Code Language Models,EC4_NoActivationMech
+S0986,"Lost in The Latent Space: Understanding, Auditing, and Evaluating Machine Learning Models for Code",EC2_SecondaryOrSurvey
+S0987,LPASS: Linear Probes as Stepping Stones for vulnerability detection using compressed LLMs,EC4_NoActivationMech
+S0988,Malware Detection in Internet of Things Devices Through the Utilization of Deep Sparse Autoencoders and Signal Processing Methods,EC4_NoActivationMech
+S0990,Mechanistic Interpretability Driven Evaluation Engine for Large Language Models,EC5_NoSecurityOrSafety
+S0991,Mechanistic Interpretability of Code Correctness in LLMs via Sparse Autoencoders,EC5_NoSecurityOrSafety
+S0993,Mechanistic Understanding of Language Models in Syntactic Code Completion,EC5_NoSecurityOrSafety
+S0995,MFL-PAM: A Modular Federated Learning Framework for Privacy-Preserving and Adaptive Malware Detection,EC4_NoActivationMech
+S0998,MiniVHS-22: A Realistic Multi-Source Dataset for Intelligent Malware Detection Using Machine Learning,EC4_NoActivationMech
+S1006,Neural Network Activation Manipulation for Automated Bug Fixing,EC5_NoSecurityOrSafety
+S1008,Never compromise with vulnerabilities: a comprehensive survey on AI governance,EC2_SecondaryOrSurvey
+S1009,Next-Gen IoT Security using Polar Codes-based Cryptography for malware defence through quantum self-attention neural network,EC4_NoActivationMech
+S1011,Novel Pelican Optimization Algorithm ( POA ) With Stacked Sparse Autoencoder ( SSAE ) Based IDS for Network Security,EC3_OutOfScope_Domain
+S1015,Optimizing Blockchain Communication Systems Security With Deep Logic Sparse Autoencoder and Kookaburra Search–Based Intrusion Detection,EC3_OutOfScope_Domain
+S1023,"Probing Malware Propagation Model with Variable Infection Rates Under Integer, Fractional, and Fractal–Fractional Orders",EC4_NoActivationMech
+S1025,Probing the Robustness of Large Language Models Safety to Latent Perturbations,EC3_OutOfScope_Domain
+S1028,QUT-DV25: A Dataset for Dynamic Analysis of Next-Gen Software Supply Chain Attacks,EC4_NoActivationMech
+S1030,Real-Time Cloud Intrusion Detection with SpinalSAENet: A Sparse Autoencoder Approach with Focal Loss Optimization,EC3_OutOfScope_Domain
+S1034,Representation Bending for Large Language Model Safety,EC7_IncidentalOrPeripheralMention
+S1047,SAeUron: Interpretable Concept Unlearning in Diffusion Models with Sparse Autoencoders - source code,EC4_NoActivationMech
+S1055,Securing Language Models Against Vulnerability Encoding,EC4_NoActivationMech
+S1056,Securing local LLMs for academic research: a human-system integration analysis and evolution of TAUCHI-GPT,EC7_IncidentalOrPeripheralMention
+S1058,Security Enhancement and Attack Detection using Humboldt Squid Optimized Extended Paillier AES Encryption Scheme and Guided Attentional GAN over Internet of Things,EC4_NoActivationMech
+S1059,Security Risks in AI-Generated Code: A Comparative Analysis of Industry and Academic Benchmarks,EC4_NoActivationMech
+S1076,Superposition as Lossy Compression: Measure with Sparse Autoencoders and Connect to Adversarial Vulnerability,EC3_OutOfScope_Domain
+S1090,Towards Mechanistic Interpretability of Graph Transformers via Attention Graphs,EC5_NoSecurityOrSafety
+S1094,"Unified Threat Detection and Mitigation Framework (UTDMF): Combating Prompt Injection, Deception, and Bias in Enterprise-Scale Transformers",EC7_IncidentalOrPeripheralMention
+S1101,VLM-Guard: Safeguarding Vision-Language Models via Fulfilling Safety Alignment Gap,EC7_IncidentalOrPeripheralMention
+S1102,Vulnerability Detection in Large Language Models: Addressing Security Concerns,EC4_NoActivationMech
+S1108,A Dual-Stage Deep Learning Model based on A Sparse Autoencoder and Layered Deep Classifier for Intrusion Detection with Imbalanced Data,EC3_OutOfScope_Domain
+S1109,A method for detecting re-entry vulnerabilities in large local area network smart contracts based on eBPF,EC4_NoActivationMech
+S1126,Antivirus solution to IoT malware detection with authorial next-generation sandbox,EC4_NoActivationMech
+S1127,Artificial Intelligence-Driven Penetration Testing for Wireless Networks: Enhancing Security Vulnerability Detection Using CNN Models,EC4_NoActivationMech
+S1128,Assessment of Zero-Day Vulnerability using Machine Learning Approach,EC4_NoActivationMech
+S1133,C2Miner: Tricking IoT Malware into Revealing Live Command & Control Servers,EC4_NoActivationMech
+S1136,Communities of Inquiry for Offenders: Learning Malware Development on Asynchronous Platforms,EC4_NoActivationMech
+S1141,CoSec: On-the-Fly Security Hardening of Code LLMs via Supervised Co-decoding,EC4_NoActivationMech
+S1146,Detecting and Understanding Vulnerabilities in Language Models via Mechanistic Interpretability,EC5_NoSecurityOrSafety
+S1149,Enhancing Cyber Security Via Malware Classification using Tuna Swarm-Based Feature Selection with Optimal Deep Learning,EC3_OutOfScope_Domain
+S1154,Extracting Unlearned Information from LLMs with Activation Steering,EC7_IncidentalOrPeripheralMention
+S1155,Future Events as Backdoor Triggers: Investigating Temporal Vulnerabilities in LLMs,EC7_IncidentalOrPeripheralMention
+S1157,Graph Transformer Network Incorporating Sparse Representation for Multivariate Time Series Anomaly Detection,EC5_NoSecurityOrSafety
+S1158,Hybrid Artificial Fish Swarm Optimization with Deep Learning-Driven Cloud Assisted Cyberattack Detection,EC3_OutOfScope_Domain
+S1166,LIFT: Discriminant Classification Approach of Malware Family on Time Consistent Open Set,EC4_NoActivationMech
+S1173,MFEMDroid: A Novel Malware Detection Framework Using Combined Multitype Features and Ensemble Modeling,EC4_NoActivationMech
+S1174,Modeling of Bayesian-Based Optimized Transfer Learning Model for Cyber-Attack Detection in Internet of Things Assisted Resource Constrained Systems,EC3_OutOfScope_Domain
+S1179,On the Road to Proactive Vulnerability Analysis and Mitigation Leveraged by Software Defined Networks: A Systematic Review,EC2_SecondaryOrSurvey
+S1188,Quantum Guard: Pioneering Quantum-Based Malware Defense for IoT Devices,EC4_NoActivationMech
+S1194,Securing Your Web Applications: The Power of Bugbite Vulnerability Scanner,EC4_NoActivationMech
+S1195,Semantics or spelling? Probing contextual word embeddings with orthographic noise,EC4_NoActivationMech
+S1196,SGD3QN: Joint Stochastic Games and Dueling Double Deep Q-Networks for Defending Malware Propagation in Edge Intelligence-Enabled Internet of Things,EC4_NoActivationMech
+S1210,Trojan Activation Attack: Red-Teaming Large Language Models using Steering Vectors for Safety-Alignment,EC4_NoActivationMech
+S1213,Unmasking the Veiled: A Comprehensive Analysis of Android Evasive Malware,EC3_OutOfScope_Domain
+S1215,Using Optimized Artificial Intelligence Techniques to Prevent Cyber Security with the Internet of Things,EC4_NoActivationMech
+S1216,Vulnerability detection using BERT based LLM model with transparency obligation practice towards trustworthy AI,EC4_NoActivationMech
+S1218,A natural language processing approach to Malware classification,EC4_NoActivationMech
+S1230,An Improvised Machine Learning Model KNN for Malware Detection and Classification,EC4_NoActivationMech
+S1232,Anomaly based malware threat detection on Linux Systems,EC3_OutOfScope_Domain
+S1237,Cyber Security Threats and Countermeasures using Machine and Deep Learning Approaches: A Survey,EC2_SecondaryOrSurvey
+S1240,Deep Forest and Pruned Syntax Tree-Based Classification Method for Java Code Vulnerability,EC4_NoActivationMech
+S1241,Deep Learning and Metaheuristics based Cyber Threat Detection in Internet of Things Enabled Smart City Environment,EC3_OutOfScope_Domain
+S1242,DEEP LEARNING APPROACHES FOR IDENTIFYING CYBER ATTACKS IN DATA SCIENCE,EC4_NoActivationMech
+S1248,End to End Botnet Security in WSN,EC4_NoActivationMech
+S1254,Incorporating Signal Awareness in Source Code Modeling: An Application to Vulnerability Detection,EC4_NoActivationMech
+S1258,Isolated attosecond pulse generation from the interaction of intense laser pulse with solid density plasma,EC3_OutOfScope_Domain
+S1260,Learning Silhouettes with Group Sparse Autoencoders,EC3_OutOfScope_Domain
+S1263,Programming Language Vulnerability Detection and Interpretability with Language Models,EC2_SecondaryOrSurvey
+S1266,Robust Contrastive Language-Image Pretraining against Data Poisoning and Backdoor Attacks,EC3_OutOfScope_Domain
+S1270,Self-Supervised Latent Representations of Network Flows and Application to Darknet Traffic Classification,EC4_NoActivationMech
+S1272,Social Vulnerability to Pesticide Exposure in Children from an Agricultural Community in Mexico,EC4_NoActivationMech
+S1278,VDoTR: Vulnerability detection based on tensor representation of comprehensive code graphs,EC4_NoActivationMech
+S1279,VIGILANT: Vulnerability Detection Tool Against Fault-Injection Attacks for Locking Techniques,EC4_NoActivationMech
+S1281,A blockchain-orchestrated deep learning approach for secure data transmission in IoT-enabled healthcare system,EC3_OutOfScope_Domain
+S1282,A Comparative Analysis of Tree-Based Algorithms in Malware Detection,EC4_NoActivationMech
+S1285,A Near Real-Time Scheme for Collecting and Analyzing IoT Malware Artifacts at Scale,EC4_NoActivationMech
+S1286,A reflective XSS vulnerability detection method based on fuzzing test,EC4_NoActivationMech
+S1287,A Survey Of Packet Analysis For Network Forensics,EC2_SecondaryOrSurvey
+S1288,APMWMM: Approach to Probe Malware on Windows Machine using Machine Learning,EC4_NoActivationMech
+S1290,Blockchain and Deep Learning Empowered Secure Data Sharing Framework for Softwarized UAVs,EC3_OutOfScope_Domain
+S1294,Deep fake detection using a sparse auto encoder with a graph capsule dual graph CNN,EC3_OutOfScope_Domain
+S1298,Egg Density in Ovitrap and Effect of Temephos (ABATE) on Vulnerability of Aedes aegypti Mosquito Larvae in Rajabasa Raya Village Bandar Lampung City,EC4_NoActivationMech
+S1308,Intelligent IDS: Venus Fly-Trap Optimization with Honeypot Approach for Intrusion Detection and Prevention,EC4_NoActivationMech
+S1309,Intrusion Detection Method Based on SMOTE Transformation for Smart Grid Cybersecurity,EC4_NoActivationMech
+S1311,IoTCID: A Dynamic Detection Technology for Command Injection Vulnerabilities in IoT Devices,EC4_NoActivationMech
+S1313,MalNet: a binary-centric network-level profiling of IoT malware,EC4_NoActivationMech
+S1314,MALWARE CLASSIFICATION OF DECOMPILED WINDOWS EXECUTABLES USING TRANSFER LEARNING TECHNIQUES,EC4_NoActivationMech
+S1316,On Efficient and Secure Code-based Masking: A Pragmatic Evaluation,EC4_NoActivationMech
+S1321,Review of Botnet Attack Detection in SDN-Enabled IoT Using Machine Learning,EC4_NoActivationMech
+S1326,SelfAPR: Self-supervised Program Repair with Test Execution Diagnostics,EC4_NoActivationMech
+S1327,Smart contract vulnerability detection based on variant LSTM,EC4_NoActivationMech
+S1350,Morpheus II: A RISC-V Security Extension for Protecting Vulnerable Software and Hardware,EC4_NoActivationMech
+S1357,Probing AndroVul dataset for studies on Android malware classification,EC4_NoActivationMech
+S1358,Probing model signal-awareness via prediction-preserving input minimization,EC4_NoActivationMech
+S1359,Q-learning and LSTM based deep active learning strategy for malware defense in industrial IoT applications,EC4_NoActivationMech
+S1369,SSAE - DeepCNN Model for Network Intrusion Detection,EC3_OutOfScope_Domain
+S1373,Towards a systematic description of the field using bibliometric analysis: malware evolution,EC4_NoActivationMech
+S1376,User Behavior Analysis with RNN and Graph Neural Networks,EC4_NoActivationMech
+S1382,DecIED: Scalable k-Anonymous Deception for IEC61850-Compliant Smart Grid Systems,EC3_OutOfScope_Domain
+S1383,Deep Learning in Malware Identification and Classification,EC4_NoActivationMech
+S1385,Malware Guard Extension: abusing Intel SGX to conceal cache attacks,EC4_NoActivationMech
+S1386,Scarecrow: Deactivating Evasive Malware via Its Own Evasive Logic,EC4_NoActivationMech
+S1387,SEDMDroid: An Enhanced Stacking Ensemble Framework for Android Malware Detection,EC4_NoActivationMech
+S1388,The First Step Towards Modeling Unbreakable Malware,EC4_NoActivationMech
+SB002,Securing Code Understanding: Detecting Natural Backdoor Vulnerability in Code Language Models,EC4_NoActivationMech

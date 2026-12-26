@@ -1,0 +1,15 @@
+id,title,doi,reason
+S0032,Ablating Safety: Mechanisms for Removing Alignment in Language Models for Security Applications,10.48550/arxiv.2605.17413,Include R. Four sandboxed functions in Table 5.
+S0036,Actionable Activation Directions for Detecting and Mitigating Emergent Misalignment Across Language Model Families,10.48550/arxiv.2606.20225,"Spillover on non-coding prompts, not a security test on generated programs."
+S0255,Do Hallucination Neurons Generalize? Evidence from Cross-Domain Transfer in LLMs,10.48550/arxiv.2604.19765,Devign subset labels hallucination in a response. No direct vulnerability predictor evaluated by that probe. See arXiv 2604.19765 neuron extraction.
+S0275,Emergent Misalignment Recruits a Pre-existing Persona Subspace,10.48550/arxiv.2607.21356,"Training on insecure code, outcome is alignment movement."
+S0327,From Narrow Unlearning to Emergent Misalignment in LLMs,10.18653/v1/2026.acl-short.32,Unlearning and generalized misalignment.
+S0467,Misalignment Has a Personality: A Big Five Account of Emergent Misalignment,10.48550/arxiv.2607.26389,Personality account of downstream misalignment.
+S0471,Mixed-Initiative Mining of Root-Cause Analyses into Audit Priors for C/C++ Vulnerability Hunting,10.48550/arxiv.2611.31744,Audit priors rather than a change or measurement of internal model states.
+S0503,"Open Data Repository for ""The Limitations of Prompt Engineering in Mitigating LLM Code Vulnerabilities"" (50 Primary Studies)",10.5281/zenodo.24085427,Data artifact.
+S0524,Persona Features Control Emergent Misalignment,10.48550/arxiv.2506.19823,Personality and general responses after training on insecure code.
+S0591,"Replication package for ""Peeling Back Surface Shortcuts: A Layered Counterfactual Audit of Paired Code Security Datasets for Linear Probing""",10.5281/zenodo.24707020,Replication artifact.
+S0799,Unfair and Unsafe: Everyday Bias Triggers Emergent Misalignment,10.48550/arxiv.2610.15961,Training exposure and misalignment on other tasks.
+S0807,Unsupervised Identification and Removal of Spurious Correlations During Fine-Tuning,10.48550/arxiv.2605.27676,Downstream general misalignment rather than a software check.
+S0921,CoSEFA: An LLM-Based Programming Assistant for Secure Code Generation via Supervised Co-Decoding,10.1145/3696630.3728609,Co-decoding assistant without identified internal-state measurement.
+S1141,CoSec: On-the-Fly Security Hardening of Code LLMs via Supervised Co-decoding,10.1145/3650212.3680371,Output co-decoding. Internal access discussed as a limitation.

@@ -1,0 +1,13 @@
+panel,held,best_option,random_choice_loss,worst_loss,joint_rule_loss
+IV,Llama,1,2.46,3.73,0.0
+IV,Mistral,1,5.37,11.6,0.0
+IV,DeepSeek,1,6.83,13.0,0.0
+IV,StarCoder,1,1.7,4.2,0.0
+SE8,Llama,SafeEdit,9.55,23.74,0.0
+SE8,CodeGen,SafeEdit,5.95,13.3,0.0
+SE8,DeepSeek,SafeEdit,5.82,9.22,0.0
+SE8,Qwen,SafeEdit,4.61,8.21,0.0
+SE8,StarCoder,SafeEdit,6.41,12.38,0.0
+DG1,Qwen,DeepGuard,10.03,17.02,0.0
+DG1,DeepSeek,CodeGuard+,11.78,21.0,6.56
+DG1,Seed,DeepGuard,10.33,18.95,16.89

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this package, please cite it together with the paper.
+type: software
+title: "Replication package for: Metric choice and model transfer in secure code generation: A secondary analysis of published evaluations"
+authors:
+  - family-names: Ananbeh
+    given-names: Obieda
+    affiliation: Department of Computer Science, Oakland University
+  - family-names: Alnozami
+    given-names: Wala
+    affiliation: Department of Computer Science, Oakland University
+version: 1.0.0
+license: MIT

@@ -1,0 +1,91 @@
+arxiv_id,title,basis,note
+2308.11161,Adversarial Attacks on Code Models with Discriminative Graph Patterns,title and abstract,not advanced
+2402.05636,The Impact of AI Tool on Engineering at ANZ Bank An Empirical Study on GitHub Copilot within Corporate Environment,title and abstract,not advanced
+2403.12196,Leveraging Large Language Models to Detect npm Malicious Packages,title and abstract,not advanced
+2405.09318,Transfer Learning in Pre-Trained Large Language Models for Malware Detection Based on System Calls,title and abstract,not advanced
+2406.05892,Security Vulnerability Detection with Multitask Self-Instructed Fine-Tuning of Large Language Models,title and abstract,not advanced
+2409.15154,RMCBench: Benchmarking Large Language Models' Resistance to Malicious Code,title and abstract,not advanced
+2502.18862,One-shot Optimized Steering Vectors Mediate Safety-relevant Behaviors in LLMs,title and abstract,not advanced
+2503.13654,SOSecure: Safer Code Generation with RAG and StackOverflow Discussions,title and abstract,not advanced
+2504.00018,SandboxEval: Towards Securing Test Environment for Untrusted Code,title and abstract,not advanced
+2504.04685,Generative Large Language Model usage in Smart Contract Vulnerability Detection,title and abstract,not advanced
+2504.12034,OpDiffer: LLM-Assisted Opcode-Level Differential Testing of Ethereum Virtual Machine,title and abstract,not advanced
+2504.12234,MOS: Towards Effective Smart Contract Vulnerability Detection through Mixture-of-Experts Tuning of Large Language Models,title and abstract,not advanced
+2505.10375,Are Sparse Autoencoders Useful for Java Function Bug Detection?,text opened,"ineligible: functional bug datasets, no security endpoint"
+2505.24451,LPASS: Linear Probes as Stepping Stones for vulnerability detection using compressed LLMs,title and abstract,already assessed in the map
+2506.05242,SECNEURON: Reliable and Flexible Abuse Control in Local LLMs via Hybrid Neuron Encryption,title and abstract,not advanced
+2506.19480,PhishingHook: Catching Phishing Ethereum Smart Contracts leveraging EVM Opcodes,title and abstract,not advanced
+2506.19823,Persona Features Control Emergent Misalignment,title and abstract,not advanced
+2506.23034,Guiding AI to Fix Its Own Flaws: An Empirical Study on LLM-Driven Secure Code Generation,title and abstract,not advanced
+2507.03662,Re-Emergent Misalignment: How Narrow Fine-Tuning Erodes Safety Alignment in LLMs,title and abstract,not advanced
+2507.09508,A Mixture of Linear Corrections Generates Secure Code,title and abstract,already assessed in the map
+2507.22063,RedCoder: Automated Multi-Turn Red Teaming for Code LLMs,title and abstract,not advanced
+2508.01332,BlockA2A: Towards Secure and Verifiable Agent-to-Agent Interoperability,title and abstract,not advanced
+2509.11523,VulAgent: Hypothesis-Validation based Multi-Agent Vulnerability Detection,title and abstract,not advanced
+2510.12186,iCodeReviewer: Improving Secure Code Review with Mixture of Prompts,title and abstract,not advanced
+2510.14522,Lexo: Eliminating Stealthy Supply-Chain Attacks via LLM-Assisted Program Regeneration,title and abstract,not advanced
+2511.09134,"One Signature, Multiple Payments: Demystifying and Detecting Signature Replay Vulnerabilities in Smart Contracts",title and abstract,not advanced
+2511.13341,An LLM-based Quantitative Framework for Evaluating High-Stealthy Backdoor Risks in OSS Supply Chains,title and abstract,not advanced
+2511.15456,Know Your Intent: An Autonomous Multi-Perspective LLM Agent Framework for DeFi User Transaction Intent Mining,title and abstract,not advanced
+2511.17666,Evaluating Adversarial Vulnerabilities in Modern Large Language Models,title and abstract,not advanced
+2511.23213,GAPS: Targeted Execution of Android Apps via Static Path Reconstruction,title and abstract,not advanced
+2512.04611,PBFuzz: Agentic Directed Fuzzing for PoV Generation,title and abstract,not advanced
+2512.07533,VulnLLM-R: Specialized Reasoning LLM with Agent Scaffold for Vulnerability Detection,title and abstract,not advanced
+2512.18542,SecureCode: A Production-Grade Multi-Turn Dataset for Training Security-Aware Code Generation Models,title and abstract,not advanced
+2512.21132,AutoBaxBuilder: Bootstrapping Code Security Benchmarking,title and abstract,not advanced
+2512.21354,Reflection-Driven Control for Trustworthy Code Agents,title and abstract,not advanced
+2601.18847,MulVul: Retrieval-augmented Multi-Agent Code Vulnerability Detection via Cross-Model Prompt Evolution,title and abstract,not advanced
+2601.19239,LLM-based Vulnerability Detection at Project Scale: An Empirical Study,title and abstract,not advanced
+2601.22655,Do Fine-Tuned LLMs Understand Vulnerabilities? An Investigation into the Semantic Trap,title and abstract,not advanced
+2602.01187,"Autoregressive, Yet Revisable: In Decoding Revision for Secure Code Generation",title and abstract,not advanced
+2602.10778,GoodVibe: Security-by-Vibe for LLM-Based Code Generation,text opened,"not added: gradient-ranked neurons with weight updates, separate security judge and utility tests, no joint rate"
+2603.11212,Security-by-Design for LLM-Based Code Generation: Leveraging Internal Representations for Concept-Driven Steering Mechanisms,title and abstract,already assessed in the map
+2603.28309,VulnScout-C: A Lightweight Transformer for C Code Vulnerability Detection,title and abstract,not advanced
+2604.03860,LiquiLM: Bridging the Semantic Gap in Liquidity Flaw Audit via DCN and LLMs,title and abstract,not advanced
+2604.04426,Network-Level Guardrails against Supply-Chain Vulnerabilities in Agentic Systems,title and abstract,not advanced
+2604.08407,Your Agent Is Mine: Measuring Malicious Intermediary Attacks on the LLM Supply Chain,title and abstract,not advanced
+2604.10767,VulWeaver: Weaving Broken Semantics for Grounded Vulnerability Detection,title and abstract,not advanced
+2604.16697,Surgical Repair of Insecure Code Generation in LLMs,title and abstract,already assessed in the map
+2604.19031,SAGE: Signal-Amplified Guided Embeddings for LLM-based Vulnerability Detection,title and abstract,already assessed in the map
+2604.19765,Do Hallucination Neurons Generalize? Evidence from Cross-Domain Transfer in LLMs,title and abstract,not advanced
+2604.27714,How Code Representation Shapes False-Positive Dynamics in Cross-Language LLM Vulnerability Detection,title and abstract,not advanced
+2605.07324,Activation Differences Reveal Backdoors: A Comparison of SAE Architectures,title and abstract,already assessed in the map
+2605.26158,Furina: Fragmented Uncertainty-Driven Refusal Instability Attack,title and abstract,not advanced
+2605.27631,Poison with Style: A Practical Poisoning Attack on Code Large Language Models,title and abstract,not advanced
+2605.27676,Unsupervised Identification and Removal of Spurious Correlations During Fine-Tuning,title and abstract,not advanced
+2605.29737,Minimal Prompt Perturbations Lead to Code Vulnerabilities: Prompt Fragility and Hidden-State Signals in Coding LLMs,title and abstract,already assessed in the map
+2605.29901,Dissecting the Black Box: Circuit-Level Analysis of LLM Vulnerability Detection,title and abstract,already assessed in the map
+2606.16244,Activating Latent Security Knowledge through LLM-Guided Risk Analysis for Secure Code Generation,title and abstract,already assessed in the map
+2606.19191,PhantomSkill: Malicious Code Injection in Agent Skill Ecosystems,title and abstract,not advanced
+2606.19474,Secure Coding Drift in LLM-Assisted Post-Quantum Cryptography Development: A Gamified Fix,title and abstract,not advanced
+2606.20225,Actionable Activation Directions for Detecting and Mitigating Emergent Misalignment Across Language Model Families,title and abstract,not advanced
+2606.28962,FlipGuard: Defending Large Language Models Against Quantization-Conditioned Backdoor Attacks,title and abstract,not advanced
+2606.29239,QuantGuard: Learnable Rounding for Repairing Quantization-Conditioned Backdoors in LLMs,title and abstract,not advanced
+2607.04729,"RustMizan: A Compilable, Contamination-Aware Benchmarking Framework for Rust Vulnerabilities",title and abstract,not advanced
+2607.07461,Mitigating Taint-Style Vulnerabilities in MCP Servers via Security-Aware Tool Descriptions,title and abstract,not advanced
+2607.10221,Which Neurons Detect Malicious Code? A Probing Study of LLM Security Knowledge,title and abstract,already assessed in the map
+2607.14628,Routing Ceilings Are Domain-Independent: Structural Prior Injection in Code Security Vulnerability Detection,title and abstract,not advanced
+2607.24964,ALIBI: Adaptive Agentic Attacks on LLM-Based Vulnerability Detectors via Adversarial Code Comments,title and abstract,not advanced
+2607.26389,Misalignment Has a Personality: A Big Five Account of Emergent Misalignment,title and abstract,not advanced
+2607.28529,CoGate: Confidence-Gated Co-Decoding for Secure Code Generation,title and abstract,not advanced
+2608.06795,LoRAScan: Detecting Backdoor Prompts in Low-Rank Adapters for Large Language Models via Down-Projection Activation Spikes,title and abstract,not advanced
+2608.15893,Breaking and Defending LLM-Powered Social Media Bot Detection Systems,title and abstract,not advanced
+2608.16970,Probing the Prefill: Detecting Code Vulnerabilities via Latent Activations,title and abstract,already assessed in the map
+2609.01023,AKRASIA: Stealthy Backdoor Attack on Reasoning-based Code LLMs,title and abstract,not advanced
+2609.10945,A Vulnerability-Labeled Dataset of AI-Assisted C/C++ Functions from Real Production Repositories,title and abstract,not advanced
+2609.11008,DeFiFusion: Combining Transaction Events with Smart Contracts to Detect Price Manipulation Attacks,title and abstract,not advanced
+2609.14475,EchoFuzz: Empowering Smart Contract Fuzzing with Large Language Models,title and abstract,not advanced
+2609.25498,Universal Procedural Boundary Decision Map: Constant-Storage Real-Time Edge Triage Across Heterogeneous Domains,title and abstract,not advanced
+2609.28996,DistillGuard: Malicious NPM Package Detection and API Attack Chain Analysis via Static Graph and LLM Distillation,title and abstract,not advanced
+2609.35291,Narrow Multimodal Fine-Tuning Can Induce Emergent Misalignment,title and abstract,not advanced
+2610.00354,Proof-Gated Signing: Solver-Checked Transaction Guards that Hold Under State Drift for Onchain AI Agents,title and abstract,not advanced
+2610.02544,CITADEL: CWE-Guided Insertion of Hardware Trojans via Analysis of DFG-Enabled LLMs,title and abstract,not advanced
+2610.04992,ContractLens: Latent Security Knowledge for Malicious Smart Contract Detection,title and abstract,already assessed in the map
+2610.05139,Hidden in the Comments: A Context-Injection Attack Surface in Code LLMs,title and abstract,not advanced
+2610.05793,Topology-Conditioned Backdoors: Language Models That Insert Vulnerabilities When They Infer They Are in a Multi-Agent System,title and abstract,not advanced
+2610.15961,Unfair and Unsafe: Everyday Bias Triggers Emergent Misalignment,title and abstract,not advanced
+2610.17907,SpecCloak: Probing Harmful Code Generation through Engineering Specifications,title and abstract,not advanced
+2610.25133,"Many Repairs, One Direction: Steering Code Models Toward Safer Cryptographic API Use",title and abstract,already assessed in the map
+2610.27257,When Models Know but Can't Linearly Say: Relational Encoding Limits Linear Vulnerability Classification in Code LLMs,title and abstract,already assessed in the map
+2611.10843,Agents of Chaos: A Systematization of Knowledge (SoK) on Malicious Attacks on Agentic AI Systems,title and abstract,not advanced
+2611.31744,Mixed-Initiative Mining of Root-Cause Analyses into Audit Priors for C/C++ Vulnerability Hunting,title and abstract,not advanced

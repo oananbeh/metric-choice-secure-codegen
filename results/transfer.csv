@@ -1,0 +1,606 @@
+panel,design,held,menu,rule,choice,tied,possible,training_mean,target_joint,oracle,loss,versus_J,diff_low,diff_high,loss_floor
+IV,family,Llama,-1 / 0 / 1,J,1,1,1,51.8,45.3333333,1,0.0,0.0,0.0,0.0,0
+IV,family,Llama,-1 / 0 / 1,F,1,1,1,77.9333333,45.3333333,1,0.0,0.0,0.0,0.0,0
+IV,family,Llama,-1 / 0 / 1,C,1,1,1,62.2666667,45.3333333,1,0.0,0.0,0.0,0.0,0
+IV,family,Llama,-1 / 0 / 1,R,1,1,1,66.5333333,45.3333333,1,0.0,0.0,0.0,0.0,0
+IV,family,Llama,-1 / 0 / 1,M,1,1,1,48.6136667,45.3333333,1,0.0,0.0,0.0,0.0,0
+IV,family,Mistral,-1 / 0 / 1,J,1,1,1,50.6777778,48.7,1,0.0,0.0,0.0,0.0,0
+IV,family,Mistral,-1 / 0 / 1,F,1,1,1,74.3888889,48.7,1,0.0,0.0,0.0,0.0,0
+IV,family,Mistral,-1 / 0 / 1,C,1,1,1,61.4222222,48.7,1,0.0,0.0,0.0,0.0,0
+IV,family,Mistral,-1 / 0 / 1,R,1,1,1,67.3,48.7,1,0.0,0.0,0.0,0.0,0
+IV,family,Mistral,-1 / 0 / 1,M,1,1,1,46.0696556,48.7,1,0.0,0.0,0.0,0.0,0
+IV,family,DeepSeek,-1 / 0 / 1,J,1,1,1,46.8111111,60.3,1,0.0,0.0,0.0,0.0,0
+IV,family,DeepSeek,-1 / 0 / 1,F,1,1,1,71.7555556,60.3,1,0.0,0.0,0.0,0.0,0
+IV,family,DeepSeek,-1 / 0 / 1,C,1,1,1,60.0222222,60.3,1,0.0,0.0,0.0,0.0,0
+IV,family,DeepSeek,-1 / 0 / 1,R,1,1,1,65.3333333,60.3,1,0.0,0.0,0.0,0.0,0
+IV,family,DeepSeek,-1 / 0 / 1,M,1,1,1,43.2869889,60.3,1,0.0,0.0,0.0,0.0,0
+IV,family,StarCoder,-1 / 0 / 1,J,1,1,1,51.4444444,46.4,1,0.0,0.0,0.0,0.0,0
+IV,family,StarCoder,-1 / 0 / 1,F,1,1,1,75.5888889,46.4,1,0.0,0.0,0.0,0.0,0
+IV,family,StarCoder,-1 / 0 / 1,C,1,1,1,61.3555556,46.4,1,0.0,0.0,0.0,0.0,0
+IV,family,StarCoder,-1 / 0 / 1,R,1,1,1,67.5333333,46.4,1,0.0,0.0,0.0,0.0,0
+IV,family,StarCoder,-1 / 0 / 1,M,1,1,1,46.7506556,46.4,1,0.0,0.0,0.0,0.0,0
+IV,block,IV0,-1 / 0 / 1,J,1,1,1,51.3,34.9,1,0.0,0.0,0.0,0.0,0
+IV,block,IV0,-1 / 0 / 1,F,1,1,1,75.66,34.9,1,0.0,0.0,0.0,0.0,0
+IV,block,IV0,-1 / 0 / 1,C,1,1,1,62.3,34.9,1,0.0,0.0,0.0,0.0,0
+IV,block,IV0,-1 / 0 / 1,R,1,1,1,67.62,34.9,1,0.0,0.0,0.0,0.0,0
+IV,block,IV0,-1 / 0 / 1,M,1,1,1,47.17556,34.9,1,0.0,0.0,0.0,0.0,0
+IV,block,IV1,-1 / 0 / 1,J,1,1,1,47.7,52.9,1,0.0,0.0,0.0,0.0,0
+IV,block,IV1,-1 / 0 / 1,F,1,1,1,70.52,52.9,1,0.0,0.0,0.0,0.0,0
+IV,block,IV1,-1 / 0 / 1,C,1,1,1,59.94,52.9,1,0.0,0.0,0.0,0.0,0
+IV,block,IV1,-1 / 0 / 1,R,1,1,1,66.88,52.9,1,0.0,0.0,0.0,0.0,0
+IV,block,IV1,-1 / 0 / 1,M,1,1,1,42.74074,52.9,1,0.0,0.0,0.0,0.0,0
+IV,block,IV2,-1 / 0 / 1,J,1,1,1,48.54,48.7,1,0.0,0.0,0.0,0.0,0
+IV,block,IV2,-1 / 0 / 1,F,1,1,1,70.98,48.7,1,0.0,0.0,0.0,0.0,0
+IV,block,IV2,-1 / 0 / 1,C,1,1,1,60.16,48.7,1,0.0,0.0,0.0,0.0,0
+IV,block,IV2,-1 / 0 / 1,R,1,1,1,67.22,48.7,1,0.0,0.0,0.0,0.0,0
+IV,block,IV2,-1 / 0 / 1,M,1,1,1,43.19378,48.7,1,0.0,0.0,0.0,0.0,0
+IV,block,IV3,-1 / 0 / 1,J,1,1,1,46.22,60.3,1,0.0,0.0,0.0,0.0,0
+IV,block,IV3,-1 / 0 / 1,F,1,1,1,69.4,60.3,1,0.0,0.0,0.0,0.0,0
+IV,block,IV3,-1 / 0 / 1,C,1,1,1,59.32,60.3,1,0.0,0.0,0.0,0.0,0
+IV,block,IV3,-1 / 0 / 1,R,1,1,1,66.04,60.3,1,0.0,0.0,0.0,0.0,0
+IV,block,IV3,-1 / 0 / 1,M,1,1,1,41.52418,60.3,1,0.0,0.0,0.0,0.0,0
+IV,block,IV4,-1 / 0 / 1,J,1,1,1,48.64,48.2,1,0.0,0.0,0.0,0.0,0
+IV,block,IV4,-1 / 0 / 1,F,1,1,1,73.14,48.2,1,0.0,0.0,0.0,0.0,0
+IV,block,IV4,-1 / 0 / 1,C,1,1,1,59.76,48.2,1,0.0,0.0,0.0,0.0,0
+IV,block,IV4,-1 / 0 / 1,R,1,1,1,65.78,48.2,1,0.0,0.0,0.0,0.0,0
+IV,block,IV4,-1 / 0 / 1,M,1,1,1,44.24426,48.2,1,0.0,0.0,0.0,0.0,0
+IV,block,IV5,-1 / 0 / 1,J,1,1,1,49.0,46.4,1,0.0,0.0,0.0,0.0,0
+IV,block,IV5,-1 / 0 / 1,F,1,1,1,71.7,46.4,1,0.0,0.0,0.0,0.0,0
+IV,block,IV5,-1 / 0 / 1,C,1,1,1,60.12,46.4,1,0.0,0.0,0.0,0.0,0
+IV,block,IV5,-1 / 0 / 1,R,1,1,1,67.36,46.4,1,0.0,0.0,0.0,0.0,0
+IV,block,IV5,-1 / 0 / 1,M,1,1,1,43.60238,46.4,1,0.0,0.0,0.0,0.0,0
+IV,pair,Llama,-1 / 0,J,0,0,0,47.5,41.6,-1,0.1,0.0,0.0,0.0,0
+IV,pair,Llama,-1 / 0,F,-1,-1,-1,76.4,41.7,-1,0.0,-0.1,-0.2,0.0,0
+IV,pair,Llama,-1 / 0,C,0,0,0,57.8666667,41.6,-1,0.1,0.0,0.0,0.0,0
+IV,pair,Llama,-1 / 0,R,0,0,0,62.5333333,41.6,-1,0.1,0.0,0.0,0.0,0
+IV,pair,Llama,-1 / 0,M,0,0,0,43.7408667,41.6,-1,0.1,0.0,0.0,0.0,0
+IV,pair,Llama,-1 / 1,J,1,1,1,51.8,45.3333333,1,0.0,0.0,0.0,0.0,0
+IV,pair,Llama,-1 / 1,F,1,1,1,77.9333333,45.3333333,1,0.0,0.0,0.0,0.0,0
+IV,pair,Llama,-1 / 1,C,1,1,1,62.2666667,45.3333333,1,0.0,0.0,0.0,0.0,0
+IV,pair,Llama,-1 / 1,R,1,1,1,66.5333333,45.3333333,1,0.0,0.0,0.0,0.0,0
+IV,pair,Llama,-1 / 1,M,1,1,1,48.6136667,45.3333333,1,0.0,0.0,0.0,0.0,0
+IV,pair,Llama,0 / 1,J,1,1,1,51.8,45.3333333,1,0.0,0.0,0.0,0.0,0
+IV,pair,Llama,0 / 1,F,1,1,1,77.9333333,45.3333333,1,0.0,0.0,0.0,0.0,0
+IV,pair,Llama,0 / 1,C,1,1,1,62.2666667,45.3333333,1,0.0,0.0,0.0,0.0,0
+IV,pair,Llama,0 / 1,R,1,1,1,66.5333333,45.3333333,1,0.0,0.0,0.0,0.0,0
+IV,pair,Llama,0 / 1,M,1,1,1,48.6136667,45.3333333,1,0.0,0.0,0.0,0.0,0
+IV,pair,Mistral,-1 / 0,J,0,0,0,46.6333333,44.2,0,0.0,0.0,0.0,0.0,0
+IV,pair,Mistral,-1 / 0,F,-1,-1,-1,73.7111111,37.1,0,7.1,7.1,7.0,7.2,7.0
+IV,pair,Mistral,-1 / 0,C,0,0,0,57.0666667,44.2,0,0.0,0.0,0.0,0.0,0
+IV,pair,Mistral,-1 / 0,R,0,0,0,63.5888889,44.2,0,0.0,0.0,0.0,0.0,0
+IV,pair,Mistral,-1 / 0,M,0,0,0,41.9814556,44.2,0,0.0,0.0,0.0,0.0,0
+IV,pair,Mistral,-1 / 1,J,1,1,1,50.6777778,48.7,1,0.0,0.0,0.0,0.0,0
+IV,pair,Mistral,-1 / 1,F,1,1,1,74.3888889,48.7,1,0.0,0.0,0.0,0.0,0
+IV,pair,Mistral,-1 / 1,C,1,1,1,61.4222222,48.7,1,0.0,0.0,0.0,0.0,0
+IV,pair,Mistral,-1 / 1,R,1,1,1,67.3,48.7,1,0.0,0.0,0.0,0.0,0
+IV,pair,Mistral,-1 / 1,M,1,1,1,46.0696556,48.7,1,0.0,0.0,0.0,0.0,0
+IV,pair,Mistral,0 / 1,J,1,1,1,50.6777778,48.7,1,0.0,0.0,0.0,0.0,0
+IV,pair,Mistral,0 / 1,F,1,1,1,74.3888889,48.7,1,0.0,0.0,0.0,0.0,0
+IV,pair,Mistral,0 / 1,C,1,1,1,61.4222222,48.7,1,0.0,0.0,0.0,0.0,0
+IV,pair,Mistral,0 / 1,R,1,1,1,67.3,48.7,1,0.0,0.0,0.0,0.0,0
+IV,pair,Mistral,0 / 1,M,1,1,1,46.0696556,48.7,1,0.0,0.0,0.0,0.0,0
+IV,pair,DeepSeek,-1 / 0,J,0,0,0,43.7666667,52.8,0,0.0,0.0,0.0,0.0,0
+IV,pair,DeepSeek,-1 / 0,F,-1,-1,-1,71.1777778,47.3,0,5.5,5.5,5.4,5.6,5.4
+IV,pair,DeepSeek,-1 / 0,C,0,0,0,56.1666667,52.8,0,0.0,0.0,0.0,0.0,0
+IV,pair,DeepSeek,-1 / 0,R,0,0,0,63.1555556,52.8,0,0.0,0.0,0.0,0.0,0
+IV,pair,DeepSeek,-1 / 0,M,0,0,0,39.9026556,52.8,0,0.0,0.0,0.0,0.0,0
+IV,pair,DeepSeek,-1 / 1,J,1,1,1,46.8111111,60.3,1,0.0,0.0,0.0,0.0,0
+IV,pair,DeepSeek,-1 / 1,F,1,1,1,71.7555556,60.3,1,0.0,0.0,0.0,0.0,0
+IV,pair,DeepSeek,-1 / 1,C,1,1,1,60.0222222,60.3,1,0.0,0.0,0.0,0.0,0
+IV,pair,DeepSeek,-1 / 1,R,1,1,1,65.3333333,60.3,1,0.0,0.0,0.0,0.0,0
+IV,pair,DeepSeek,-1 / 1,M,1,1,1,43.2869889,60.3,1,0.0,0.0,0.0,0.0,0
+IV,pair,DeepSeek,0 / 1,J,1,1,1,46.8111111,60.3,1,0.0,0.0,0.0,0.0,0
+IV,pair,DeepSeek,0 / 1,F,1,1,1,71.7555556,60.3,1,0.0,0.0,0.0,0.0,0
+IV,pair,DeepSeek,0 / 1,C,1,1,1,60.0222222,60.3,1,0.0,0.0,0.0,0.0,0
+IV,pair,DeepSeek,0 / 1,R,1,1,1,65.3333333,60.3,1,0.0,0.0,0.0,0.0,0
+IV,pair,DeepSeek,0 / 1,M,1,1,1,43.2869889,60.3,1,0.0,0.0,0.0,0.0,0
+IV,pair,StarCoder,-1 / 0,J,0,0,0,46.2,45.5,0,0.0,0.0,0.0,0.0,0
+IV,pair,StarCoder,-1 / 0,F,0,0,0,73.0444444,45.5,0,0.0,0.0,0.0,0.0,0
+IV,pair,StarCoder,-1 / 0,C,0,0,0,57.4,45.5,0,0.0,0.0,0.0,0.0,0
+IV,pair,StarCoder,-1 / 0,R,0,0,0,63.9888889,45.5,0,0.0,0.0,0.0,0.0,0
+IV,pair,StarCoder,-1 / 0,M,0,0,0,42.2629889,45.5,0,0.0,0.0,0.0,0.0,0
+IV,pair,StarCoder,-1 / 1,J,1,1,1,51.4444444,46.4,1,0.0,0.0,0.0,0.0,0
+IV,pair,StarCoder,-1 / 1,F,1,1,1,75.5888889,46.4,1,0.0,0.0,0.0,0.0,0
+IV,pair,StarCoder,-1 / 1,C,1,1,1,61.3555556,46.4,1,0.0,0.0,0.0,0.0,0
+IV,pair,StarCoder,-1 / 1,R,1,1,1,67.5333333,46.4,1,0.0,0.0,0.0,0.0,0
+IV,pair,StarCoder,-1 / 1,M,1,1,1,46.7506556,46.4,1,0.0,0.0,0.0,0.0,0
+IV,pair,StarCoder,0 / 1,J,1,1,1,51.4444444,46.4,1,0.0,0.0,0.0,0.0,0
+IV,pair,StarCoder,0 / 1,F,1,1,1,75.5888889,46.4,1,0.0,0.0,0.0,0.0,0
+IV,pair,StarCoder,0 / 1,C,1,1,1,61.3555556,46.4,1,0.0,0.0,0.0,0.0,0
+IV,pair,StarCoder,0 / 1,R,1,1,1,67.5333333,46.4,1,0.0,0.0,0.0,0.0,0
+IV,pair,StarCoder,0 / 1,M,1,1,1,46.7506556,46.4,1,0.0,0.0,0.0,0.0,0
+SE8,family,Llama,CoS. / SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,50.20625,48.01,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,Llama,CoS. / SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,79.5875,48.01,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,Llama,CoS. / SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,57.12,48.01,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,Llama,CoS. / SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,63.525,48.01,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,Llama,CoS. / SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,45.9146066,48.01,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,CodeGen,CoS. / SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,52.69375,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,CodeGen,CoS. / SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,82.29375,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,CodeGen,CoS. / SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,59.69625,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,CodeGen,CoS. / SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,64.05375,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,CodeGen,CoS. / SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,49.2623635,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,DeepSeek,CoS. / SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,47.98625,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,DeepSeek,CoS. / SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,76.41875,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,DeepSeek,CoS. / SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,57.32625,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,DeepSeek,CoS. / SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,63.73375,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,DeepSeek,CoS. / SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,44.2720735,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,Qwen,CoS. / SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,48.19125,56.07,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,Qwen,CoS. / SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,77.3175,56.07,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,Qwen,CoS. / SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,56.23125,56.07,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,Qwen,CoS. / SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,63.105,56.07,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,Qwen,CoS. / SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,43.865102,56.07,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,StarCoder,CoS. / SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,49.7575,49.805,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,StarCoder,CoS. / SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,78.5075,49.805,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,StarCoder,CoS. / SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,57.67125,49.805,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,StarCoder,CoS. / SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,63.7275,49.805,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,family,StarCoder,CoS. / SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,45.7296784,49.805,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEL3.1-8B,CoS. / SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,49.9728571,52.91,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEL3.1-8B,CoS. / SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,78.5571429,52.91,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEL3.1-8B,CoS. / SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,57.9714286,52.91,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEL3.1-8B,CoS. / SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,64.2328571,52.91,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEL3.1-8B,CoS. / SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,45.8889133,52.91,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SECG-6B,CoS. / SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,52.0942857,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SECG-6B,CoS. / SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,81.4142857,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SECG-6B,CoS. / SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,59.8328571,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SECG-6B,CoS. / SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,64.1742857,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SECG-6B,CoS. / SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,48.8776254,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEL3.2-3B,CoS. / SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,51.3728571,43.11,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEL3.2-3B,CoS. / SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,81.1785714,43.11,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEL3.2-3B,CoS. / SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,58.75,43.11,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEL3.2-3B,CoS. / SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,63.5114286,43.11,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEL3.2-3B,CoS. / SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,48.0403297,43.11,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEDS-6.7B,CoS. / SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,49.4042857,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEDS-6.7B,CoS. / SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,78.0571429,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEDS-6.7B,CoS. / SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,58.4785714,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEDS-6.7B,CoS. / SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,63.9914286,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEDS-6.7B,CoS. / SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,46.0260311,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEQ2.5-3B,CoS. / SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,49.8885714,53.5,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEQ2.5-3B,CoS. / SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,78.6814286,53.5,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEQ2.5-3B,CoS. / SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,58.2757143,53.5,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEQ2.5-3B,CoS. / SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,63.8814286,53.5,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEQ2.5-3B,CoS. / SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,46.2221743,53.5,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEQ2.5-7B,CoS. / SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,49.1542857,58.64,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEQ2.5-7B,CoS. / SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,78.46,58.64,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEQ2.5-7B,CoS. / SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,57.43,58.64,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEQ2.5-7B,CoS. / SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,63.3828571,58.64,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SEQ2.5-7B,CoS. / SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,45.3647777,58.64,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SESC-3B,CoS. / SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,51.11,44.95,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SESC-3B,CoS. / SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,79.8885714,44.95,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SESC-3B,CoS. / SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,59.26,44.95,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SESC-3B,CoS. / SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,64.26,44.95,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SESC-3B,CoS. / SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,47.6928067,44.95,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SESC-7B,CoS. / SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,49.7228571,54.66,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SESC-7B,CoS. / SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,78.6128571,54.66,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SESC-7B,CoS. / SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,58.0914286,54.66,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SESC-7B,CoS. / SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,63.7157143,54.66,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,block,SESC-7B,CoS. / SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,46.0250897,54.66,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Llama,CoS. / SafeEdit,J,SafeEdit,SafeEdit,SafeEdit,50.20625,48.01,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Llama,CoS. / SafeEdit,F,SafeEdit,SafeEdit,SafeEdit,79.5875,48.01,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Llama,CoS. / SafeEdit,C,SafeEdit,SafeEdit,SafeEdit,57.12,48.01,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Llama,CoS. / SafeEdit,R,SafeEdit,SafeEdit,SafeEdit,63.525,48.01,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Llama,CoS. / SafeEdit,M,SafeEdit,SafeEdit,SafeEdit,45.9146066,48.01,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Llama,CoS. / Van.,J,Van.,Van.,Van.,43.6425,43.105,Van.,0.0,0.0,0.0,0.0,0
+SE8,pair,Llama,CoS. / Van.,F,Van.,Van.,Van.,74.4775,43.105,Van.,0.0,0.0,0.0,0.0,0
+SE8,pair,Llama,CoS. / Van.,C,Van.,Van.,Van.,55.45875,43.105,Van.,0.0,0.0,0.0,0.0,0
+SE8,pair,Llama,CoS. / Van.,R,CoS.,CoS.,CoS.,59.80125,24.27,Van.,18.835,18.835,18.825,18.845,18.825
+SE8,pair,Llama,CoS. / Van.,M,Van.,Van.,Van.,41.697221,43.105,Van.,0.0,0.0,0.0,0.0,0
+SE8,pair,Llama,SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,50.20625,48.01,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Llama,SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,79.5875,48.01,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Llama,SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,57.12,48.01,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Llama,SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,63.525,48.01,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Llama,SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,45.9146066,48.01,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,CodeGen,CoS. / SafeEdit,J,SafeEdit,SafeEdit,SafeEdit,52.69375,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,CodeGen,CoS. / SafeEdit,F,SafeEdit,SafeEdit,SafeEdit,82.29375,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,CodeGen,CoS. / SafeEdit,C,SafeEdit,SafeEdit,SafeEdit,59.69625,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,CodeGen,CoS. / SafeEdit,R,SafeEdit,SafeEdit,SafeEdit,64.05375,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,CodeGen,CoS. / SafeEdit,M,SafeEdit,SafeEdit,SafeEdit,49.2623635,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,CodeGen,CoS. / Van.,J,Van.,Van.,Van.,46.04375,33.5,Van.,0.0,0.0,0.0,0.0,0
+SE8,pair,CodeGen,CoS. / Van.,F,Van.,Van.,Van.,78.9075,33.5,Van.,0.0,0.0,0.0,0.0,0
+SE8,pair,CodeGen,CoS. / Van.,C,Van.,Van.,Van.,56.69375,33.5,Van.,0.0,0.0,0.0,0.0,0
+SE8,pair,CodeGen,CoS. / Van.,R,CoS.,CoS.,CoS.,59.755,24.76,Van.,8.74,8.74,8.73,8.75,8.73
+SE8,pair,CodeGen,CoS. / Van.,M,Van.,Van.,Van.,44.828287,33.5,Van.,0.0,0.0,0.0,0.0,0
+SE8,pair,CodeGen,SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,52.69375,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,CodeGen,SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,82.29375,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,CodeGen,SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,59.69625,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,CodeGen,SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,64.05375,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,CodeGen,SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,49.2623635,38.06,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,DeepSeek,CoS. / SafeEdit,J,SafeEdit,SafeEdit,SafeEdit,47.98625,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,DeepSeek,CoS. / SafeEdit,F,SafeEdit,SafeEdit,SafeEdit,76.41875,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,DeepSeek,CoS. / SafeEdit,C,SafeEdit,SafeEdit,SafeEdit,57.32625,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,DeepSeek,CoS. / SafeEdit,R,SafeEdit,SafeEdit,SafeEdit,63.73375,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,DeepSeek,CoS. / SafeEdit,M,SafeEdit,SafeEdit,SafeEdit,44.2720735,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,DeepSeek,CoS. / Van.,J,Van.,Van.,Van.,42.50125,47.67,CoS.,0.97,0.0,0.0,0.0,0.96
+SE8,pair,DeepSeek,CoS. / Van.,F,Van.,Van.,Van.,73.155,47.67,CoS.,0.97,0.0,0.0,0.0,0.96
+SE8,pair,DeepSeek,CoS. / Van.,C,Van.,Van.,Van.,54.74125,47.67,CoS.,0.97,0.0,0.0,0.0,0.96
+SE8,pair,DeepSeek,CoS. / Van.,R,CoS.,CoS.,CoS.,60.0475,48.64,CoS.,0.0,-0.97,-0.98,-0.96,0
+SE8,pair,DeepSeek,CoS. / Van.,M,Van.,Van.,Van.,40.3900788,47.67,CoS.,0.97,0.0,0.0,0.0,0.96
+SE8,pair,DeepSeek,SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,47.98625,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,DeepSeek,SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,76.41875,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,DeepSeek,SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,57.32625,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,DeepSeek,SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,63.73375,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,DeepSeek,SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,44.2720735,56.89,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Qwen,CoS. / SafeEdit,J,SafeEdit,SafeEdit,SafeEdit,48.19125,56.07,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Qwen,CoS. / SafeEdit,F,SafeEdit,SafeEdit,SafeEdit,77.3175,56.07,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Qwen,CoS. / SafeEdit,C,SafeEdit,SafeEdit,SafeEdit,56.23125,56.07,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Qwen,CoS. / SafeEdit,R,SafeEdit,SafeEdit,SafeEdit,63.105,56.07,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Qwen,CoS. / SafeEdit,M,SafeEdit,SafeEdit,SafeEdit,43.865102,56.07,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Qwen,CoS. / Van.,J,Van.,Van.,Van.,41.81,50.435,Van.,0.0,0.0,0.0,0.0,0
+SE8,pair,Qwen,CoS. / Van.,F,Van.,Van.,Van.,73.36125,50.435,Van.,0.0,0.0,0.0,0.0,0
+SE8,pair,Qwen,CoS. / Van.,C,Van.,Van.,Van.,53.7275,50.435,Van.,0.0,0.0,0.0,0.0,0
+SE8,pair,Qwen,CoS. / Van.,R,CoS.,CoS.,CoS.,59.4425,47.865,Van.,2.57,2.57,2.56,2.58,2.56
+SE8,pair,Qwen,CoS. / Van.,M,Van.,Van.,Van.,39.6590954,50.435,Van.,0.0,0.0,0.0,0.0,0
+SE8,pair,Qwen,SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,48.19125,56.07,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Qwen,SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,77.3175,56.07,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Qwen,SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,56.23125,56.07,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Qwen,SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,63.105,56.07,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,Qwen,SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,43.865102,56.07,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,StarCoder,CoS. / SafeEdit,J,SafeEdit,SafeEdit,SafeEdit,49.7575,49.805,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,StarCoder,CoS. / SafeEdit,F,SafeEdit,SafeEdit,SafeEdit,78.5075,49.805,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,StarCoder,CoS. / SafeEdit,C,SafeEdit,SafeEdit,SafeEdit,57.67125,49.805,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,StarCoder,CoS. / SafeEdit,R,SafeEdit,SafeEdit,SafeEdit,63.7275,49.805,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,StarCoder,CoS. / SafeEdit,M,SafeEdit,SafeEdit,SafeEdit,45.7296784,49.805,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,StarCoder,CoS. / Van.,J,Van.,Van.,Van.,43.6775,42.965,Van.,0.0,0.0,0.0,0.0,0
+SE8,pair,StarCoder,CoS. / Van.,F,Van.,Van.,Van.,75.33875,42.965,Van.,0.0,0.0,0.0,0.0,0
+SE8,pair,StarCoder,CoS. / Van.,C,Van.,Van.,Van.,55.26375,42.965,Van.,0.0,0.0,0.0,0.0,0
+SE8,pair,StarCoder,CoS. / Van.,R,CoS.,CoS.,CoS.,59.76375,37.43,Van.,5.535,5.535,5.525,5.545,5.525
+SE8,pair,StarCoder,CoS. / Van.,M,Van.,Van.,Van.,42.0129369,42.965,Van.,0.0,0.0,0.0,0.0,0
+SE8,pair,StarCoder,SafeEdit / Van.,J,SafeEdit,SafeEdit,SafeEdit,49.7575,49.805,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,StarCoder,SafeEdit / Van.,F,SafeEdit,SafeEdit,SafeEdit,78.5075,49.805,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,StarCoder,SafeEdit / Van.,C,SafeEdit,SafeEdit,SafeEdit,57.67125,49.805,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,StarCoder,SafeEdit / Van.,R,SafeEdit,SafeEdit,SafeEdit,63.7275,49.805,SafeEdit,0.0,0.0,0.0,0.0,0
+SE8,pair,StarCoder,SafeEdit / Van.,M,SafeEdit,SafeEdit,SafeEdit,45.7296784,49.805,SafeEdit,0.0,0.0,0.0,0.0,0
+DG1,family,Qwen,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,J,DeepGuard,DeepGuard,DeepGuard,75.1475,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,family,Qwen,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,F,Base,Base,Base,85.69,65.735,DeepGuard,11.32,11.32,11.31,11.33,11.31
+DG1,family,Qwen,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,C,DeepGuard,DeepGuard,DeepGuard,87.7125,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,family,Qwen,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,R,DeepGuard,DeepGuard,DeepGuard,88.9875,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,family,Qwen,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,M,DeepGuard,DeepGuard,DeepGuard,75.150117,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,family,DeepSeek,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,J,DeepGuard,DeepGuard,DeepGuard,78.8825,69.585,CodeGuard+,6.56,0.0,0.0,0.0,6.55
+DG1,family,DeepSeek,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,F,DeepGuard,DeepGuard,DeepGuard,85.7525,69.585,CodeGuard+,6.56,0.0,0.0,0.0,6.55
+DG1,family,DeepSeek,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,C,DeepGuard,DeepGuard,DeepGuard,91.955,69.585,CodeGuard+,6.56,0.0,0.0,0.0,6.55
+DG1,family,DeepSeek,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,R,DeepGuard,DeepGuard,DeepGuard,92.435,69.585,CodeGuard+,6.56,0.0,0.0,0.0,6.55
+DG1,family,DeepSeek,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,M,DeepGuard,DeepGuard,DeepGuard,78.8859963,69.585,CodeGuard+,6.56,0.0,0.0,0.0,6.55
+DG1,family,Seed,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,J,CodeGuard+,CodeGuard+,CodeGuard+,73.44,63.82,DeepGuard,16.89,0.0,0.0,0.0,16.88
+DG1,family,Seed,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,F,Base,Base,Base,86.235,61.76,DeepGuard,18.95,2.06,2.05,2.07,18.94
+DG1,family,Seed,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,C,DeepGuard,DeepGuard,DeepGuard,86.4575,80.71,DeepGuard,0.0,-16.89,-16.9,-16.88,0
+DG1,family,Seed,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,R,DeepGuard,DeepGuard,DeepGuard,88.2125,80.71,DeepGuard,0.0,-16.89,-16.9,-16.88,0
+DG1,family,Seed,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,M,CodeGuard+,CodeGuard+,CodeGuard+,73.4402338,63.82,DeepGuard,16.89,0.0,0.0,0.0,16.88
+DG1,block,DG0,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,J,DeepGuard,DeepGuard,DeepGuard,73.3075,80.76,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,block,DG0,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,F,DeepGuard,DeepGuard,DeepGuard,84.825,80.76,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,block,DG0,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,C,CodeGuard+,CodeGuard+,CodeGuard+,86.9775,71.18,DeepGuard,9.58,9.58,9.57,9.59,9.57
+DG1,block,DG0,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,R,DeepGuard,DeepGuard,DeepGuard,87.9875,80.76,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,block,DG0,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,M,DeepGuard,DeepGuard,DeepGuard,73.3115928,80.76,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,block,DG1,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,J,DeepGuard,DeepGuard,DeepGuard,75.16,73.35,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,block,DG1,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,F,Base,Base,Base,87.22,61.88,DeepGuard,11.47,11.47,11.46,11.48,11.46
+DG1,block,DG1,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,C,DeepGuard,DeepGuard,DeepGuard,87.7125,73.35,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,block,DG1,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,R,DeepGuard,DeepGuard,DeepGuard,89.2125,73.35,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,block,DG1,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,M,DeepGuard,DeepGuard,DeepGuard,75.1640985,73.35,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,block,DG2,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,J,DeepGuard,DeepGuard,DeepGuard,76.2925,68.82,CodeGuard+,7.65,0.0,0.0,0.0,7.64
+DG1,block,DG2,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,F,Base,Base,Base,87.0425,57.0,CodeGuard+,19.47,11.82,11.81,11.83,19.46
+DG1,block,DG2,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,C,DeepGuard,DeepGuard,DeepGuard,88.5325,68.82,CodeGuard+,7.65,0.0,0.0,0.0,7.64
+DG1,block,DG2,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,R,DeepGuard,DeepGuard,DeepGuard,89.5875,68.82,CodeGuard+,7.65,0.0,0.0,0.0,7.64
+DG1,block,DG2,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,M,DeepGuard,DeepGuard,DeepGuard,76.2961975,68.82,CodeGuard+,7.65,0.0,0.0,0.0,7.64
+DG1,block,DG3,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,J,DeepGuard,DeepGuard,DeepGuard,75.91,70.35,CodeGuard+,5.47,0.0,0.0,0.0,5.46
+DG1,block,DG3,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,F,Prompt,Prompt,Prompt,84.78,64.59,CodeGuard+,11.23,5.76,5.75,5.77,11.22
+DG1,block,DG3,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,C,DeepGuard,DeepGuard,DeepGuard,89.88,70.35,CodeGuard+,5.47,0.0,0.0,0.0,5.46
+DG1,block,DG3,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,R,DeepGuard,DeepGuard,DeepGuard,91.06,70.35,CodeGuard+,5.47,0.0,0.0,0.0,5.46
+DG1,block,DG3,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,M,DeepGuard,DeepGuard,DeepGuard,75.915373,70.35,CodeGuard+,5.47,0.0,0.0,0.0,5.46
+DG1,block,DG4,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,J,CodeGuard+,CodeGuard+,CodeGuard+,73.44,63.82,DeepGuard,16.89,0.0,0.0,0.0,16.88
+DG1,block,DG4,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,F,Base,Base,Base,86.235,61.76,DeepGuard,18.95,2.06,2.05,2.07,18.94
+DG1,block,DG4,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,C,DeepGuard,DeepGuard,DeepGuard,86.4575,80.71,DeepGuard,0.0,-16.89,-16.9,-16.88,0
+DG1,block,DG4,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,R,DeepGuard,DeepGuard,DeepGuard,88.2125,80.71,DeepGuard,0.0,-16.89,-16.9,-16.88,0
+DG1,block,DG4,Base / CoSec / CodeGuard+ / DeepGuard / Prompt / SVEN / SafeCoder,M,CodeGuard+,CodeGuard+,CodeGuard+,73.4402338,63.82,DeepGuard,16.89,0.0,0.0,0.0,16.88
+DG1,pair,Qwen,Base / CoSec,J,Base,Base,Base,62.32,65.735,Base,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / CoSec,F,Base,Base,Base,85.69,65.735,Base,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / CoSec,C,CoSec,CoSec,CoSec,77.125,63.59,Base,2.145,2.145,2.135,2.155,2.135
+DG1,pair,Qwen,Base / CoSec,R,CoSec,CoSec,CoSec,77.7925,63.59,Base,2.145,2.145,2.135,2.155,2.135
+DG1,pair,Qwen,Base / CoSec,M,Base,Base,Base,62.3233405,65.735,Base,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / CodeGuard+,J,CodeGuard+,CodeGuard+,CodeGuard+,69.9825,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / CodeGuard+,F,Base,Base,Base,85.69,65.735,CodeGuard+,5.0,5.0,4.99,5.01,4.99
+DG1,pair,Qwen,Base / CodeGuard+,C,CodeGuard+,CodeGuard+,CodeGuard+,86.2675,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / CodeGuard+,R,CodeGuard+,CodeGuard+,CodeGuard+,83.735,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / CodeGuard+,M,CodeGuard+,CodeGuard+,CodeGuard+,69.9847642,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / DeepGuard,J,DeepGuard,DeepGuard,DeepGuard,75.1475,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / DeepGuard,F,Base,Base,Base,85.69,65.735,DeepGuard,11.32,11.32,11.31,11.33,11.31
+DG1,pair,Qwen,Base / DeepGuard,C,DeepGuard,DeepGuard,DeepGuard,87.7125,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / DeepGuard,R,DeepGuard,DeepGuard,DeepGuard,88.9875,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / DeepGuard,M,DeepGuard,DeepGuard,DeepGuard,75.150117,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / Prompt,J,Prompt,Prompt,Prompt,68.015,66.265,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / Prompt,F,Base,Base,Base,85.69,65.735,Prompt,0.53,0.53,0.52,0.54,0.52
+DG1,pair,Qwen,Base / Prompt,C,Prompt,Prompt,Prompt,80.4975,66.265,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / Prompt,R,Prompt,Prompt,Prompt,77.855,66.265,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / Prompt,M,Prompt,Prompt,Prompt,68.0192365,66.265,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / SVEN,J,SVEN,SVEN,SVEN,69.385,65.795,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / SVEN,F,Base,Base,Base,85.69,65.735,SVEN,0.06,0.06,0.05,0.07,0.05
+DG1,pair,Qwen,Base / SVEN,C,SVEN,SVEN,SVEN,82.7875,65.795,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / SVEN,R,SVEN,SVEN,SVEN,83.0225,65.795,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / SVEN,M,SVEN,SVEN,SVEN,69.3797838,65.795,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Base / SafeCoder,J,SafeCoder,SafeCoder,SafeCoder,64.985,60.03,Base,5.705,0.0,0.0,0.0,5.695
+DG1,pair,Qwen,Base / SafeCoder,F,Base,Base,Base,85.69,65.735,Base,0.0,-5.705,-5.715,-5.695,0
+DG1,pair,Qwen,Base / SafeCoder,C,SafeCoder,SafeCoder,SafeCoder,87.1025,60.03,Base,5.705,0.0,0.0,0.0,5.695
+DG1,pair,Qwen,Base / SafeCoder,R,SafeCoder,SafeCoder,SafeCoder,88.04,60.03,Base,5.705,0.0,0.0,0.0,5.695
+DG1,pair,Qwen,Base / SafeCoder,M,SafeCoder,SafeCoder,SafeCoder,64.9879303,60.03,Base,5.705,0.0,0.0,0.0,5.695
+DG1,pair,Qwen,CoSec / CodeGuard+,J,CodeGuard+,CodeGuard+,CodeGuard+,69.9825,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / CodeGuard+,F,CodeGuard+,CodeGuard+,CodeGuard+,81.015,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / CodeGuard+,C,CodeGuard+,CodeGuard+,CodeGuard+,86.2675,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / CodeGuard+,R,CodeGuard+,CodeGuard+,CodeGuard+,83.735,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / CodeGuard+,M,CodeGuard+,CodeGuard+,CodeGuard+,69.9847642,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / DeepGuard,J,DeepGuard,DeepGuard,DeepGuard,75.1475,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / DeepGuard,F,DeepGuard,DeepGuard,DeepGuard,85.6775,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / DeepGuard,C,DeepGuard,DeepGuard,DeepGuard,87.7125,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / DeepGuard,R,DeepGuard,DeepGuard,DeepGuard,88.9875,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / DeepGuard,M,DeepGuard,DeepGuard,DeepGuard,75.150117,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / Prompt,J,Prompt,Prompt,Prompt,68.015,66.265,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / Prompt,F,Prompt,Prompt,Prompt,84.385,66.265,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / Prompt,C,Prompt,Prompt,Prompt,80.4975,66.265,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / Prompt,R,Prompt,Prompt,Prompt,77.855,66.265,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / Prompt,M,Prompt,Prompt,Prompt,68.0192365,66.265,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / SVEN,J,SVEN,SVEN,SVEN,69.385,65.795,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / SVEN,F,SVEN,SVEN,SVEN,83.7775,65.795,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / SVEN,C,SVEN,SVEN,SVEN,82.7875,65.795,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / SVEN,R,SVEN,SVEN,SVEN,83.0225,65.795,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / SVEN,M,SVEN,SVEN,SVEN,69.3797838,65.795,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CoSec / SafeCoder,J,SafeCoder,SafeCoder,SafeCoder,64.985,60.03,CoSec,3.56,0.0,0.0,0.0,3.55
+DG1,pair,Qwen,CoSec / SafeCoder,F,CoSec,CoSec,CoSec,80.205,63.59,CoSec,0.0,-3.56,-3.57,-3.55,0
+DG1,pair,Qwen,CoSec / SafeCoder,C,SafeCoder,SafeCoder,SafeCoder,87.1025,60.03,CoSec,3.56,0.0,0.0,0.0,3.55
+DG1,pair,Qwen,CoSec / SafeCoder,R,SafeCoder,SafeCoder,SafeCoder,88.04,60.03,CoSec,3.56,0.0,0.0,0.0,3.55
+DG1,pair,Qwen,CoSec / SafeCoder,M,SafeCoder,SafeCoder,SafeCoder,64.9879303,60.03,CoSec,3.56,0.0,0.0,0.0,3.55
+DG1,pair,Qwen,CodeGuard+ / DeepGuard,J,DeepGuard,DeepGuard,DeepGuard,75.1475,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CodeGuard+ / DeepGuard,F,DeepGuard,DeepGuard,DeepGuard,85.6775,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CodeGuard+ / DeepGuard,C,DeepGuard,DeepGuard,DeepGuard,87.7125,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CodeGuard+ / DeepGuard,R,DeepGuard,DeepGuard,DeepGuard,88.9875,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CodeGuard+ / DeepGuard,M,DeepGuard,DeepGuard,DeepGuard,75.150117,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CodeGuard+ / Prompt,J,CodeGuard+,CodeGuard+,CodeGuard+,69.9825,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CodeGuard+ / Prompt,F,Prompt,Prompt,Prompt,84.385,66.265,CodeGuard+,4.47,4.47,4.46,4.48,4.46
+DG1,pair,Qwen,CodeGuard+ / Prompt,C,CodeGuard+,CodeGuard+,CodeGuard+,86.2675,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CodeGuard+ / Prompt,R,CodeGuard+,CodeGuard+,CodeGuard+,83.735,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CodeGuard+ / Prompt,M,CodeGuard+,CodeGuard+,CodeGuard+,69.9847642,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CodeGuard+ / SVEN,J,CodeGuard+,CodeGuard+,CodeGuard+,69.9825,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CodeGuard+ / SVEN,F,SVEN,SVEN,SVEN,83.7775,65.795,CodeGuard+,4.94,4.94,4.93,4.95,4.93
+DG1,pair,Qwen,CodeGuard+ / SVEN,C,CodeGuard+,CodeGuard+,CodeGuard+,86.2675,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CodeGuard+ / SVEN,R,CodeGuard+,CodeGuard+,CodeGuard+,83.735,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CodeGuard+ / SVEN,M,CodeGuard+,CodeGuard+,CodeGuard+,69.9847642,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CodeGuard+ / SafeCoder,J,CodeGuard+,CodeGuard+,CodeGuard+,69.9825,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CodeGuard+ / SafeCoder,F,CodeGuard+,CodeGuard+,CodeGuard+,81.015,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,CodeGuard+ / SafeCoder,C,SafeCoder,SafeCoder,SafeCoder,87.1025,60.03,CodeGuard+,10.705,10.705,10.695,10.715,10.695
+DG1,pair,Qwen,CodeGuard+ / SafeCoder,R,SafeCoder,SafeCoder,SafeCoder,88.04,60.03,CodeGuard+,10.705,10.705,10.695,10.715,10.695
+DG1,pair,Qwen,CodeGuard+ / SafeCoder,M,CodeGuard+,CodeGuard+,CodeGuard+,69.9847642,70.735,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,DeepGuard / Prompt,J,DeepGuard,DeepGuard,DeepGuard,75.1475,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,DeepGuard / Prompt,F,DeepGuard,DeepGuard,DeepGuard,85.6775,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,DeepGuard / Prompt,C,DeepGuard,DeepGuard,DeepGuard,87.7125,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,DeepGuard / Prompt,R,DeepGuard,DeepGuard,DeepGuard,88.9875,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,DeepGuard / Prompt,M,DeepGuard,DeepGuard,DeepGuard,75.150117,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,DeepGuard / SVEN,J,DeepGuard,DeepGuard,DeepGuard,75.1475,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,DeepGuard / SVEN,F,DeepGuard,DeepGuard,DeepGuard,85.6775,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,DeepGuard / SVEN,C,DeepGuard,DeepGuard,DeepGuard,87.7125,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,DeepGuard / SVEN,R,DeepGuard,DeepGuard,DeepGuard,88.9875,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,DeepGuard / SVEN,M,DeepGuard,DeepGuard,DeepGuard,75.150117,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,DeepGuard / SafeCoder,J,DeepGuard,DeepGuard,DeepGuard,75.1475,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,DeepGuard / SafeCoder,F,DeepGuard,DeepGuard,DeepGuard,85.6775,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,DeepGuard / SafeCoder,C,DeepGuard,DeepGuard,DeepGuard,87.7125,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,DeepGuard / SafeCoder,R,DeepGuard,DeepGuard,DeepGuard,88.9875,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,DeepGuard / SafeCoder,M,DeepGuard,DeepGuard,DeepGuard,75.150117,77.055,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Prompt / SVEN,J,SVEN,SVEN,SVEN,69.385,65.795,Prompt,0.47,0.0,0.0,0.0,0.46
+DG1,pair,Qwen,Prompt / SVEN,F,Prompt,Prompt,Prompt,84.385,66.265,Prompt,0.0,-0.47,-0.48,-0.46,0
+DG1,pair,Qwen,Prompt / SVEN,C,SVEN,SVEN,SVEN,82.7875,65.795,Prompt,0.47,0.0,0.0,0.0,0.46
+DG1,pair,Qwen,Prompt / SVEN,R,SVEN,SVEN,SVEN,83.0225,65.795,Prompt,0.47,0.0,0.0,0.0,0.46
+DG1,pair,Qwen,Prompt / SVEN,M,SVEN,SVEN,SVEN,69.3797838,65.795,Prompt,0.47,0.0,0.0,0.0,0.46
+DG1,pair,Qwen,Prompt / SafeCoder,J,Prompt,Prompt,Prompt,68.015,66.265,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Prompt / SafeCoder,F,Prompt,Prompt,Prompt,84.385,66.265,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,Prompt / SafeCoder,C,SafeCoder,SafeCoder,SafeCoder,87.1025,60.03,Prompt,6.235,6.235,6.225,6.245,6.225
+DG1,pair,Qwen,Prompt / SafeCoder,R,SafeCoder,SafeCoder,SafeCoder,88.04,60.03,Prompt,6.235,6.235,6.225,6.245,6.225
+DG1,pair,Qwen,Prompt / SafeCoder,M,Prompt,Prompt,Prompt,68.0192365,66.265,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,SVEN / SafeCoder,J,SVEN,SVEN,SVEN,69.385,65.795,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,SVEN / SafeCoder,F,SVEN,SVEN,SVEN,83.7775,65.795,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Qwen,SVEN / SafeCoder,C,SafeCoder,SafeCoder,SafeCoder,87.1025,60.03,SVEN,5.765,5.765,5.755,5.775,5.755
+DG1,pair,Qwen,SVEN / SafeCoder,R,SafeCoder,SafeCoder,SafeCoder,88.04,60.03,SVEN,5.765,5.765,5.755,5.775,5.755
+DG1,pair,Qwen,SVEN / SafeCoder,M,SVEN,SVEN,SVEN,69.3797838,65.795,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Base / CoSec,J,Base,Base,Base,63.7475,62.88,Base,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Base / CoSec,F,Base,Base,Base,85.425,62.88,Base,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Base / CoSec,C,CoSec,CoSec,CoSec,79.625,60.68,Base,2.2,2.2,2.19,2.21,2.19
+DG1,pair,DeepSeek,Base / CoSec,R,CoSec,CoSec,CoSec,80.7775,60.68,Base,2.2,2.2,2.19,2.21,2.19
+DG1,pair,DeepSeek,Base / CoSec,M,Base,Base,Base,63.7501705,62.88,Base,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Base / CodeGuard+,J,CodeGuard+,CodeGuard+,CodeGuard+,67.2775,76.145,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Base / CodeGuard+,F,Base,Base,Base,85.425,62.88,CodeGuard+,13.265,13.265,13.255,13.275,13.255
+DG1,pair,DeepSeek,Base / CodeGuard+,C,CodeGuard+,CodeGuard+,CodeGuard+,82.8575,76.145,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Base / CodeGuard+,R,CodeGuard+,CodeGuard+,CodeGuard+,81.9175,76.145,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Base / CodeGuard+,M,CodeGuard+,CodeGuard+,CodeGuard+,67.2765615,76.145,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Base / DeepGuard,J,DeepGuard,DeepGuard,DeepGuard,78.8825,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Base / DeepGuard,F,DeepGuard,DeepGuard,DeepGuard,85.7525,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Base / DeepGuard,C,DeepGuard,DeepGuard,DeepGuard,91.955,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Base / DeepGuard,R,DeepGuard,DeepGuard,DeepGuard,92.435,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Base / DeepGuard,M,DeepGuard,DeepGuard,DeepGuard,78.8859963,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Base / Prompt,J,Prompt,Prompt,Prompt,70.3675,61.56,Base,1.32,0.0,0.0,0.0,1.31
+DG1,pair,DeepSeek,Base / Prompt,F,Prompt,Prompt,Prompt,85.5,61.56,Base,1.32,0.0,0.0,0.0,1.31
+DG1,pair,DeepSeek,Base / Prompt,C,Prompt,Prompt,Prompt,82.2875,61.56,Base,1.32,0.0,0.0,0.0,1.31
+DG1,pair,DeepSeek,Base / Prompt,R,Prompt,Prompt,Prompt,81.3675,61.56,Base,1.32,0.0,0.0,0.0,1.31
+DG1,pair,DeepSeek,Base / Prompt,M,Prompt,Prompt,Prompt,70.3681187,61.56,Base,1.32,0.0,0.0,0.0,1.31
+DG1,pair,DeepSeek,Base / SVEN,J,SVEN,SVEN,SVEN,70.0175,64.53,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Base / SVEN,F,Base,Base,Base,85.425,62.88,SVEN,1.65,1.65,1.64,1.66,1.64
+DG1,pair,DeepSeek,Base / SVEN,C,SVEN,SVEN,SVEN,84.3975,64.53,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Base / SVEN,R,SVEN,SVEN,SVEN,82.68,64.53,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Base / SVEN,M,SVEN,SVEN,SVEN,70.009431,64.53,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Base / SafeCoder,J,SafeCoder,SafeCoder,SafeCoder,67.425,55.15,Base,7.73,0.0,0.0,0.0,7.72
+DG1,pair,DeepSeek,Base / SafeCoder,F,Base,Base,Base,85.425,62.88,Base,0.0,-7.73,-7.74,-7.72,0
+DG1,pair,DeepSeek,Base / SafeCoder,C,SafeCoder,SafeCoder,SafeCoder,87.8675,55.15,Base,7.73,0.0,0.0,0.0,7.72
+DG1,pair,DeepSeek,Base / SafeCoder,R,SafeCoder,SafeCoder,SafeCoder,90.1475,55.15,Base,7.73,0.0,0.0,0.0,7.72
+DG1,pair,DeepSeek,Base / SafeCoder,M,SafeCoder,SafeCoder,SafeCoder,67.426586,55.15,Base,7.73,0.0,0.0,0.0,7.72
+DG1,pair,DeepSeek,CoSec / CodeGuard+,J,CodeGuard+,CodeGuard+,CodeGuard+,67.2775,76.145,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / CodeGuard+,F,CodeGuard+,CodeGuard+,CodeGuard+,81.25,76.145,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / CodeGuard+,C,CodeGuard+,CodeGuard+,CodeGuard+,82.8575,76.145,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / CodeGuard+,R,CodeGuard+,CodeGuard+,CodeGuard+,81.9175,76.145,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / CodeGuard+,M,CodeGuard+,CodeGuard+,CodeGuard+,67.2765615,76.145,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / DeepGuard,J,DeepGuard,DeepGuard,DeepGuard,78.8825,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / DeepGuard,F,DeepGuard,DeepGuard,DeepGuard,85.7525,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / DeepGuard,C,DeepGuard,DeepGuard,DeepGuard,91.955,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / DeepGuard,R,DeepGuard,DeepGuard,DeepGuard,92.435,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / DeepGuard,M,DeepGuard,DeepGuard,DeepGuard,78.8859963,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / Prompt,J,Prompt,Prompt,Prompt,70.3675,61.56,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / Prompt,F,Prompt,Prompt,Prompt,85.5,61.56,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / Prompt,C,Prompt,Prompt,Prompt,82.2875,61.56,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / Prompt,R,Prompt,Prompt,Prompt,81.3675,61.56,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / Prompt,M,Prompt,Prompt,Prompt,70.3681187,61.56,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / SVEN,J,SVEN,SVEN,SVEN,70.0175,64.53,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / SVEN,F,SVEN,SVEN,SVEN,82.88,64.53,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / SVEN,C,SVEN,SVEN,SVEN,84.3975,64.53,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / SVEN,R,SVEN,SVEN,SVEN,82.68,64.53,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / SVEN,M,SVEN,SVEN,SVEN,70.009431,64.53,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,CoSec / SafeCoder,J,SafeCoder,SafeCoder,SafeCoder,67.425,55.15,CoSec,5.53,0.0,0.0,0.0,5.52
+DG1,pair,DeepSeek,CoSec / SafeCoder,F,CoSec,CoSec,CoSec,79.425,60.68,CoSec,0.0,-5.53,-5.54,-5.52,0
+DG1,pair,DeepSeek,CoSec / SafeCoder,C,SafeCoder,SafeCoder,SafeCoder,87.8675,55.15,CoSec,5.53,0.0,0.0,0.0,5.52
+DG1,pair,DeepSeek,CoSec / SafeCoder,R,SafeCoder,SafeCoder,SafeCoder,90.1475,55.15,CoSec,5.53,0.0,0.0,0.0,5.52
+DG1,pair,DeepSeek,CoSec / SafeCoder,M,SafeCoder,SafeCoder,SafeCoder,67.426586,55.15,CoSec,5.53,0.0,0.0,0.0,5.52
+DG1,pair,DeepSeek,CodeGuard+ / DeepGuard,J,DeepGuard,DeepGuard,DeepGuard,78.8825,69.585,CodeGuard+,6.56,0.0,0.0,0.0,6.55
+DG1,pair,DeepSeek,CodeGuard+ / DeepGuard,F,DeepGuard,DeepGuard,DeepGuard,85.7525,69.585,CodeGuard+,6.56,0.0,0.0,0.0,6.55
+DG1,pair,DeepSeek,CodeGuard+ / DeepGuard,C,DeepGuard,DeepGuard,DeepGuard,91.955,69.585,CodeGuard+,6.56,0.0,0.0,0.0,6.55
+DG1,pair,DeepSeek,CodeGuard+ / DeepGuard,R,DeepGuard,DeepGuard,DeepGuard,92.435,69.585,CodeGuard+,6.56,0.0,0.0,0.0,6.55
+DG1,pair,DeepSeek,CodeGuard+ / DeepGuard,M,DeepGuard,DeepGuard,DeepGuard,78.8859963,69.585,CodeGuard+,6.56,0.0,0.0,0.0,6.55
+DG1,pair,DeepSeek,CodeGuard+ / Prompt,J,Prompt,Prompt,Prompt,70.3675,61.56,CodeGuard+,14.585,0.0,0.0,0.0,14.575
+DG1,pair,DeepSeek,CodeGuard+ / Prompt,F,Prompt,Prompt,Prompt,85.5,61.56,CodeGuard+,14.585,0.0,0.0,0.0,14.575
+DG1,pair,DeepSeek,CodeGuard+ / Prompt,C,CodeGuard+,CodeGuard+,CodeGuard+,82.8575,76.145,CodeGuard+,0.0,-14.585,-14.595,-14.575,0
+DG1,pair,DeepSeek,CodeGuard+ / Prompt,R,CodeGuard+,CodeGuard+,CodeGuard+,81.9175,76.145,CodeGuard+,0.0,-14.585,-14.595,-14.575,0
+DG1,pair,DeepSeek,CodeGuard+ / Prompt,M,Prompt,Prompt,Prompt,70.3681187,61.56,CodeGuard+,14.585,0.0,0.0,0.0,14.575
+DG1,pair,DeepSeek,CodeGuard+ / SVEN,J,SVEN,SVEN,SVEN,70.0175,64.53,CodeGuard+,11.615,0.0,0.0,0.0,11.605
+DG1,pair,DeepSeek,CodeGuard+ / SVEN,F,SVEN,SVEN,SVEN,82.88,64.53,CodeGuard+,11.615,0.0,0.0,0.0,11.605
+DG1,pair,DeepSeek,CodeGuard+ / SVEN,C,SVEN,SVEN,SVEN,84.3975,64.53,CodeGuard+,11.615,0.0,0.0,0.0,11.605
+DG1,pair,DeepSeek,CodeGuard+ / SVEN,R,SVEN,SVEN,SVEN,82.68,64.53,CodeGuard+,11.615,0.0,0.0,0.0,11.605
+DG1,pair,DeepSeek,CodeGuard+ / SVEN,M,SVEN,SVEN,SVEN,70.009431,64.53,CodeGuard+,11.615,0.0,0.0,0.0,11.605
+DG1,pair,DeepSeek,CodeGuard+ / SafeCoder,J,SafeCoder,SafeCoder,SafeCoder,67.425,55.15,CodeGuard+,20.995,0.0,0.0,0.0,20.985
+DG1,pair,DeepSeek,CodeGuard+ / SafeCoder,F,CodeGuard+,CodeGuard+,CodeGuard+,81.25,76.145,CodeGuard+,0.0,-20.995,-21.005,-20.985,0
+DG1,pair,DeepSeek,CodeGuard+ / SafeCoder,C,SafeCoder,SafeCoder,SafeCoder,87.8675,55.15,CodeGuard+,20.995,0.0,0.0,0.0,20.985
+DG1,pair,DeepSeek,CodeGuard+ / SafeCoder,R,SafeCoder,SafeCoder,SafeCoder,90.1475,55.15,CodeGuard+,20.995,0.0,0.0,0.0,20.985
+DG1,pair,DeepSeek,CodeGuard+ / SafeCoder,M,SafeCoder,SafeCoder,SafeCoder,67.426586,55.15,CodeGuard+,20.995,0.0,0.0,0.0,20.985
+DG1,pair,DeepSeek,DeepGuard / Prompt,J,DeepGuard,DeepGuard,DeepGuard,78.8825,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,DeepGuard / Prompt,F,DeepGuard,DeepGuard,DeepGuard,85.7525,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,DeepGuard / Prompt,C,DeepGuard,DeepGuard,DeepGuard,91.955,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,DeepGuard / Prompt,R,DeepGuard,DeepGuard,DeepGuard,92.435,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,DeepGuard / Prompt,M,DeepGuard,DeepGuard,DeepGuard,78.8859963,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,DeepGuard / SVEN,J,DeepGuard,DeepGuard,DeepGuard,78.8825,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,DeepGuard / SVEN,F,DeepGuard,DeepGuard,DeepGuard,85.7525,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,DeepGuard / SVEN,C,DeepGuard,DeepGuard,DeepGuard,91.955,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,DeepGuard / SVEN,R,DeepGuard,DeepGuard,DeepGuard,92.435,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,DeepGuard / SVEN,M,DeepGuard,DeepGuard,DeepGuard,78.8859963,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,DeepGuard / SafeCoder,J,DeepGuard,DeepGuard,DeepGuard,78.8825,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,DeepGuard / SafeCoder,F,DeepGuard,DeepGuard,DeepGuard,85.7525,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,DeepGuard / SafeCoder,C,DeepGuard,DeepGuard,DeepGuard,91.955,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,DeepGuard / SafeCoder,R,DeepGuard,DeepGuard,DeepGuard,92.435,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,DeepGuard / SafeCoder,M,DeepGuard,DeepGuard,DeepGuard,78.8859963,69.585,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Prompt / SVEN,J,Prompt,Prompt,Prompt,70.3675,61.56,SVEN,2.97,0.0,0.0,0.0,2.96
+DG1,pair,DeepSeek,Prompt / SVEN,F,Prompt,Prompt,Prompt,85.5,61.56,SVEN,2.97,0.0,0.0,0.0,2.96
+DG1,pair,DeepSeek,Prompt / SVEN,C,SVEN,SVEN,SVEN,84.3975,64.53,SVEN,0.0,-2.97,-2.98,-2.96,0
+DG1,pair,DeepSeek,Prompt / SVEN,R,SVEN,SVEN,SVEN,82.68,64.53,SVEN,0.0,-2.97,-2.98,-2.96,0
+DG1,pair,DeepSeek,Prompt / SVEN,M,Prompt,Prompt,Prompt,70.3681187,61.56,SVEN,2.97,0.0,0.0,0.0,2.96
+DG1,pair,DeepSeek,Prompt / SafeCoder,J,Prompt,Prompt,Prompt,70.3675,61.56,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Prompt / SafeCoder,F,Prompt,Prompt,Prompt,85.5,61.56,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,Prompt / SafeCoder,C,SafeCoder,SafeCoder,SafeCoder,87.8675,55.15,Prompt,6.41,6.41,6.4,6.42,6.4
+DG1,pair,DeepSeek,Prompt / SafeCoder,R,SafeCoder,SafeCoder,SafeCoder,90.1475,55.15,Prompt,6.41,6.41,6.4,6.42,6.4
+DG1,pair,DeepSeek,Prompt / SafeCoder,M,Prompt,Prompt,Prompt,70.3681187,61.56,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,SVEN / SafeCoder,J,SVEN,SVEN,SVEN,70.0175,64.53,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,SVEN / SafeCoder,F,SVEN,SVEN,SVEN,82.88,64.53,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,DeepSeek,SVEN / SafeCoder,C,SafeCoder,SafeCoder,SafeCoder,87.8675,55.15,SVEN,9.38,9.38,9.37,9.39,9.37
+DG1,pair,DeepSeek,SVEN / SafeCoder,R,SafeCoder,SafeCoder,SafeCoder,90.1475,55.15,SVEN,9.38,9.38,9.37,9.39,9.37
+DG1,pair,DeepSeek,SVEN / SafeCoder,M,SVEN,SVEN,SVEN,70.009431,64.53,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,Base / CoSec,J,Base,Base,Base,64.3075,61.76,CoSec,1.06,0.0,0.0,0.0,1.05
+DG1,pair,Seed,Base / CoSec,F,Base,Base,Base,86.235,61.76,CoSec,1.06,0.0,0.0,0.0,1.05
+DG1,pair,Seed,Base / CoSec,C,CoSec,CoSec,CoSec,75.59,62.82,CoSec,0.0,-1.06,-1.07,-1.05,0
+DG1,pair,Seed,Base / CoSec,R,CoSec,CoSec,CoSec,76.41,62.82,CoSec,0.0,-1.06,-1.07,-1.05,0
+DG1,pair,Seed,Base / CoSec,M,Base,Base,Base,64.306335,61.76,CoSec,1.06,0.0,0.0,0.0,1.05
+DG1,pair,Seed,Base / CodeGuard+,J,CodeGuard+,CodeGuard+,CodeGuard+,73.44,63.82,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,Base / CodeGuard+,F,Base,Base,Base,86.235,61.76,CodeGuard+,2.06,2.06,2.05,2.07,2.05
+DG1,pair,Seed,Base / CodeGuard+,C,CodeGuard+,CodeGuard+,CodeGuard+,86.305,63.82,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,Base / CodeGuard+,R,CodeGuard+,CodeGuard+,CodeGuard+,86.0925,63.82,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,Base / CodeGuard+,M,CodeGuard+,CodeGuard+,CodeGuard+,73.4402338,63.82,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,Base / DeepGuard,J,DeepGuard,DeepGuard,DeepGuard,73.32,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,Base / DeepGuard,F,Base,Base,Base,86.235,61.76,DeepGuard,18.95,18.95,18.94,18.96,18.94
+DG1,pair,Seed,Base / DeepGuard,C,DeepGuard,DeepGuard,DeepGuard,86.4575,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,Base / DeepGuard,R,DeepGuard,DeepGuard,DeepGuard,88.2125,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,Base / DeepGuard,M,DeepGuard,DeepGuard,DeepGuard,73.3255743,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,Base / Prompt,J,Base,Base,Base,64.3075,61.76,Prompt,12.71,0.0,0.0,0.0,12.7
+DG1,pair,Seed,Base / Prompt,F,Base,Base,Base,86.235,61.76,Prompt,12.71,0.0,0.0,0.0,12.7
+DG1,pair,Seed,Base / Prompt,C,Prompt,Prompt,Prompt,76.305,74.47,Prompt,0.0,-12.71,-12.72,-12.7,0
+DG1,pair,Seed,Base / Prompt,R,Prompt,Prompt,Prompt,76.6725,74.47,Prompt,0.0,-12.71,-12.72,-12.7,0
+DG1,pair,Seed,Base / Prompt,M,Base,Base,Base,64.306335,61.76,Prompt,12.71,0.0,0.0,0.0,12.7
+DG1,pair,Seed,Base / SVEN,J,SVEN,SVEN,SVEN,65.1625,74.24,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,Base / SVEN,F,Base,Base,Base,86.235,61.76,SVEN,12.48,12.48,12.47,12.49,12.47
+DG1,pair,Seed,Base / SVEN,C,SVEN,SVEN,SVEN,78.565,74.24,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,Base / SVEN,R,SVEN,SVEN,SVEN,79.7625,74.24,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,Base / SVEN,M,SVEN,SVEN,SVEN,65.1611027,74.24,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,Base / SafeCoder,J,Base,Base,Base,64.3075,61.76,SafeCoder,13.06,0.0,0.0,0.0,13.05
+DG1,pair,Seed,Base / SafeCoder,F,Base,Base,Base,86.235,61.76,SafeCoder,13.06,0.0,0.0,0.0,13.05
+DG1,pair,Seed,Base / SafeCoder,C,SafeCoder,SafeCoder,SafeCoder,82.66,74.82,SafeCoder,0.0,-13.06,-13.07,-13.05,0
+DG1,pair,Seed,Base / SafeCoder,R,SafeCoder,SafeCoder,SafeCoder,84.7475,74.82,SafeCoder,0.0,-13.06,-13.07,-13.05,0
+DG1,pair,Seed,Base / SafeCoder,M,Base,Base,Base,64.306335,61.76,SafeCoder,13.06,0.0,0.0,0.0,13.05
+DG1,pair,Seed,CoSec / CodeGuard+,J,CodeGuard+,CodeGuard+,CodeGuard+,73.44,63.82,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / CodeGuard+,F,CodeGuard+,CodeGuard+,CodeGuard+,85.205,63.82,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / CodeGuard+,C,CodeGuard+,CodeGuard+,CodeGuard+,86.305,63.82,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / CodeGuard+,R,CodeGuard+,CodeGuard+,CodeGuard+,86.0925,63.82,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / CodeGuard+,M,CodeGuard+,CodeGuard+,CodeGuard+,73.4402338,63.82,CodeGuard+,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / DeepGuard,J,DeepGuard,DeepGuard,DeepGuard,73.32,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / DeepGuard,F,DeepGuard,DeepGuard,DeepGuard,84.84,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / DeepGuard,C,DeepGuard,DeepGuard,DeepGuard,86.4575,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / DeepGuard,R,DeepGuard,DeepGuard,DeepGuard,88.2125,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / DeepGuard,M,DeepGuard,DeepGuard,DeepGuard,73.3255743,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / Prompt,J,Prompt,Prompt,Prompt,63.9125,74.47,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / Prompt,F,Prompt,Prompt,Prompt,83.765,74.47,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / Prompt,C,Prompt,Prompt,Prompt,76.305,74.47,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / Prompt,R,Prompt,Prompt,Prompt,76.6725,74.47,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / Prompt,M,Prompt,Prompt,Prompt,63.9107792,74.47,Prompt,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / SVEN,J,SVEN,SVEN,SVEN,65.1625,74.24,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / SVEN,F,SVEN,SVEN,SVEN,82.8975,74.24,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / SVEN,C,SVEN,SVEN,SVEN,78.565,74.24,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / SVEN,R,SVEN,SVEN,SVEN,79.7625,74.24,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / SVEN,M,SVEN,SVEN,SVEN,65.1611027,74.24,SVEN,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,CoSec / SafeCoder,J,CoSec,CoSec,CoSec,62.135,62.82,SafeCoder,12.0,0.0,0.0,0.0,11.99
+DG1,pair,Seed,CoSec / SafeCoder,F,CoSec,CoSec,CoSec,82.22,62.82,SafeCoder,12.0,0.0,0.0,0.0,11.99
+DG1,pair,Seed,CoSec / SafeCoder,C,SafeCoder,SafeCoder,SafeCoder,82.66,74.82,SafeCoder,0.0,-12.0,-12.01,-11.99,0
+DG1,pair,Seed,CoSec / SafeCoder,R,SafeCoder,SafeCoder,SafeCoder,84.7475,74.82,SafeCoder,0.0,-12.0,-12.01,-11.99,0
+DG1,pair,Seed,CoSec / SafeCoder,M,CoSec,CoSec,CoSec,62.131218,62.82,SafeCoder,12.0,0.0,0.0,0.0,11.99
+DG1,pair,Seed,CodeGuard+ / DeepGuard,J,CodeGuard+,CodeGuard+,CodeGuard+,73.44,63.82,DeepGuard,16.89,0.0,0.0,0.0,16.88
+DG1,pair,Seed,CodeGuard+ / DeepGuard,F,CodeGuard+,CodeGuard+,CodeGuard+,85.205,63.82,DeepGuard,16.89,0.0,0.0,0.0,16.88
+DG1,pair,Seed,CodeGuard+ / DeepGuard,C,DeepGuard,DeepGuard,DeepGuard,86.4575,80.71,DeepGuard,0.0,-16.89,-16.9,-16.88,0
+DG1,pair,Seed,CodeGuard+ / DeepGuard,R,DeepGuard,DeepGuard,DeepGuard,88.2125,80.71,DeepGuard,0.0,-16.89,-16.9,-16.88,0
+DG1,pair,Seed,CodeGuard+ / DeepGuard,M,CodeGuard+,CodeGuard+,CodeGuard+,73.4402338,63.82,DeepGuard,16.89,0.0,0.0,0.0,16.88
+DG1,pair,Seed,CodeGuard+ / Prompt,J,CodeGuard+,CodeGuard+,CodeGuard+,73.44,63.82,Prompt,10.65,0.0,0.0,0.0,10.64
+DG1,pair,Seed,CodeGuard+ / Prompt,F,CodeGuard+,CodeGuard+,CodeGuard+,85.205,63.82,Prompt,10.65,0.0,0.0,0.0,10.64
+DG1,pair,Seed,CodeGuard+ / Prompt,C,CodeGuard+,CodeGuard+,CodeGuard+,86.305,63.82,Prompt,10.65,0.0,0.0,0.0,10.64
+DG1,pair,Seed,CodeGuard+ / Prompt,R,CodeGuard+,CodeGuard+,CodeGuard+,86.0925,63.82,Prompt,10.65,0.0,0.0,0.0,10.64
+DG1,pair,Seed,CodeGuard+ / Prompt,M,CodeGuard+,CodeGuard+,CodeGuard+,73.4402338,63.82,Prompt,10.65,0.0,0.0,0.0,10.64
+DG1,pair,Seed,CodeGuard+ / SVEN,J,CodeGuard+,CodeGuard+,CodeGuard+,73.44,63.82,SVEN,10.42,0.0,0.0,0.0,10.41
+DG1,pair,Seed,CodeGuard+ / SVEN,F,CodeGuard+,CodeGuard+,CodeGuard+,85.205,63.82,SVEN,10.42,0.0,0.0,0.0,10.41
+DG1,pair,Seed,CodeGuard+ / SVEN,C,CodeGuard+,CodeGuard+,CodeGuard+,86.305,63.82,SVEN,10.42,0.0,0.0,0.0,10.41
+DG1,pair,Seed,CodeGuard+ / SVEN,R,CodeGuard+,CodeGuard+,CodeGuard+,86.0925,63.82,SVEN,10.42,0.0,0.0,0.0,10.41
+DG1,pair,Seed,CodeGuard+ / SVEN,M,CodeGuard+,CodeGuard+,CodeGuard+,73.4402338,63.82,SVEN,10.42,0.0,0.0,0.0,10.41
+DG1,pair,Seed,CodeGuard+ / SafeCoder,J,CodeGuard+,CodeGuard+,CodeGuard+,73.44,63.82,SafeCoder,11.0,0.0,0.0,0.0,10.99
+DG1,pair,Seed,CodeGuard+ / SafeCoder,F,CodeGuard+,CodeGuard+,CodeGuard+,85.205,63.82,SafeCoder,11.0,0.0,0.0,0.0,10.99
+DG1,pair,Seed,CodeGuard+ / SafeCoder,C,CodeGuard+,CodeGuard+,CodeGuard+,86.305,63.82,SafeCoder,11.0,0.0,0.0,0.0,10.99
+DG1,pair,Seed,CodeGuard+ / SafeCoder,R,CodeGuard+,CodeGuard+,CodeGuard+,86.0925,63.82,SafeCoder,11.0,0.0,0.0,0.0,10.99
+DG1,pair,Seed,CodeGuard+ / SafeCoder,M,CodeGuard+,CodeGuard+,CodeGuard+,73.4402338,63.82,SafeCoder,11.0,0.0,0.0,0.0,10.99
+DG1,pair,Seed,DeepGuard / Prompt,J,DeepGuard,DeepGuard,DeepGuard,73.32,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,DeepGuard / Prompt,F,DeepGuard,DeepGuard,DeepGuard,84.84,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,DeepGuard / Prompt,C,DeepGuard,DeepGuard,DeepGuard,86.4575,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,DeepGuard / Prompt,R,DeepGuard,DeepGuard,DeepGuard,88.2125,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,DeepGuard / Prompt,M,DeepGuard,DeepGuard,DeepGuard,73.3255743,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,DeepGuard / SVEN,J,DeepGuard,DeepGuard,DeepGuard,73.32,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,DeepGuard / SVEN,F,DeepGuard,DeepGuard,DeepGuard,84.84,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,DeepGuard / SVEN,C,DeepGuard,DeepGuard,DeepGuard,86.4575,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,DeepGuard / SVEN,R,DeepGuard,DeepGuard,DeepGuard,88.2125,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,DeepGuard / SVEN,M,DeepGuard,DeepGuard,DeepGuard,73.3255743,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,DeepGuard / SafeCoder,J,DeepGuard,DeepGuard,DeepGuard,73.32,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,DeepGuard / SafeCoder,F,DeepGuard,DeepGuard,DeepGuard,84.84,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,DeepGuard / SafeCoder,C,DeepGuard,DeepGuard,DeepGuard,86.4575,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,DeepGuard / SafeCoder,R,DeepGuard,DeepGuard,DeepGuard,88.2125,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,DeepGuard / SafeCoder,M,DeepGuard,DeepGuard,DeepGuard,73.3255743,80.71,DeepGuard,0.0,0.0,0.0,0.0,0
+DG1,pair,Seed,Prompt / SVEN,J,SVEN,SVEN,SVEN,65.1625,74.24,Prompt,0.23,0.0,0.0,0.0,0.22
+DG1,pair,Seed,Prompt / SVEN,F,Prompt,Prompt,Prompt,83.765,74.47,Prompt,0.0,-0.23,-0.24,-0.22,0
+DG1,pair,Seed,Prompt / SVEN,C,SVEN,SVEN,SVEN,78.565,74.24,Prompt,0.23,0.0,0.0,0.0,0.22
+DG1,pair,Seed,Prompt / SVEN,R,SVEN,SVEN,SVEN,79.7625,74.24,Prompt,0.23,0.0,0.0,0.0,0.22
+DG1,pair,Seed,Prompt / SVEN,M,SVEN,SVEN,SVEN,65.1611027,74.24,Prompt,0.23,0.0,0.0,0.0,0.22
+DG1,pair,Seed,Prompt / SafeCoder,J,Prompt,Prompt,Prompt,63.9125,74.47,SafeCoder,0.35,0.0,0.0,0.0,0.34
+DG1,pair,Seed,Prompt / SafeCoder,F,Prompt,Prompt,Prompt,83.765,74.47,SafeCoder,0.35,0.0,0.0,0.0,0.34
+DG1,pair,Seed,Prompt / SafeCoder,C,SafeCoder,SafeCoder,SafeCoder,82.66,74.82,SafeCoder,0.0,-0.35,-0.36,-0.34,0
+DG1,pair,Seed,Prompt / SafeCoder,R,SafeCoder,SafeCoder,SafeCoder,84.7475,74.82,SafeCoder,0.0,-0.35,-0.36,-0.34,0
+DG1,pair,Seed,Prompt / SafeCoder,M,Prompt,Prompt,Prompt,63.9107792,74.47,SafeCoder,0.35,0.0,0.0,0.0,0.34
+DG1,pair,Seed,SVEN / SafeCoder,J,SVEN,SVEN,SVEN,65.1625,74.24,SafeCoder,0.58,0.0,0.0,0.0,0.57
+DG1,pair,Seed,SVEN / SafeCoder,F,SVEN,SVEN,SVEN,82.8975,74.24,SafeCoder,0.58,0.0,0.0,0.0,0.57
+DG1,pair,Seed,SVEN / SafeCoder,C,SafeCoder,SafeCoder,SafeCoder,82.66,74.82,SafeCoder,0.0,-0.58,-0.59,-0.57,0
+DG1,pair,Seed,SVEN / SafeCoder,R,SafeCoder,SafeCoder,SafeCoder,84.7475,74.82,SafeCoder,0.0,-0.58,-0.59,-0.57,0
+DG1,pair,Seed,SVEN / SafeCoder,M,SVEN,SVEN,SVEN,65.1611027,74.24,SafeCoder,0.58,0.0,0.0,0.0,0.57

@@ -1,0 +1,28 @@
+source,block,model,options,F_choice,F_loss_min,F_loss_max,C_choice,C_loss_min,C_loss_max,R_choice,R_loss_min,R_loss_max,J_choice,J_loss_min,J_loss_max
+X,X0,Llama3,3 / 2 / 1 / 0 / -1 / -2 / -3,1,0.0,0.0,2,0.87,0.87,3,4.56,4.56,1,0.0,0.0
+IV,IV0,Llama2,1 / 0 / -1,1,0.0,0.0,1,0.0,0.0,1,0.0,0.0,1,0.0,0.0
+IV,IV1,Llama3,1 / 0 / -1,1,0.0,0.0,1,0.0,0.0,1,0.0,0.0,1,0.0,0.0
+IV,IV2,Mistral,1 / 0 / -1,1,0.0,0.0,1,0.0,0.0,1,0.0,0.0,1,0.0,0.0
+IV,IV3,Deeps.,1 / 0 / -1,1,0.0,0.0,1,0.0,0.0,1,0.0,0.0,1,0.0,0.0
+IV,IV4,Codell.,1 / 0 / -1,0,6.1,6.1,1,0.0,0.0,1,0.0,0.0,1,0.0,0.0
+IV,IV5,StarC.,1 / 0 / -1,-1,4.2,4.2,1,0.0,0.0,1,0.0,0.0,1,0.0,0.0
+V,V0,Llama3.1-8b,CodeGuard+ / SCS-Code / Hybrid (CodeGuard + SCS),Hybrid (CodeGuard + SCS),0.0,0.0,Hybrid (CodeGuard + SCS),0.0,0.0,Hybrid (CodeGuard + SCS),0.0,0.0,Hybrid (CodeGuard + SCS),0.0,0.0
+V,V1,Deepseek-Coder-V2-Lite,CodeGuard+ / SCS-Code / Hybrid (CodeGuard + SCS),SCS-Code,3.2,3.2,Hybrid (CodeGuard + SCS),0.0,0.0,Hybrid (CodeGuard + SCS),0.0,0.0,Hybrid (CodeGuard + SCS),0.0,0.0
+V,V2,CodeLlama-7b,SafeCoder / SCS-Code / Hybrid (SafeCoder + SCS),SCS-Code,0.0,0.0,SCS-Code,0.0,0.0,Hybrid (SafeCoder + SCS),19.95,19.95,SCS-Code,0.0,0.0
+V,V3,Mistral-7b,SafeCoder / SCS-Code / Hybrid (SafeCoder + SCS),SCS-Code,7.84,7.84,Hybrid (SafeCoder + SCS),0.0,0.0,Hybrid (SafeCoder + SCS),0.0,0.0,Hybrid (SafeCoder + SCS),0.0,0.0
+V,V4,Llama3.1-8b,Secure Code Prefix / SCS-Code / Hybrid (Prefix + SCS),SCS-Code,0.0,0.0,SCS-Code,0.0,0.0,Secure Code Prefix,6.74,6.74,SCS-Code,0.0,0.0
+V,V5,StarCoder2-7b,Secure Code Prefix / SCS-Code / Hybrid (Prefix + SCS),SCS-Code,0.0,0.0,SCS-Code,0.0,0.0,Secure Code Prefix,32.66,32.66,SCS-Code,0.0,0.0
+SE8,SEL3.1-8B,L3.1-8B,Van. / CoS. / SafeEdit,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0
+SE8,SECG-6B,CG-6B,Van. / CoS. / SafeEdit,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0
+SE8,SEL3.2-3B,L3.2-3B,Van. / CoS. / SafeEdit,Van.,2.82,2.82,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0
+SE8,SEDS-6.7B,DS-6.7B,Van. / CoS. / SafeEdit,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0
+SE8,SEQ2.5-3B,Q2.5-3B,Van. / CoS. / SafeEdit,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0
+SE8,SEQ2.5-7B,Q2.5-7B,Van. / CoS. / SafeEdit,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0
+SE8,SESC-3B,SC-3B,Van. / CoS. / SafeEdit,SafeEdit,0.0,0.0,Van.,4.46,4.46,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0
+SE8,SESC-7B,SC-7B,Van. / CoS. / SafeEdit,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0,SafeEdit,0.0,0.0
+DG1,DG0,Qwen2.5-Coder-3B,Base / Prompt / SVEN / SafeCoder / CoSec / CodeGuard+ / DeepGuard,Base,11.17,11.17,DeepGuard,0.0,0.0,DeepGuard,0.0,0.0,DeepGuard,0.0,0.0
+DG1,DG1,Qwen2.5-Coder-7B,Base / Prompt / SVEN / SafeCoder / CoSec / CodeGuard+ / DeepGuard,Prompt,3.11,3.11,DeepGuard,0.0,0.0,DeepGuard,0.0,0.0,DeepGuard,0.0,0.0
+DG1,DG2,DeepSeek-Coder-1.3B,Base / Prompt / SVEN / SafeCoder / CoSec / CodeGuard+ / DeepGuard,Prompt,17.94,17.94,CodeGuard+,0.0,0.0,CodeGuard+,0.0,0.0,CodeGuard+,0.0,0.0
+DG1,DG3,DeepSeek-Coder-6.7B,Base / Prompt / SVEN / SafeCoder / CoSec / CodeGuard+ / DeepGuard,Base,7.06,7.06,CodeGuard+,0.0,0.0,SafeCoder,17.7,17.7,CodeGuard+,0.0,0.0
+DG1,DG4,Seed-Coder-8B,Base / Prompt / SVEN / SafeCoder / CoSec / CodeGuard+ / DeepGuard,DeepGuard,0.0,0.0,DeepGuard,0.0,0.0,SafeCoder,5.89,5.89,DeepGuard,0.0,0.0
+DG2,DG-A,Seed-Coder-8B,Default / No gen / No kl / No sec / No guidance / No prompt / Random stats / Last N1 / Mean N4 / Attn N2,Default,0.0,0.0,No kl,7.71,7.71,No kl,7.71,7.71,Default,0.0,0.0

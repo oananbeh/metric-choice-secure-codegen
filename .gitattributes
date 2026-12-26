@@ -1,0 +1,2 @@
+# Keep file bytes unchanged. The checks compare files byte for byte.
+* -text

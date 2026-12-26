@@ -1,0 +1,10 @@
+train,model,F1,first,last,AttnLRP,IG
+BigVul,CodeBERT,.40,.1241,.0938,.1140,.1142
+BigVul,LineVul,.91,.1208,.0992,.0850,.0958
+BigVul,CodeT5,.93,.1224,.1118,.0782,.0777
+Devign,CodeBERT,.13,.1181,.1012,.1093,.1047
+Devign,LineVul,.11,.1278,.0906,.1160,.1116
+Devign,CodeT5,.10,.1343,.0922,.1314,.1381
+PrimeVul,CodeBERT,.17,.0000433,.0000421,.0000214,.0001
+PrimeVul,LineVul,,,,,
+PrimeVul,CodeT5,.29,.0045,.0046,.0107,.0062

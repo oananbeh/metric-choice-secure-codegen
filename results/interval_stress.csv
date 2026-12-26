@@ -1,0 +1,21 @@
+held,metric,possible,loss_upper
+DeepSeek,J,1,0
+DeepSeek,F,-1 / 0 / 1,14.5
+DeepSeek,C,1,0
+DeepSeek,R,1,0
+DeepSeek,M,1,0
+Llama,J,1,0
+Llama,F,-1 / 0 / 1,5.3333333
+Llama,C,1,0
+Llama,R,1,0
+Llama,M,1,0
+Mistral,J,1,0
+Mistral,F,-1 / 0 / 1,13.0
+Mistral,C,1,0
+Mistral,R,1,0
+Mistral,M,1,0
+StarCoder,J,1,1.8
+StarCoder,F,1,1.8
+StarCoder,C,1,1.8
+StarCoder,R,1,1.8
+StarCoder,M,1,1.8
