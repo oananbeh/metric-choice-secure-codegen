@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: If you use this package, please cite it together with the paper.
 type: software
-title: "Replication package for: Metric choice and model transfer in secure code generation: A secondary analysis of published evaluations"
+title: "Replication package for: Does the best secure code generation method depend on the metric and the model? A reanalysis of published results"
 authors:
   - family-names: Ananbeh
     given-names: Obieda

@@ -1,6 +1,6 @@
 # Replication package
 
-**Metric choice and model transfer in secure code generation: A secondary analysis of published evaluations**
+**Does the best secure code generation method depend on the metric and the model? A reanalysis of published results**
 
 This package holds the extracted table values, the evidence map and the analysis code for the paper. One command regenerates every calculated table and checks 183 numbers printed in the paper.
 
